@@ -77,9 +77,12 @@ uploading it as private with `publish_at` = the slot time, so YouTube publishes 
    Check 6 stills of final.mp4 before publishing.
 7. Publish: put the file on the `media` branch and upload from its raw URL:
    ```
-   git -C REPO checkout --orphan media-tmp && git rm -rf --cached . -q
-   mkdir -p v && cp out/<id>/final.mp4 v/<id>.mp4 && git add v/<id>.mp4 && git commit -qm "media <id>"
-   git push -f origin media-tmp:media && git checkout -q main && git branch -D media-tmp
+   git fetch --depth 1 origin media
+   git checkout --orphan media-tmp && git rm -rf --cached . -q
+   git checkout origin/media -- v/ 2>/dev/null; git rm -rq --cached v 2>/dev/null   # bring back files still pending
+   rm -f v/<every story that is NOT in state.pending>.mp4                          # drop already-uploaded ones
+   mkdir -p v && cp out/<id>/final.mp4 v/<id>.mp4 && git add -f v/ && git commit -qm "media <id>"
+   git push -f origin media-tmp:media && git checkout -q -f main && git branch -D media-tmp && rm -rf v
    ```
    URL: `https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/<id>.mp4` (check with `curl -sI` that it is 200).
    Then Windsor `youtube_upload_video` with account `206821`, title, description (+ hashtags #inthistown #robloxstory #shorts),
