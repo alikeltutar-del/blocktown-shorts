@@ -1,0 +1,18 @@
+{
+  "timezone": "Europe/Istanbul",
+  "slots": ["01:00", "04:00", "13:00", "19:00"],
+  "youtube_account": "206821",
+  "made_for_kids": false,
+  "posts": [],
+  "series": {
+    "stone-giant": {
+      "parts_total": 2,
+      "next_part": 2,
+      "posts_since_last": 0,
+      "gap": 2,
+      "open": true,
+      "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve."
+    }
+  },
+  "used_concepts": ["turning 12, a stone giant chooses you; underdog tiny giant saves stones"]
+}

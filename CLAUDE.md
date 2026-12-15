@@ -1,0 +1,1 @@
+This repo makes and publishes the daily "Blocktown Tales" YouTube Shorts. Read PIPELINE.md before doing anything; it holds the schedule, series rules, story rules, engine notes and the run procedure. Talk to the owner in Turkish.

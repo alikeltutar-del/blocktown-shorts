@@ -1,0 +1,37 @@
+{
+  "id": "stone-giant-p1",
+  "title": "In This Town, a Stone Giant Chooses You at 12 (Part 1)",
+  "description": "In this town, when you turn 12, a stone giant chooses you... but mine was TINY. 😳\nPart 2 coming soon — subscribe so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "stone giant", "story", "shorts"],
+  "series": {"id": "stone-giant", "part": 1, "of": 2},
+  "duration": 48.6,
+  "vo": {
+    "voice": "am_michael", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, when you turn twelve... a stone giant chooses you."],
+      [3.85, "Mia got a fire giant."], [5.65, "Leo got an ice giant."], [7.45, "Then it was my turn."],
+      [9.05, "The ground shook..."], [10.65, "and out came..."], [12.15, "this."], [13.45, "Everyone laughed."],
+      [15.05, "I named him Pebble."], [16.65, "He couldn't fight."], [18.05, "He couldn't fly."],
+      [19.45, "But every night..."], [21.65, "he saved one stone."], [24.45, "Then the Storm King came."],
+      [26.45, "The fire giant fell."], [28.05, "The ice giant fell."], [29.65, "Everyone ran."],
+      [31.05, "Pebble looked at me..."], [32.65, "and smiled."], [34.05, "Every stone he saved..."], [35.75, "came back."],
+      [38.3, "The biggest giant ever."], [40.65, "One punch."], [43.05, "Now nobody laughs at small things."],
+      [45.5, "But the storm whispered..."]
+    ],
+    "special": [[46.95, "I have... brothers.", "am_onyx", 0.85, "villain"]]
+  },
+  "music": {
+    "sections": [[0, 3.8, "hook"], [3.8, 13.4, "pulse"], [13.5, 15, "comic"], [15, 24.4, "warm"], [24.4, 34, "storm"], [31, 34, "hope"], [34, 37, "build"], [37, 43, "epic"], [43, 45.6, "resolve"], [45.4, 48.6, "ominous"]],
+    "sfx": [
+      [0.0, "bigboom", 1.0], [0.35, "shimmer", 0.5], [0.85, "whoosh", 0.5], [0.8, "longrumble", 0.7],
+      [3.75, "whoosh_down", 0.35, -0.5], [5.55, "whoosh_down", 0.35, 0.5], [5.7, "shimmer", 0.35, 0.5],
+      [9.0, "rumble", 1.0], [10.6, "riser", 0.45], [12.0, "pop", 0.7], [12.05, "boing", 0.45],
+      [17.05, "bonk", 0.7], [18.4, "pop", 0.35], [18.9, "bonk", 0.4], [19.7, "tick", 0.1, "rand", [60, 4.6]],
+      [24.85, "thunder", 0.9, -0.4], [24.6, "growl", 0.5], [25.7, "thunder", 0.7, 0.5], [26.5, "crack", 1.0, -0.5], [27.5, "boom", 0.9],
+      [28.1, "crack", 1.0, 0.5], [29.1, "boom", 0.9], [30.15, "thunder", 0.6], [32.6, "shimmer", 0.3], [34.0, "longriser", 0.55],
+      [34.2, "clack", 0.12, "rand", [70, 2.8]], [37.0, "bigboom", 1.3], [37.0, "rumble", 0.8], [37.9, "growl", 0.7], [37.95, "shimmer", 0.4],
+      [40.7, "whoosh", 0.7], [41.22, "bigboom", 1.4], [41.22, "crack", 0.8], [41.8, "shimmer", 0.4],
+      [45.9, "boom", 0.9], [46.5, "boom", 0.8], [47.1, "boom", 0.8], [46.7, "thunder", 0.6, -0.5], [47.8, "thunder", 0.55, 0.5]
+    ]
+  }
+}
