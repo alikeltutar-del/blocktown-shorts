@@ -64,6 +64,7 @@ uploading it as private with `publish_at` = the slot time, so YouTube publishes 
    (e.g. the Windsor plan's daily upload limit was hit). If any pending item exists, upload the oldest one for the next free slot
    (step 7, skip the git part — its raw URL is stored in the item), move it to `posts`, and only then continue. If the upload fails again
    because of the daily limit, do NOT make a new video when 2 or more items are already pending; report and stop.
+   A pending item with a `slot` keeps that slot while it is still at least 15 min away; other runs must not book it.
    Windsor errors saying "daily YouTube upload limit" reset at midnight Pacific Time (11:00 Istanbul).
 3. Read `state/state.json`, decide the slot (next slot ≥ now + 90 min with nothing booked) and what to make (series rules above).
 4. Write `stories/<id>/story.js` + `story.json` (copy the stone-giant files as a template; `story.json` holds title, description, tags,

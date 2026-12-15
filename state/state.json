@@ -38,7 +38,8 @@
         "stone giant",
         "story",
         "shorts"
-      ]
+      ],
+      "slot": "2026-12-16T13:00:00+03:00"
     }
   ],
   "notes": "media branch is force-pushed per video: before force-pushing a NEW video, keep any still-pending files in the same commit (copy them from origin/media first: git fetch --depth 1 origin media; git checkout origin/media -- v/)."
