@@ -1,6 +1,11 @@
 {
   "timezone": "Europe/Istanbul",
-  "slots": ["01:00", "04:00", "13:00", "19:00"],
+  "slots": [
+    "01:00",
+    "04:00",
+    "13:00",
+    "19:00"
+  ],
   "youtube_account": "206821",
   "made_for_kids": false,
   "posts": [],
@@ -14,5 +19,27 @@
       "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve."
     }
   },
-  "used_concepts": ["turning 12, a stone giant chooses you; underdog tiny giant saves stones"]
+  "used_concepts": [
+    "turning 12, a stone giant chooses you; underdog tiny giant saves stones"
+  ],
+  "pending": [
+    {
+      "story": "stone-giant-p1",
+      "series": "stone-giant",
+      "part": 1,
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p1.mp4",
+      "title": "In This Town, a Stone Giant Chooses You at 12 (Part 1)",
+      "description": "In this town, when you turn 12, a stone giant chooses you... but mine was TINY. 😳\nPart 2 coming soon — subscribe so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+      "tags": [
+        "in this town",
+        "roblox story",
+        "roblox shorts",
+        "animation",
+        "stone giant",
+        "story",
+        "shorts"
+      ]
+    }
+  ],
+  "notes": "media branch is force-pushed per video: before force-pushing a NEW video, keep any still-pending files in the same commit (copy them from origin/media first: git fetch --depth 1 origin media; git checkout origin/media -- v/)."
 }
