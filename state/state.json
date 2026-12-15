@@ -20,7 +20,8 @@
     }
   },
   "used_concepts": [
-    "turning 12, a stone giant chooses you; underdog tiny giant saves stones"
+    "turning 12, a stone giant chooses you; underdog tiny giant saves stones",
+    "first snow, every snowman alive until sunrise; girl keeps her small snowman Button alive by chasing the clock tower's shadow all day (snow town, standalone, funny+heart)"
   ],
   "pending": [
     {
@@ -40,7 +41,33 @@
         "shorts"
       ],
       "slot": "2026-12-16T13:00:00+03:00"
+    },
+    {
+      "story": "snowman-sunrise",
+      "series": null,
+      "part": null,
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4",
+      "title": "In This Town, Snowmen Come Alive… Until Sunrise",
+      "description": "In this town, on the first snow, every snowman comes alive... but only until sunrise. ☃️ So I made a plan.\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+      "tags": [
+        "in this town",
+        "roblox story",
+        "roblox shorts",
+        "animation",
+        "snowman",
+        "winter",
+        "story",
+        "shorts"
+      ],
+      "made": "2026-12-16T01:25:00+03:00",
+      "note": "standalone; upload failed (Windsor free plan: 1 YouTube upload/day). Book the next free slot when uploading."
     }
   ],
-  "notes": "media branch is force-pushed per video: before force-pushing a NEW video, keep any still-pending files in the same commit (copy them from origin/media first: git fetch --depth 1 origin media; git checkout origin/media -- v/)."
+  "notes": "media branch is force-pushed per video: before force-pushing a NEW video, keep any still-pending files in the same commit (copy them from origin/media first: git fetch --depth 1 origin media; git checkout origin/media -- v/).",
+  "upload_limit": {
+    "windsor_youtube_uploads_per_day": 1,
+    "resets": "midnight Pacific (11:00 Istanbul)",
+    "seen": "2026-12-16T00:50+03:00",
+    "note": "Free Windsor plan allows only 1 upload/day; 4/day needs the paid Basic plan. With 2+ pending, runs stop without making a new video."
+  }
 }

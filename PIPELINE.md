@@ -42,6 +42,8 @@ uploading it as private with `publish_at` = the slot time, so YouTube publishes 
 - Builders in `engine/lib.js`: `makeAvatar({skin, hair:'spiky|pigtails|swoop|cap|bun', hairColor, iris, shirt:{style:'jacket|hoodie|varsity|tee', base, inner, trim, emblem}, sleeve, pants, shoes, seed})`
   + `poseAvatar(av,{walk,walkAmp,sit,armsUp,armsOut,wave,belly,yaw,pitch,roll,bob,expr:'neutral|worried|shock|happy|laugh|determined|smile'})`;
   `makeGolem({h, rock, crack, eye, spikes, horns, cuteEyes})` + `poseGolem`; `makePebble()` + `posePebble` (cute small creature template).
+- A story's `frame` may also return `post` (a function run right after `setEnv`) to override sky/fog/hemi/exposure, e.g. a day sky.
+  `E` also has `H`, `hg` (HUD 2D context), `sky`, `moonCore`. Snow town example: `stories/snowman-sunrise` (snowman builder, fake tower shadow).
 - Reuse the town; for a new setting, build extra props ONCE inside the story factory (with `E.THREE`, `E.box`, `E.mat`, `mergeGeometries`) and add to `E.scene`;
   your own objects are not touched by `hideAll`, so set their `.visible` every frame. Recolor the ground/sky via `setEnv` blends or your own materials
   (e.g. white ground + snow particles for a snow town). New creatures: compose from boxes like the golems.
@@ -85,6 +87,7 @@ uploading it as private with `publish_at` = the slot time, so YouTube publishes 
    mkdir -p v && cp out/<id>/final.mp4 v/<id>.mp4 && git add -f v/ && git commit -qm "media <id>"
    git push -f origin media-tmp:media && git checkout -q -f main && git branch -D media-tmp && rm -rf v
    ```
+   Commit any engine/ changes BEFORE this step: `git checkout -f main` throws away uncommitted edits to tracked files.
    URL: `https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/<id>.mp4` (check with `curl -sI` that it is 200).
    Then Windsor `youtube_upload_video` with account `206821`, title, description (+ hashtags #inthistown #robloxstory #shorts),
    tags, `category_id` "24", `made_for_kids` **false** (owner's decision), `privacy_status` "private", `publish_at` = slot (ISO with +03:00).

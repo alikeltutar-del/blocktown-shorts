@@ -317,7 +317,7 @@ function crowdRing(t, mode, opts = {}) {
 
 
 // ---------- story hookup ----------
-const E = { COL_POS, NC, NS, PILE, Q, THREE, V, W, _look, beam, beamGlow, blob, blobTex, bloom, bolt, boltM, bolts, box, cam, camera, canvas, clamp, cloudMat, cloudSeed, cobbleTex, colossal, composer, computeTargets, crackGroup, crackM, crackSegs, crate, crowd, crowdRing, ct, dotT, dotTexture, drawCaption, drawHUD, dust, eBack, eIO, eIn, eOut, embers, eyeFlare, eyePairs, farClouds, farEyes, fireG, fx, glowSprite, gold, golems, ground, halo, hc, hemi, hero, hideAll, hookG, hudPlane, hudScene, hudTex, iceG, keyFrom, keyL, lanterns, leo, lerpV, lin, makeAvatar, makeGolem, makePebble, mat, mergeGeometries, mia, mix, moon, moonL, motes, particles, pebble, people, place, plaza, poseAvatar, poseGolem, posePebble, redM, renderer, rim, rimL, rng, rt, scene, setEnv, setStones, shake, skyM, skyMaterial, sm, snow, sparks, stoneData, stoneMat, stones, storm, stormClouds, sunGlow, tex, tower, updParticles, vig, wall };
+const E = { H, hg, sky, moonCore, COL_POS, NC, NS, PILE, Q, THREE, V, W, _look, beam, beamGlow, blob, blobTex, bloom, bolt, boltM, bolts, box, cam, camera, canvas, clamp, cloudMat, cloudSeed, cobbleTex, colossal, composer, computeTargets, crackGroup, crackM, crackSegs, crate, crowd, crowdRing, ct, dotT, dotTexture, drawCaption, drawHUD, dust, eBack, eIO, eIn, eOut, embers, eyeFlare, eyePairs, farClouds, farEyes, fireG, fx, glowSprite, gold, golems, ground, halo, hc, hemi, hero, hideAll, hookG, hudPlane, hudScene, hudTex, iceG, keyFrom, keyL, lanterns, leo, lerpV, lin, makeAvatar, makeGolem, makePebble, mat, mergeGeometries, mia, mix, moon, moonL, motes, particles, pebble, people, place, plaza, poseAvatar, poseGolem, posePebble, redM, renderer, rim, rimL, rng, rt, scene, setEnv, setStones, shake, skyM, skyMaterial, sm, snow, sparks, stoneData, stoneMat, stones, storm, stormClouds, sunGlow, tex, tower, updParticles, vig, wall };
 const storyId = Q.get('story') || 'stone-giant-p1';
 const storyMod = await import(`../stories/${storyId}/story.js?v=${Date.now()}`);
 const story = storyMod.default(E);
@@ -326,7 +326,7 @@ function frame(t) {
   hideAll();
   const r = story.frame(t) || {};
   bloom.strength = r.bloomS ?? .7;
-  setEnv(r.env ?? 0); camera.updateMatrixWorld(); shake(t, r.shk || 0);
+  setEnv(r.env ?? 0); if (r.post) r.post(); camera.updateMatrixWorld(); shake(t, r.shk || 0);
   drawHUD(t, r.flash || 0, r.fade || 0, r.extra || null);
 }
 window.DURATION = story.DURATION;

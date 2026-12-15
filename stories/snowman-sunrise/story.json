@@ -1,0 +1,39 @@
+{
+  "id": "snowman-sunrise",
+  "title": "In This Town, Snowmen Come Alive… Until Sunrise",
+  "description": "In this town, on the first snow, every snowman comes alive... but only until sunrise. ☃️ So I made a plan.\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "snowman", "winter", "story", "shorts"],
+  "series": null,
+  "duration": 48.6,
+  "vo": {
+    "voice": "af_heart", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, on the first snow... every snowman comes alive."],
+      [3.95, "But only until sunrise."], [5.65, "Kids built giants."],
+      [7.45, "I built mine last."], [9.05, "He woke up..."], [10.65, "and his head fell off."], [12.05, "I named him Button."],
+      [13.45, "We had the best night."], [15.25, "Snowball war!"], [17.05, "Button hit the king..."], [18.35, "right in the nose."],
+      [19.45, "Then the sky turned orange."], [21.25, "The giants started to melt."], [23.05, "Button looked at me..."], [24.65, "scared."],
+      [25.95, "Then I saw it."], [27.45, "The clock tower's shadow."], [29.45, "Run!"], [31.05, "Shade!"],
+      [32.65, "But the sun moves..."], [34.45, "so all day... we moved with it."],
+      [37.65, "By night..."], [39.45, "he was still here."], [41.25, "The only snowman who saw two nights."],
+      [43.65, "Now, every morning..."], [45.65, "we run."]
+    ]
+  },
+  "music": {
+    "sections": [[0, 3.9, "hook"], [3.9, 7.4, "mystery"], [7.4, 10.6, "warm"], [10.6, 12.0, "comic"], [12.0, 19.4, "pulse"], [17.9, 19.3, "comic"],
+      [19.4, 25.9, "sad"], [25.9, 29.4, "build"], [29.4, 32.6, "chase"], [32.6, 37.6, "warm"], [37.6, 43.6, "hope"], [41.2, 43.6, "resolve"], [43.6, 48.6, "pulse"]],
+    "sfx": [
+      [0.0, "bigboom", 0.8], [0.35, "shimmer", 0.6], [0.4, "whoosh", 0.45], [1.6, "riser", 0.35], [3.1, "boom", 0.6],
+      [3.95, "tick", 0.15, 0, [6, 1.6]], [5.65, "whoosh_down", 0.4], [5.8, "shimmer", 0.3],
+      [8.0, "clack", 0.15, "rand", [8, 0.9]], [8.05, "pop", 0.4],
+      [9.45, "shimmer", 0.6], [9.5, "pop", 0.7], [10.95, "whoosh_down", 0.35], [11.4, "bonk", 0.8], [11.45, "boing", 0.5], [12.1, "pop", 0.4],
+      [13.5, "boing", 0.3], [15.75, "whoosh", 0.6], [16.2, "boom", 0.7], [16.2, "bonk", 0.5], [16.65, "pop", 0.6],
+      [17.55, "whoosh", 0.35], [18.47, "bonk", 0.9], [18.5, "boing", 0.6], [18.9, "wahwah", 0.25],
+      [19.5, "longriser", 0.3], [21.4, "whoosh_down", 0.3], [23.1, "shimmer", 0.2],
+      [26.0, "riser", 0.35], [27.45, "boom", 0.55], [27.5, "shimmer", 0.4], [29.45, "whoosh", 0.6], [31.05, "pop", 0.6], [31.1, "shimmer", 0.45],
+      [32.7, "whoosh_down", 0.3], [34.45, "tick", 0.12, "rand", [24, 3.1]], [34.5, "longriser", 0.25],
+      [37.7, "shimmer", 0.35], [39.5, "pop", 0.4], [39.55, "shimmer", 0.5], [41.3, "riser", 0.25],
+      [43.7, "tick", 0.15, 0, [3, 1.5]], [45.65, "whoosh", 0.6], [45.7, "boing", 0.35]
+    ]
+  }
+}
