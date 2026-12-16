@@ -1,0 +1,40 @@
+{
+  "id": "moon-joke",
+  "title": "In This Town, the Moon Comes Down Once a Year",
+  "description": "In this town, once a year, the Moon comes down to say hi... but this year it couldn't get back up. 🌕 The strongest kids pushed. Nothing. So the smallest kid in town tried something else.\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "moon", "funny story", "story", "shorts"],
+  "series": null,
+  "duration": 47.8,
+  "vo": {
+    "voice": "am_michael", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, once a year... the moon comes down."],
+      [3.95, "It lands in the square..."], [5.65, "and everyone says hi."],
+      [7.45, "But this year..."], [8.95, "it couldn't get back up."], [10.65, "If it's not up by midnight..."], [12.05, "no moon for a whole year."],
+      [13.45, "The strongest kids pushed."], [15.25, "Nothing."], [16.65, "I'm the smallest kid in town."], [18.35, "So I just... looked at it."],
+      [19.95, "It wasn't stuck."], [21.45, "It was scared..."], [22.95, "of heights."], [24.45, "So I climbed on top..."],
+      [26.15, "and told it my worst joke."], [27.95, "Why did the moon skip dinner?"], [29.95, "It was already full."],
+      [31.65, "It laughed so hard..."], [33.25, "it started to float!"], [34.95, "And I went with it!"], [36.65, "Higher than anyone, ever."],
+      [38.45, "Midnight. Just in time."], [40.25, "It set me down on the tower..."], [41.95, "and winked."],
+      [43.45, "Now, every night..."], [45.05, "it waits for one joke."]
+    ]
+  },
+  "music": {
+    "sections": [[0, 3.9, "hook"], [3.9, 7.4, "warm"], [7.4, 10.6, "mystery"], [9.75, 10.6, "comic"], [10.6, 13.4, "ominous"],
+      [13.4, 16.6, "build"], [15.3, 16.5, "comic"], [16.6, 19.9, "mystery"], [19.9, 24.4, "sad"], [24.4, 31.6, "pulse"],
+      [31.6, 34.9, "build"], [34.9, 40.2, "epic"], [40.2, 43.4, "resolve"], [43.4, 47.8, "warm"]],
+    "sfx": [
+      [0.0, "bigboom", 0.7], [0.32, "shimmer", 0.6], [0.35, "whoosh", 0.4], [1.8, "riser", 0.3],
+      [3.95, "whoosh_down", 0.6], [4.8, "bigboom", 0.9], [4.82, "rumble", 0.5], [5.7, "shimmer", 0.4], [6.55, "pop", 0.4],
+      [7.75, "riser", 0.3], [9.0, "rumble", 0.4], [9.55, "whoosh_down", 0.4], [9.75, "boom", 0.7], [9.77, "bonk", 0.6],
+      [10.65, "tick", 0.18, 0, [8, 1.4]], [12.05, "whoosh_down", 0.3],
+      [13.5, "rumble", 0.35], [15.25, "bonk", 0.5], [15.3, "boing", 0.4],
+      [16.7, "pop", 0.3], [18.4, "shimmer", 0.25], [21.5, "whoosh", 0.2], [23.2, "boing", 0.35],
+      [24.5, "clack", 0.15, "rand", [6, 1.4]], [26.2, "pop", 0.35], [28.0, "tick", 0.12, 0, [3, 1.2]],
+      [30.0, "pop", 0.4], [30.95, "boing", 0.5], [31.7, "shimmer", 0.5], [31.75, "boing", 0.35],
+      [33.3, "longriser", 0.4], [33.35, "shimmer", 0.5], [35.0, "whoosh", 0.6], [36.7, "whoosh", 0.4], [36.75, "shimmer", 0.4],
+      [38.8, "bigboom", 0.6], [38.82, "shimmer", 0.6], [40.8, "pop", 0.45], [41.0, "clack", 0.2],
+      [42.4, "pop", 0.5], [42.42, "shimmer", 0.5], [45.1, "tick", 0.12, 0, [2, 1.0]], [46.3, "boing", 0.4], [46.35, "shimmer", 0.4]
+    ]
+  }
+}
