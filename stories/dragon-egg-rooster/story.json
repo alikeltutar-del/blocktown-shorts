@@ -1,0 +1,47 @@
+{
+  "id": "dragon-egg-rooster",
+  "title": "In This Town, a Dragon Egg Chooses You at 10",
+  "description": "In this town, when you turn 10, a dragon egg chooses you. 🐉 Mia got a fire dragon. Leo got an ice dragon. My egg hatched... a chicken. Everyone laughed. Then one morning, the sun didn't come up. 🌅\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "dragon", "dragon egg", "funny story", "story", "shorts"],
+  "series": null,
+  "duration": 61.0,
+  "vo": {
+    "voice": "am_michael", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town,"], [1.15, "when you turn ten..."], [2.45, "a dragon egg chooses you."],
+      [4.1, "Mia's egg hatched a fire dragon."], [6.1, "Leo got an ice dragon."], [7.7, "Then it was my turn."],
+      [9.2, "My egg started to crack..."], [10.9, "Everyone leaned in..."], [12.4, "and out came..."],
+      [13.8, "a... chicken."], [15.3, "Not a dragon. A chicken."], [17.1, "Everyone laughed."],
+      [18.55, "Even the dragons laughed."], [20.2, "I named him Nugget."], [21.8, "He couldn't fly."],
+      [23.25, "He couldn't breathe fire."], [24.9, "He just... pecked things."],
+      [26.6, "But one morning..."], [28.1, "the sun didn't come up."], [29.8, "Seven a.m. Still dark."], [31.5, "Nine a.m. Still dark."],
+      [33.2, "The dragons breathed fire at the sky..."], [35.35, "Nothing."], [36.65, "The whole town started to freeze."],
+      [38.6, "Then Nugget climbed the clock tower."], [40.55, "All the way to the top."], [42.2, "He puffed up his chest..."],
+      [46.05, "And the sun... woke up."], [48.05, "It was just sleeping in!"],
+      [49.75, "Turns out, nobody in this town..."], [51.65, "ever had a rooster."], [53.3, "The dragons bowed to Nugget."],
+      [55.15, "Now the whole town wakes up to him."], [57.2, "Even the sun."], [58.8, "Best egg ever."]
+    ],
+    "special": [[43.95, "Cock-a-doodle-doooo!", "am_puck", 0.95, null]]
+  },
+  "music": {
+    "sections": [[0, 4.05, "epic"], [4.05, 7.7, "pulse"], [7.7, 10.9, "mystery"], [10.9, 13.8, "build"], [13.75, 14.6, "silence"], [14.6, 15.4, "comic"],
+      [15.3, 20.2, "warm"], [17.1, 17.9, "comic"], [20.2, 26.6, "warm"], [21.9, 22.8, "comic"],
+      [26.6, 33.2, "ominous"], [33.2, 35.35, "build"], [35.35, 36.65, "comic"], [36.65, 38.6, "sad"],
+      [38.6, 43.9, "build"], [43.9, 49.75, "epic"], [49.75, 55.15, "hope"], [55.15, 61.0, "resolve"]],
+    "sfx": [
+      [0.0, "bigboom", 0.6], [0.02, "whoosh", 0.6], [0.1, "growl", 0.6], [1.2, "whoosh", 0.4], [2.5, "shimmer", 0.5],
+      [4.5, "growl", 0.55], [4.55, "whoosh", 0.4], [6.3, "shimmer", 0.5], [6.35, "whoosh", 0.35],
+      [8.0, "pop", 0.25], [9.25, "crack", 0.35], [9.9, "crack", 0.4], [10.5, "crack", 0.45], [10.9, "riser", 0.35],
+      [12.95, "bigboom", 0.5], [12.97, "shimmer", 0.6], [14.3, "tick", 0.15, 0, [2, 0.4]], [14.85, "boing", 0.45],
+      [15.9, "boing", 0.4], [16.4, "bonk", 0.35], [18.7, "growl", 0.35], [19.3, "pop", 0.3],
+      [20.5, "shimmer", 0.35], [22.3, "whoosh_down", 0.4], [22.85, "bonk", 0.6], [22.9, "boing", 0.3],
+      [23.35, "whoosh", 0.4], [24.4, "pop", 0.4], [25.2, "tick", 0.2, 0, [4, 0.6]], [25.85, "boing", 0.5],
+      [26.6, "tick", 0.15, 0, [6, 1.0]], [29.85, "clack", 0.2], [31.55, "boom", 0.45],
+      [33.4, "growl", 0.5], [33.5, "whoosh", 0.5], [35.4, "wahwah", 0.35],
+      [36.7, "whoosh_down", 0.3], [38.7, "boing", 0.25], [39.15, "boing", 0.25], [39.6, "boing", 0.3], [40.6, "shimmer", 0.35],
+      [42.3, "longriser", 0.45], [43.9, "bigboom", 0.7], [43.95, "thunder", 0.3], [44.95, "whoosh", 0.6], [45.0, "longrumble", 0.4],
+      [46.1, "longriser", 0.35], [47.6, "shimmer", 0.6], [48.1, "wahwah", 0.2],
+      [51.7, "shimmer", 0.4], [53.5, "boom", 0.35], [55.6, "shimmer", 0.35], [57.7, "pop", 0.45], [57.75, "shimmer", 0.4], [59.2, "boing", 0.35]
+    ]
+  }
+}
