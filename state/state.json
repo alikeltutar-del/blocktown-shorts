@@ -14,25 +14,27 @@
       "title": "In This Town, a Stone Giant Chooses You at 12 (Part 1)",
       "series": "stone-giant",
       "part": 1,
-      "suggested_slot": "2026-12-16T13:00:00+03:00",
+      "suggested_slot": "2026-12-16T08:12:43+03:00",
       "handed_to_owner": "2026-12-16T07:55+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p1.mp4"
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p1.mp4",
+      "published_by_owner": "2026-12-16T08:12:43+03:00 (owner, right after snowman)"
     },
     {
       "story": "snowman-sunrise",
       "title": "In This Town, Snowmen Come Alive… Until Sunrise",
       "series": null,
       "part": null,
-      "suggested_slot": "2026-12-16T19:00:00+03:00",
+      "suggested_slot": "2026-12-16T08:12:43+03:00",
       "handed_to_owner": "2026-12-16T07:55+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4"
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4",
+      "published_by_owner": "2026-12-16T08:12:43+03:00 (owner, immediately)"
     }
   ],
   "series": {
     "stone-giant": {
       "parts_total": 2,
       "next_part": 2,
-      "posts_since_last": 1,
+      "posts_since_last": 0,
       "gap": 2,
       "open": true,
       "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve."
