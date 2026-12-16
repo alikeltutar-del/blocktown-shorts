@@ -76,7 +76,8 @@ who uploads it himself and schedules it for that slot (no automatic upload).
    Check 6 stills of final.mp4 before publishing.
 7. Hand over: put the file on the `media` branch (a backup download link), then send it to the owner.
    ```
-   git fetch --depth 1 origin media
+   git fetch --depth 1 origin media:refs/remotes/origin/media   # explicit refspec: a plain fetch may not create origin/media
+   git ls-tree -r --name-only origin/media   # MUST list the earlier videos; if it errors, stop — a force push would wipe them
    git checkout --orphan media-tmp && git rm -rf --cached . -q
    git checkout origin/media -- v/ 2>/dev/null; git rm -rq --cached v 2>/dev/null   # keep earlier files
    rm -f v/<stories handed over more than 3 days ago>.mp4                         # keep the branch small
