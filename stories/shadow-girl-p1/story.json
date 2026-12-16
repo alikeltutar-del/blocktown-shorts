@@ -1,0 +1,47 @@
+{
+  "id": "shadow-girl-p1",
+  "title": "In This Town, Your Shadow Wakes Up at 10 (Part 1)",
+  "description": "In this town, on your 10th birthday, your shadow stands up and becomes your best friend. 👤 Tonight was my turn... but the shadow that stood up wasn't mine. It was a girl's. And she wanted me to find her.\n\nPart 2 soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "shadow", "mystery story", "story", "shorts", "part 1"],
+  "series": "shadow-girl",
+  "part": 1,
+  "parts_total": 2,
+  "duration": 49.0,
+  "vo": {
+    "voice": "am_puck", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, on your tenth birthday..."], [2.4, "your shadow wakes up."],
+      [3.95, "It stands up..."], [5.55, "and becomes your best friend."], [7.25, "It carries your bag."], [8.85, "It plays tag with you."],
+      [10.45, "Tonight was my turn."], [12.05, "The lanterns flickered..."], [13.65, "my shadow stood up..."],
+      [15.25, "but it wasn't me."], [16.85, "It was a girl..."], [18.45, "holding a lantern."],
+      [20.05, "I waved. She didn't."], [21.65, "I danced. She facepalmed."],
+      [23.25, "Then she pointed..."], [24.85, "at the old clock tower."], [26.45, "Locked for a hundred years."],
+      [28.25, "She knelt down..."], [29.85, "and wrote two words."], [31.65, "Find me."],
+      [33.45, "So at midnight..."], [35.05, "we snuck to the tower."], [36.65, "The lock clicked..."], [38.25, "the door opened..."],
+      [39.85, "and inside was a girl..."], [41.65, "with no shadow."], [43.35, "She whispered..."]
+    ],
+    "special": [[45.05, "He took yours too.", "bf_emma", 0.92, null]]
+  },
+  "music": {
+    "sections": [[0, 3.95, "hook"], [3.95, 8.85, "pulse"], [8.85, 10.45, "comic"], [10.45, 12.05, "warm"], [12.05, 15.25, "mystery"],
+      [15.25, 20.05, "ominous"], [20.05, 23.25, "comic"], [23.25, 28.25, "mystery"], [28.25, 33.45, "build"],
+      [33.45, 36.65, "ominous"], [36.65, 41.65, "build"], [41.65, 45.05, "mystery"], [45.05, 49.0, "ominous"]],
+    "sfx": [
+      [0.0, "boom", 0.6], [0.15, "shimmer", 0.5], [0.5, "whoosh", 0.45], [0.7, "riser", 0.35],
+      [2.45, "whoosh", 0.4], [2.5, "shimmer", 0.35, "rand", [5, 0.8]],
+      [4.2, "whoosh", 0.3], [5.4, "pop", 0.3], [6.55, "pop", 0.6], [6.57, "shimmer", 0.4],
+      [7.4, "clack", 0.18, "rand", [5, 1.4]], [8.3, "boing", 0.4], [8.9, "whoosh", 0.3], [9.6, "whoosh", 0.25], [10.5, "shimmer", 0.4], [10.6, "pop", 0.35],
+      [12.1, "tick", 0.15, "rand", [6, 1.4]], [12.6, "whoosh_down", 0.35],
+      [13.7, "riser", 0.4], [13.8, "rumble", 0.3], [15.25, "whoosh", 0.35], [15.9, "shimmer", 0.6], [15.92, "boom", 0.4],
+      [17.8, "pop", 0.2], [18.6, "shimmer", 0.35],
+      [20.6, "boing", 0.3], [21.0, "wahwah", 0.35], [21.7, "boing", 0.35, "rand", [3, 0.9]], [22.5, "bonk", 0.55],
+      [23.3, "whoosh", 0.35], [24.0, "shimmer", 0.3], [24.9, "longrumble", 0.4], [26.5, "clack", 0.3], [26.6, "rumble", 0.25],
+      [28.3, "whoosh_down", 0.3], [29.85, "shimmer", 0.35, "rand", [4, 1.5]], [31.65, "boom", 0.55], [31.67, "shimmer", 0.6],
+      [33.9, "bigboom", 0.8], [33.92, "shimmer", 0.4],
+      [35.1, "clack", 0.12, "rand", [6, 1.4]], [37.1, "tick", 0.5], [37.15, "crack", 0.35], [37.5, "clack", 0.45], [37.8, "clack", 0.35],
+      [38.35, "longrumble", 0.35], [38.6, "whoosh", 0.3], [38.9, "shimmer", 0.6], [39.9, "riser", 0.3],
+      [41.7, "shimmer", 0.3], [43.4, "whoosh_down", 0.25], [46.0, "boom", 0.35],
+      [47.05, "bigboom", 0.85], [47.1, "growl", 0.5], [47.15, "longrumble", 0.5], [47.6, "shimmer", 0.4], [47.5, "pop", 0.4]
+    ]
+  }
+}
