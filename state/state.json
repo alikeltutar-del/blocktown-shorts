@@ -14,20 +14,20 @@
       "title": "In This Town, a Stone Giant Chooses You at 12 (Part 1)",
       "series": "stone-giant",
       "part": 1,
-      "suggested_slot": "2026-12-16T08:12:43+03:00",
+      "suggested_slot": "2026-12-16T13:00:00+03:00",
       "handed_to_owner": "2026-12-16T07:55+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p1.mp4",
-      "published_by_owner": "2026-12-16T08:12:43+03:00 (owner, right after snowman)"
+      "published_by_owner": "scheduled by owner for 13:00 today"
     },
     {
       "story": "snowman-sunrise",
       "title": "In This Town, Snowmen Come Alive… Until Sunrise",
       "series": null,
       "part": null,
-      "suggested_slot": "2026-12-16T08:12:43+03:00",
+      "suggested_slot": "2026-12-16T08:12:00+03:00",
       "handed_to_owner": "2026-12-16T07:55+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4",
-      "published_by_owner": "2026-12-16T08:12:43+03:00 (owner, immediately)"
+      "published_by_owner": "2026-12-16 ~08:15 +03:00, public immediately"
     }
   ],
   "series": {
