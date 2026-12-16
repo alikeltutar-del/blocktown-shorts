@@ -1,0 +1,55 @@
+{
+  "id": "countdown-mountain-p1",
+  "title": "In This Town, the Number Above Your Head Counts Down (Part 1)",
+  "description": "In this town, everyone has a glowing number above their head. It counts down to the day you become a hero. ✨ Mine always said 9999... until one morning it said 1. Numbers never jump. At midnight it hit zero — and the mountain opened its eyes.\n\nPart 2 soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "countdown", "giant mountain", "mystery story", "story", "shorts", "part 1"],
+  "series": "countdown-mountain",
+  "part": 1,
+  "parts_total": 2,
+  "duration": 47.0,
+  "vo": {
+    "voice": "af_heart", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town,"], [1.2, "everyone has a number..."], [2.75, "above their head."],
+      [4.15, "It counts down..."], [5.65, "to the day you become a hero."],
+      [7.6, "Our baker stopped a flood..."], [9.3, "with bread."],
+      [10.7, "Mine said nine-nine-nine-nine."], [12.4, "Even the goose beat me."],
+      [14.3, "Then one morning..."], [15.8, "it said... one."], [17.3, "One day left."],
+      [18.8, "Numbers never jump."], [20.4, "The town panicked."], [22.0, "School got cancelled!"],
+      [23.65, "Mom bubble-wrapped me."], [25.35, "I tried to train."], [26.95, "I was not ready."],
+      [28.55, "At midnight..."], [30.15, "my number hit zero."], [31.8, "The ground shook."],
+      [33.45, "The mountain..."], [35.15, "opened its eyes."], [36.95, "It stood up."],
+      [38.65, "And above its head..."], [40.3, "was a number too."], [41.9, "Zero."],
+      [43.55, "Is it here... for me?"]
+    ]
+  },
+  "music": {
+    "sections": [[0, 4.15, "hook"], [4.15, 7.6, "pulse"], [7.6, 10.7, "comic"], [10.7, 14.3, "comic"], [14.3, 15.8, "warm"],
+      [15.8, 18.8, "mystery"], [18.8, 20.4, "build"], [20.4, 28.55, "comic"], [28.55, 31.8, "ominous"],
+      [31.8, 36.95, "storm"], [36.95, 41.9, "epic"], [41.9, 47.0, "ominous"]],
+    "sfx": [
+      [0.0, "boom", 0.55], [0.1, "shimmer", 0.6], [0.5, "riser", 0.3], [1.3, "shimmer", 0.35, "rand", [5, 1.2]],
+      [2.8, "whoosh", 0.4], [3.0, "pop", 0.25, "rand", [6, 1.0]],
+      [4.6, "tick", 0.45], [4.77, "pop", 0.55], [4.8, "shimmer", 0.45],
+      [5.7, "whoosh", 0.3], [5.9, "shimmer", 0.55], [6.0, "pop", 0.2, "rand", [6, 1.4]],
+      [7.6, "whoosh", 0.35], [7.8, "rumble", 0.3], [8.2, "clack", 0.15, "rand", [6, 1.0]], [9.4, "boing", 0.45], [9.7, "pop", 0.35],
+      [10.75, "wahwah", 0.4], [12.85, "bonk", 0.3], [12.9, "clack", 0.35, "rand", [5, 1.2]], [13.5, "boing", 0.3],
+      [14.35, "shimmer", 0.35], [14.6, "whoosh_down", 0.2],
+      [16.05, "whoosh", 0.3], [16.12, "boom", 0.55], [16.14, "shimmer", 0.6], [17.35, "riser", 0.35], [17.4, "rumble", 0.25],
+      [18.85, "whoosh", 0.3], [19.2, "tick", 0.2, "rand", [4, 1.0]],
+      [20.45, "whoosh", 0.4], [20.6, "clack", 0.25, "rand", [10, 1.4]], [21.2, "boing", 0.35],
+      [22.05, "pop", 0.4, "rand", [6, 1.4]], [22.1, "shimmer", 0.4],
+      [24.3, "pop", 0.6], [24.9, "pop", 0.5], [24.0, "boing", 0.25],
+      [25.4, "clack", 0.3, "rand", [5, 1.2]], [26.2, "wahwah", 0.3],
+      [27.2, "whoosh", 0.35], [27.55, "bonk", 0.7], [27.57, "boom", 0.3], [27.8, "boing", 0.3],
+      [29.05, "bigboom", 0.8], [29.07, "shimmer", 0.4],
+      [30.6, "boom", 0.6], [30.62, "shimmer", 0.7], [30.9, "riser", 0.3],
+      [31.8, "longrumble", 0.8], [31.85, "rumble", 0.6], [32.6, "crack", 0.3],
+      [33.5, "longrumble", 0.5], [33.6, "riser", 0.35],
+      [35.45, "bigboom", 0.85], [35.5, "growl", 0.55], [35.52, "shimmer", 0.4],
+      [37.0, "longrumble", 0.9], [37.1, "bigboom", 0.6], [37.4, "crack", 0.4, "rand", [4, 1.2]],
+      [38.7, "longriser", 0.45], [40.4, "boom", 0.5], [40.42, "shimmer", 0.7],
+      [41.9, "bigboom", 0.9], [41.93, "shimmer", 0.6], [43.6, "whoosh_down", 0.3], [45.2, "pop", 0.4], [45.25, "shimmer", 0.35]
+    ]
+  }
+}

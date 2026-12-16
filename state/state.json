@@ -65,6 +65,15 @@
       "suggested_slot": "2026-12-17T13:00:00+03:00",
       "handed_to_owner": "2026-12-16T22:29+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p2.mp4"
+    },
+    {
+      "story": "countdown-mountain-p1",
+      "title": "In This Town, the Number Above Your Head Counts Down (Part 1)",
+      "series": "countdown-mountain",
+      "part": 1,
+      "suggested_slot": "2026-12-17T19:00:00+03:00",
+      "handed_to_owner": "2026-12-17T01:45+03:00",
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/countdown-mountain-p1.mp4"
     }
   ],
   "series": {
@@ -80,10 +89,18 @@
     "shadow-girl": {
       "parts_total": 2,
       "next_part": 2,
-      "posts_since_last": 2,
+      "posts_since_last": 3,
       "gap": 3,
       "open": true,
       "bible": "Hero: unnamed boy narrator (voice am_puck), light skin, auburn swoop hair (#7a3a1e), green eyes, green hoodie (#3fae6a, trim #23704a), dark pants, red shoes, wore a pink party hat on his 10th birthday. Rule: on your 10th birthday your shadow peels off the ground and becomes your best friend (shadows = flat dark #0b0716 blocky silhouettes, pale-blue glowing eyes, violet aura). His shadow was NOT his: a girl's shadow with pigtails, a skirt, gold glowing eyes and a glowing gold lantern (comedy: he waved, she didn't; he danced, she facepalmed). She pointed at the clock tower (door chained & padlocked for 100 years) and wrote FIND ME in glowing gold letters on the cobbles. At midnight the lock clicked, the door opened onto gold light: inside stood the real girl (pale skin, lavender-silver pigtails, violet eyes, purple tee + purple skirt, holding an UNLIT lantern) with NO shadow. She whispered (voice bf_emma): 'He took yours too.' Last shot: the Shadow Keeper, a giant thin top-hat shadow with white glowing eyes, rose behind the clock tower. Part 2: who the girl is (trapped 100 years since the Keeper took her shadow), the hero has no shadow of his own, they must get both shadows back from the Keeper (lantern light / clock / midnight could be the weapon); must pay off and feel complete."
+    },
+    "countdown-mountain": {
+      "parts_total": 2,
+      "next_part": 2,
+      "posts_since_last": 0,
+      "gap": 2,
+      "open": true,
+      "bible": "Hero: unnamed GIRL narrator (voice af_heart), dark brown skin (#8d5a3b), black bun hair, amber-brown eyes, coral-orange hoodie (#ff7a45, trim #b8461f), teal pants (#24586a), yellow shoes. Rule: everyone has a glowing gold number floating above their head that counts down the days to the day you become a hero; after your hero day it turns into a gold star. Big numbers look dim silver-grey. The baker (big, white chef hat, brown mustache, holds a baguette) has a gold star: he once stopped a flood with a wall of bread. Sidekick/comedy: Honk, a white goose with orange beak and angry brows, number 12, honks at her, laughs at her, sits on things. Mom (blue tee, bun) bubble-wrapped her. Her number was always 9999 (dim) until one morning it jumped to 1 (numbers never jump). Town panicked, school cancelled, she tried to train (pushing a crate, goose on top) and faceplanted. At midnight her number hit 0, the ground shook, the big snow-capped mountain behind town opened two glowing icy-blue eyes, stood up on rock legs (arms of rock), and above ITS head floated a huge gold 0 too. Last line: 'Is it here... for me?' PART 2: why both are 0 — e.g. the mountain giant's hero day is also today; it is scared/lost/needs help (or it came for her because she is the only one who can do something); her bravest act (talking to it, climbing it, helping it) makes both numbers turn into gold stars; Honk should get a funny payoff; must feel complete."
     }
   },
   "used_concepts": [
@@ -92,7 +109,8 @@
     "once a year the Moon comes down to the town square; this year it can't get back up before midnight; smallest kid (glasses, teal cap, orange hoodie) sees it's scared of heights, climbs on top, tells a joke, it laughs and floats, carries him up and sets him on the clock tower (standalone, funny+heart)",
     "turning 10, your shadow wakes up and becomes your best friend; boy's shadow is a girl's shadow with a lantern, leads him to the clock tower locked 100 years, girl inside has no shadow, giant top-hat Shadow Keeper (2-part, mystery+comedy, night plaza + tower door)",
     "turning 10, a dragon egg chooses you; kids get fire/ice dragons, narrator (swoop brown hair, green hoodie) gets a rooster named Nugget; everyone laughs; one morning the sun doesn't rise, dragons' fire fails, town freezes; Nugget climbs the clock tower and crows, the sleepy Sun (with a face) wakes up; dragons bow (standalone, funny+heart, 61 s)",
-    "stone-giant part 2: three Storm Brothers (ice/sand/lightning); tiny Pebble can't grow, stones gone; the whole town gives him one stone each, colossus made of all of us, ONE CLAP; every kid keeps one stone just in case (final part, heart+epic)"
+    "stone-giant part 2: three Storm Brothers (ice/sand/lightning); tiny Pebble can't grow, stones gone; the whole town gives him one stone each, colossus made of all of us, ONE CLAP; every kid keeps one stone just in case (final part, heart+epic)",
+    "glowing number above every head counts down to your hero day; girl narrator's 9999 jumps to 1; goose Honk has 12; baker stopped a flood with bread; mom bubble-wraps her; at 0 the mountain opens its eyes, stands up, and has a 0 above its head too (2-part, comedy+mystery, night/day plaza + giant mountain)"
   ],
   "pending": [],
   "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7).",
