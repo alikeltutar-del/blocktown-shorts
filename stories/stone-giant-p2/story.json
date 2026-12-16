@@ -1,0 +1,46 @@
+{
+  "id": "stone-giant-p2",
+  "title": "In This Town, a Stone Giant Chooses You at 12 (Part 2)",
+  "description": "My tiny stone giant beat the Storm King... but he had THREE brothers. ⛈️ And Pebble's stones were gone. So the whole town gave him one stone each. 🪨\nThe end of Pebble's story — did you see Part 1?\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "stone giant", "part 2", "story", "shorts"],
+  "series": {"id": "stone-giant", "part": 2, "of": 2},
+  "duration": 52.6,
+  "vo": {
+    "voice": "am_michael", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, my tiny giant beat the Storm King."],
+      [3.85, "But he had brothers."], [5.65, "Three of them."],
+      [7.65, "Pebble tried to grow again..."], [9.4, "Nothing."], [10.85, "His stones were gone."], [12.45, "The brothers laughed."],
+      [13.95, "Ice. Sand. Lightning."], [15.65, "Our giants were still hurt."], [17.35, "Everyone gave up."],
+      [19.05, "But I remembered..."], [20.65, "how Pebble got big."], [22.35, "One stone at a time."],
+      [23.95, "So I gave him one."], [25.55, "Mia gave one."], [26.95, "Leo gave one."], [28.35, "Then the whole town did."],
+      [31.45, "Pebble started to glow..."], [33.45, "and grow..."],
+      [35.05, "Bigger than before."], [36.65, "Made of all of us."],
+      [38.45, "The brothers attacked."], [40.15, "Three storms..."], [41.55, "One clap."],
+      [43.65, "Every stone went home."], [45.65, "And now every kid in town..."], [47.65, "keeps one stone."], [49.65, "Just in case."]
+    ]
+  },
+  "music": {
+    "sections": [[0, 3.8, "epic"], [3.8, 7.6, "ominous"], [7.6, 9.35, "build"], [9.35, 10.85, "comic"], [10.85, 12.45, "sad"], [12.45, 13.9, "ominous"],
+      [13.9, 19.05, "storm"], [17.35, 19.05, "sad"], [19.05, 20.65, "hope"], [20.65, 23.95, "warm"], [23.95, 28.35, "hope"], [26.95, 27.9, "comic"],
+      [28.35, 35.0, "build"], [35.0, 41.55, "epic"], [41.55, 43.6, "epic"], [43.6, 52.6, "resolve"], [47.65, 52.6, "warm"]],
+    "sfx": [
+      [0.0, "rumble", 0.7], [0.2, "growl", 0.5], [0.95, "whoosh", 0.7], [1.25, "bigboom", 1.4], [1.25, "crack", 0.8], [1.8, "shimmer", 0.4],
+      [3.85, "longrumble", 0.8], [4.35, "thunder", 0.8, -0.5], [5.15, "thunder", 0.7, 0.5],
+      [5.75, "boom", 0.8, -0.5], [6.25, "boom", 0.8], [6.75, "boom", 0.8, 0.5], [7.2, "thunder", 0.5],
+      [7.65, "riser", 0.45], [9.35, "pop", 0.6], [9.45, "wahwah", 0.35], [10.05, "bonk", 0.6],
+      [12.45, "growl", 0.7, -0.5], [12.75, "growl", 0.7, 0.5], [13.05, "growl", 0.6],
+      [13.95, "whoosh", 0.6, -0.5], [14.5, "whoosh_down", 0.6], [15.05, "thunder", 1.0, 0.5], [15.07, "crack", 0.9, 0.5],
+      [16.55, "thunder", 0.5, -0.5], [19.75, "shimmer", 0.35],
+      [21.0, "clack", 0.15], [23.2, "clack", 0.3], [23.3, "pop", 0.3],
+      [24.5, "whoosh", 0.35], [25.1, "shimmer", 0.5], [25.15, "pop", 0.4], [26.35, "shimmer", 0.45],
+      [27.1, "whoosh", 0.4], [27.55, "bonk", 0.8], [28.0, "shimmer", 0.4], [28.0, "pop", 0.3],
+      [28.6, "clack", 0.12, "rand", [70, 2.6]], [28.6, "longriser", 0.5],
+      [31.5, "clack", 0.12, "rand", [70, 3.2]], [31.5, "longriser", 0.55],
+      [35.0, "bigboom", 1.3], [35.0, "rumble", 0.8], [35.8, "growl", 0.6], [35.85, "shimmer", 0.4],
+      [38.5, "thunder", 0.8, -0.5], [38.75, "growl", 0.6], [39.55, "thunder", 0.8, 0.5], [39.5, "rumble", 0.6],
+      [40.2, "riser", 0.5], [41.55, "whoosh", 0.8], [41.85, "bigboom", 1.5], [41.85, "crack", 1.0], [42.1, "longrumble", 0.7], [42.4, "shimmer", 0.5],
+      [44.1, "shimmer", 0.3], [44.6, "pop", 0.2], [45.0, "pop", 0.2], [50.25, "pop", 0.4], [51.2, "shimmer", 0.35]
+    ]
+  }
+}
