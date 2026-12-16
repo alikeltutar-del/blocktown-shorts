@@ -56,21 +56,31 @@
       "handed_to_owner": "2026-12-16T16:45+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/dragon-egg-rooster.mp4",
       "note": "made on owner's direct request, 61 s (owner asked for ~1:00-1:05)"
+    },
+    {
+      "story": "stone-giant-p2",
+      "title": "In This Town, a Stone Giant Chooses You at 12 (Part 2)",
+      "series": "stone-giant",
+      "part": 2,
+      "suggested_slot": "2026-12-17T13:00:00+03:00",
+      "handed_to_owner": "2026-12-16T22:29+03:00",
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p2.mp4"
     }
   ],
   "series": {
     "stone-giant": {
       "parts_total": 2,
-      "next_part": 2,
-      "posts_since_last": 3,
+      "next_part": null,
+      "posts_since_last": 0,
       "gap": 2,
-      "open": true,
-      "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve."
+      "open": false,
+      "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve. PART 2 (final, made): the three Storm Brothers (ice brother: blue-grey rock, cyan cracks; sand brother: tan rock, orange cracks; lightning brother: dark indigo rock, yellow cracks; all horned, red eyes, ~100 units tall) rose behind the town. Pebble tried to grow: nothing, his stones were used up. Brothers laughed, the fire/ice giants were still hurt, everyone gave up. Narrator remembered 'one stone at a time' and gave Pebble one stone, Mia gave one, Leo threw one (bonk on Pebble's head), then the whole town (1,000+ stones). Pebble became a colossus 'made of all of us' and beat all three with ONE CLAP (gold shockwave). Dawn: every stone went home; now every kid in town keeps one stone, just in case. THE END.",
+      "completed": "2026-12-17 13:00 slot (part 2 final)"
     },
     "shadow-girl": {
       "parts_total": 2,
       "next_part": 2,
-      "posts_since_last": 1,
+      "posts_since_last": 2,
       "gap": 3,
       "open": true,
       "bible": "Hero: unnamed boy narrator (voice am_puck), light skin, auburn swoop hair (#7a3a1e), green eyes, green hoodie (#3fae6a, trim #23704a), dark pants, red shoes, wore a pink party hat on his 10th birthday. Rule: on your 10th birthday your shadow peels off the ground and becomes your best friend (shadows = flat dark #0b0716 blocky silhouettes, pale-blue glowing eyes, violet aura). His shadow was NOT his: a girl's shadow with pigtails, a skirt, gold glowing eyes and a glowing gold lantern (comedy: he waved, she didn't; he danced, she facepalmed). She pointed at the clock tower (door chained & padlocked for 100 years) and wrote FIND ME in glowing gold letters on the cobbles. At midnight the lock clicked, the door opened onto gold light: inside stood the real girl (pale skin, lavender-silver pigtails, violet eyes, purple tee + purple skirt, holding an UNLIT lantern) with NO shadow. She whispered (voice bf_emma): 'He took yours too.' Last shot: the Shadow Keeper, a giant thin top-hat shadow with white glowing eyes, rose behind the clock tower. Part 2: who the girl is (trapped 100 years since the Keeper took her shadow), the hero has no shadow of his own, they must get both shadows back from the Keeper (lantern light / clock / midnight could be the weapon); must pay off and feel complete."
@@ -81,7 +91,8 @@
     "first snow, every snowman alive until sunrise; girl keeps her small snowman Button alive by chasing the clock tower's shadow all day (snow town, standalone, funny+heart)",
     "once a year the Moon comes down to the town square; this year it can't get back up before midnight; smallest kid (glasses, teal cap, orange hoodie) sees it's scared of heights, climbs on top, tells a joke, it laughs and floats, carries him up and sets him on the clock tower (standalone, funny+heart)",
     "turning 10, your shadow wakes up and becomes your best friend; boy's shadow is a girl's shadow with a lantern, leads him to the clock tower locked 100 years, girl inside has no shadow, giant top-hat Shadow Keeper (2-part, mystery+comedy, night plaza + tower door)",
-    "turning 10, a dragon egg chooses you; kids get fire/ice dragons, narrator (swoop brown hair, green hoodie) gets a rooster named Nugget; everyone laughs; one morning the sun doesn't rise, dragons' fire fails, town freezes; Nugget climbs the clock tower and crows, the sleepy Sun (with a face) wakes up; dragons bow (standalone, funny+heart, 61 s)"
+    "turning 10, a dragon egg chooses you; kids get fire/ice dragons, narrator (swoop brown hair, green hoodie) gets a rooster named Nugget; everyone laughs; one morning the sun doesn't rise, dragons' fire fails, town freezes; Nugget climbs the clock tower and crows, the sleepy Sun (with a face) wakes up; dragons bow (standalone, funny+heart, 61 s)",
+    "stone-giant part 2: three Storm Brothers (ice/sand/lightning); tiny Pebble can't grow, stones gone; the whole town gives him one stone each, colossus made of all of us, ONE CLAP; every kid keeps one stone just in case (final part, heart+epic)"
   ],
   "pending": [],
   "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7).",
