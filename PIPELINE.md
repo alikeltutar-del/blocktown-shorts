@@ -6,8 +6,8 @@ The owner loved the first video (stories/stone-giant-p1). Keep that quality bar 
 
 ## Posting schedule (Europe/Istanbul)
 Four slots per day: **01:00** and **04:00** (US evening: 17:00/20:00 New York), **13:00** and **19:00** (Turkey).
-A scheduled run fires ~3 h before each slot and prepares exactly ONE video for the next free slot,
-uploading it as private with `publish_at` = the slot time, so YouTube publishes it on time.
+A scheduled run fires ~3 h before each slot and prepares exactly ONE video for the next free slot and sends the file to the owner,
+who uploads it himself and schedules it for that slot (no automatic upload).
 
 ## Series rules (from the owner — follow exactly)
 - Mostly **2-part** stories, sometimes **3-part**, sometimes a **single** standalone Short.
@@ -62,13 +62,9 @@ uploading it as private with `publish_at` = the slot time, so YouTube publishes 
 1. Setup: attach repo (`add_repo alikeltutar-del/blocktown-shorts`, access push), clone to /home/claude/blocktown-shorts,
    `npm install three@0.170.0`, link playwright (`ln -sf /opt/npm-tools/node_modules/playwright node_modules/playwright`, same for playwright-core),
    `pip install --break-system-packages -q kokoro-onnx soundfile`, start `python3 -m http.server 8123` in the repo root (background).
-2. **Pending uploads first.** `state.pending` lists finished videos already on the `media` branch that YouTube has not received yet
-   (e.g. the Windsor plan's daily upload limit was hit). If any pending item exists, upload the oldest one for the next free slot
-   (step 7, skip the git part — its raw URL is stored in the item), move it to `posts`, and only then continue. If the upload fails again
-   because of the daily limit, do NOT make a new video when 2 or more items are already pending; report and stop.
-   A pending item with a `slot` keeps that slot while it is still at least 15 min away; other runs must not book it.
-   Windsor errors saying "daily YouTube upload limit" reset at midnight Pacific Time (11:00 Istanbul).
-3. Read `state/state.json`, decide the slot (next slot ≥ now + 90 min with nothing booked) and what to make (series rules above).
+2. **No automatic YouTube upload (owner's decision, 2026-12-16).** The owner uploads every video himself, because the free Windsor
+   plan allows only 1 YouTube upload a day. Never call Windsor `youtube_upload_video`. Each run makes one video and hands it to him (step 7).
+3. Read `state/state.json`, decide the suggested slot (next slot ≥ now + 90 min not already used by an entry in `state.posts`) and what to make (series rules above).
 4. Write `stories/<id>/story.js` + `story.json` (copy the stone-giant files as a template; `story.json` holds title, description, tags,
    series info, duration, VO lines with start times, music sections and sfx — moods: hook, pulse, mystery, comic, warm, storm, chase, hope,
    build, epic, resolve, sad, ominous, silence; sfx: boom, bigboom, rumble, longrumble, whoosh, whoosh_down, shimmer, thunder, crack, pop,
@@ -78,20 +74,22 @@ uploading it as private with `publish_at` = the slot time, so YouTube publishes 
 6. `node tools/render.mjs <id>` (≈ 1 s per frame; run in background with nohup and poll), `python3 tools/vo.py <id>` (fix any OVER line),
    `python3 tools/audio.py <id>`, `bash tools/finalize.sh <id>` → `out/<id>/final.mp4` (must be < 95 MB).
    Check 6 stills of final.mp4 before publishing.
-7. Publish: put the file on the `media` branch and upload from its raw URL:
+7. Hand over: put the file on the `media` branch (a backup download link), then send it to the owner.
    ```
    git fetch --depth 1 origin media
    git checkout --orphan media-tmp && git rm -rf --cached . -q
-   git checkout origin/media -- v/ 2>/dev/null; git rm -rq --cached v 2>/dev/null   # bring back files still pending
-   rm -f v/<every story that is NOT in state.pending>.mp4                          # drop already-uploaded ones
+   git checkout origin/media -- v/ 2>/dev/null; git rm -rq --cached v 2>/dev/null   # keep earlier files
+   rm -f v/<stories handed over more than 3 days ago>.mp4                         # keep the branch small
    mkdir -p v && cp out/<id>/final.mp4 v/<id>.mp4 && git add -f v/ && git commit -qm "media <id>"
    git push -f origin media-tmp:media && git checkout -q -f main && git branch -D media-tmp && rm -rf v
    ```
    Commit any engine/ changes BEFORE this step: `git checkout -f main` throws away uncommitted edits to tracked files.
-   URL: `https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/<id>.mp4` (check with `curl -sI` that it is 200).
-   Then Windsor `youtube_upload_video` with account `206821`, title, description (+ hashtags #inthistown #robloxstory #shorts),
-   tags, `category_id` "24", `made_for_kids` **false** (owner's decision), `privacy_status` "private", `publish_at` = slot (ISO with +03:00).
-   If the upload fails (limit or other error), add the item to `state.pending` with its raw URL, title, description, tags, story id and series info.
-8. Update `state/state.json` (post entry with video id, slot, series counters, used concept, bible) and commit + push `main`
-   (`git -c push.negotiate=true push origin main`). Never commit `out/`, models or node_modules.
-9. Report in one short Turkish message: title, slot, part info, YouTube link. If any step failed, say exactly what and leave the slot free.
+   Link: `https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/<id>.mp4` (check with `curl -sI` that it is 200).
+   Copy the video to a file named with letters, digits, spaces and `-` only (e.g. `Blocktown - <short name>.mp4`) and send it with
+   `SendUserFile` (status proactive, display attach).
+8. Update `state/state.json`: add a `posts` entry {story, title, series, part, suggested_slot, handed_to_owner: <time>, url}; treat the video
+   as posted at its suggested slot for the series counters (increment `posts_since_last` of every OTHER open series, reset the one just made);
+   add the used concept and bible. Commit + push `main` (`git -c push.negotiate=true push origin main`). Never commit `out/`, models or node_modules.
+9. Tell the owner in Turkish with `SendUserMessage` AND `PushNotification` (inside <routine_summary>): title, description, tags,
+   suggested publish time (Europe/Istanbul), part info, the download link, and the upload settings (Shorts, not made for kids, category Entertainment = "Eğlence").
+   If any step failed, say exactly what.
