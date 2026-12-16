@@ -28,13 +28,22 @@
       "handed_to_owner": "2026-12-16T07:55+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4",
       "published_by_owner": "2026-12-16 ~08:15 +03:00, public immediately"
+    },
+    {
+      "story": "moon-joke",
+      "title": "In This Town, the Moon Comes Down Once a Year",
+      "series": null,
+      "part": null,
+      "suggested_slot": "2026-12-16T19:00:00+03:00",
+      "handed_to_owner": "2026-12-16T10:25+03:00",
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/moon-joke.mp4"
     }
   ],
   "series": {
     "stone-giant": {
       "parts_total": 2,
       "next_part": 2,
-      "posts_since_last": 0,
+      "posts_since_last": 1,
       "gap": 2,
       "open": true,
       "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve."
@@ -42,7 +51,8 @@
   },
   "used_concepts": [
     "turning 12, a stone giant chooses you; underdog tiny giant saves stones",
-    "first snow, every snowman alive until sunrise; girl keeps her small snowman Button alive by chasing the clock tower's shadow all day (snow town, standalone, funny+heart)"
+    "first snow, every snowman alive until sunrise; girl keeps her small snowman Button alive by chasing the clock tower's shadow all day (snow town, standalone, funny+heart)",
+    "once a year the Moon comes down to the town square; this year it can't get back up before midnight; smallest kid (glasses, teal cap, orange hoodie) sees it's scared of heights, climbs on top, tells a joke, it laughs and floats, carries him up and sets him on the clock tower (standalone, funny+heart)"
   ],
   "pending": [],
   "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7).",
