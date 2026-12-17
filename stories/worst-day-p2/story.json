@@ -1,0 +1,42 @@
+{
+  "id": "worst-day-p2",
+  "title": "In This Town, You Get a Superpower on Your Worst Day (Part 2)",
+  "description": "The Gloom made the whole town relive their worst day... except me. So I walked inside it. ☁️ It was raining on just one kid, with a birthday cake and no guests. I couldn't fight him. So I sat down and sang. Badly.\n\nThe end of the story! Follow for a new \"In This Town\" story every day.\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "superpower", "superhero story", "wholesome", "story", "shorts", "part 2"],
+  "series": "worst-day",
+  "part": 2,
+  "parts_total": 2,
+  "duration": 54.3,
+  "vo": {
+    "voice": "am_fenrir", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, your worst day..."], [2.0, "gives you a power."], [3.95, "The Gloom made everyone relive it."],
+      [5.65, "Everyone except me."], [7.25, "It threw its darkness at me."], [9.05, "Nothing."], [10.45, "It roared."], [12.05, "I sneezed."],
+      [13.45, "So I walked into the Gloom."], [15.15, "Inside, it was raining..."], [16.85, "on just one kid."],
+      [18.45, "He had a birthday cake..."], [20.15, "and no guests."],
+      [24.05, "That was his worst day."], [25.85, "The Gloom was his power."], [27.65, "I couldn't fight him."],
+      [29.35, "So I sat down..."], [30.95, "and sang happy birthday."], [32.65, "Badly."], [34.05, "He laughed."],
+      [35.65, "Then Ruby came. Then Ben."], [37.35, "Then the whole town."], [39.05, "The rain stopped."],
+      [40.75, "The Gloom turned into... confetti!"], [42.45, "Turns out, you get a power..."], [44.25, "on your best day too."],
+      [46.05, "My hands started to glow."], [47.85, "My power? I end bad days."], [50.55, "And nobody misses Theo's party now."]
+    ],
+    "special": [[21.75, "Nobody came to my party.", "am_puck", 0.88, null]]
+  },
+  "music": {
+    "sections": [[0, 3.95, "ominous"], [3.95, 7.25, "sad"], [7.25, 10.45, "storm"], [9.05, 10.45, "comic"], [10.45, 12.05, "storm"], [12.05, 13.45, "comic"],
+      [13.45, 16.85, "mystery"], [16.85, 27.65, "sad"], [27.65, 30.95, "build"], [30.95, 34.05, "comic"], [34.05, 39.05, "hope"],
+      [39.05, 42.45, "epic"], [42.45, 47.85, "warm"], [47.85, 50.55, "epic"], [50.55, 54.3, "resolve"]],
+    "sfx": [
+      [0.0, "rumble", 0.5], [0.05, "growl", 0.5], [2.1, "whoosh", 0.3], [4.0, "whoosh_down", 0.25],
+      [7.7, "longriser", 0.35], [8.7, "bigboom", 0.6], [8.72, "crack", 0.4], [9.3, "pop", 0.3], [9.6, "wahwah", 0.3],
+      [10.6, "growl", 0.8], [10.62, "longrumble", 0.6], [12.7, "pop", 0.6], [12.75, "boing", 0.4],
+      [13.5, "whoosh", 0.3], [15.2, "whoosh_down", 0.4], [15.3, "rumble", 0.2],
+      [18.5, "shimmer", 0.2], [20.2, "whoosh_down", 0.2], [24.1, "rumble", 0.3], [26.0, "growl", 0.35], [26.1, "longrumble", 0.3],
+      [27.9, "tick", 0.12, 0, [2, 0.8]], [29.5, "pop", 0.2], [31.2, "tick", 0.12, 0, [4, 1.2]], [32.8, "wahwah", 0.45], [33.3, "boing", 0.3],
+      [34.1, "pop", 0.35], [35.8, "whoosh", 0.5], [36.3, "boom", 0.35], [37.5, "pop", 0.2, "rand", [8, 1.4]],
+      [39.1, "shimmer", 0.4], [40.8, "pop", 0.7], [40.85, "shimmer", 0.6], [40.9, "pop", 0.3, "rand", [10, 1.4]], [41.0, "bigboom", 0.4],
+      [45.4, "riser", 0.3], [46.1, "shimmer", 0.7], [46.15, "longriser", 0.3], [48.65, "pop", 0.6], [48.67, "shimmer", 0.5], [48.7, "boom", 0.4],
+      [52.0, "whoosh", 0.25], [52.2, "pop", 0.3, "rand", [6, 1.0]], [52.8, "shimmer", 0.4]
+    ]
+  }
+}

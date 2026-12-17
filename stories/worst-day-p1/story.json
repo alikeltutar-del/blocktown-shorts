@@ -1,0 +1,41 @@
+{
+  "id": "worst-day-p1",
+  "title": "In This Town, You Get a Superpower on Your Worst Day (Part 1)",
+  "description": "In this town, you get a superpower on the worst day of your life. ⚡ Ruby lost her kite, now she flies. Ben got lost in a cave, now he glows. Me? I've never had a bad day. No power... and powers don't work on me. Then the Gloom came.\n\nPart 2 soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "superpower", "superhero story", "story", "shorts", "part 1"],
+  "series": "worst-day",
+  "part": 1,
+  "parts_total": 2,
+  "duration": 50.0,
+  "vo": {
+    "voice": "am_fenrir", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, you get a superpower..."], [1.95, "on the worst day of your life."], [3.95, "Your power matches your day."],
+      [5.55, "Ruby lost her kite..."], [7.25, "now she can fly."], [8.85, "Ben got lost in a dark cave..."], [10.55, "now he glows."],
+      [12.05, "Our teacher sat in traffic..."], [13.65, "for six hours."], [15.05, "Now he teleports."],
+      [16.55, "And me?"], [18.05, "Nothing."], [19.55, "I've never had a really bad day."], [21.35, "And powers don't work on me."],
+      [23.05, "A fireball hit me once..."], [24.85, "it just... fizzled."], [26.25, "They call me Lucky."], [27.95, "I don't feel lucky."],
+      [29.65, "Then the Gloom came."], [31.35, "Wherever it went..."], [33.25, "people relived their worst day."],
+      [35.25, "Ruby fell."], [36.95, "Ben's glow went out."], [38.55, "Every hero in town cried."],
+      [40.25, "Everyone... except me."], [41.95, "The Gloom stopped."], [43.65, "It turned... to me."]
+    ],
+    "special": [[45.25, "Why aren't YOU crying?", "am_onyx", 0.85, "villain"]]
+  },
+  "music": {
+    "sections": [[0, 3.95, "hook"], [3.95, 8.85, "pulse"], [8.85, 10.55, "mystery"], [10.55, 12.05, "hope"], [12.05, 16.55, "comic"],
+      [16.55, 19.55, "sad"], [19.55, 26.25, "comic"], [26.25, 29.65, "sad"], [29.65, 35.25, "ominous"], [35.25, 40.25, "storm"],
+      [40.25, 43.65, "mystery"], [43.65, 48.05, "ominous"], [48.05, 50.0, "build"]],
+    "sfx": [
+      [0.0, "whoosh", 0.6], [0.05, "shimmer", 0.5], [0.8, "whoosh", 0.4], [2.0, "riser", 0.3], [2.75, "pop", 0.5], [2.8, "shimmer", 0.4],
+      [4.0, "whoosh", 0.25, "rand", [4, 1.4]], [5.6, "whoosh_down", 0.3], [7.45, "whoosh", 0.7], [7.5, "shimmer", 0.6],
+      [8.9, "rumble", 0.25], [10.55, "shimmer", 0.7], [10.6, "boom", 0.4],
+      [12.3, "tick", 0.15, 0, [6, 2.5]], [13.0, "boing", 0.3], [14.2, "wahwah", 0.35], [15.4, "pop", 0.7], [15.42, "shimmer", 0.5], [15.6, "pop", 0.2, "rand", [6, 1.0]],
+      [18.4, "pop", 0.2], [18.9, "wahwah", 0.25], [20.2, "whoosh_down", 0.4], [20.25, "crack", 0.6], [20.3, "bonk", 0.4],
+      [21.4, "boing", 0.25, "rand", [5, 1.4]], [23.4, "whoosh", 0.5], [24.6, "whoosh", 0.4], [24.9, "pop", 0.4], [25.1, "wahwah", 0.3],
+      [26.3, "pop", 0.2, "rand", [4, 1.2]], [29.7, "longrumble", 0.6], [30.4, "growl", 0.5], [30.5, "bigboom", 0.5],
+      [31.4, "whoosh", 0.4], [32.0, "rumble", 0.4], [35.3, "whoosh_down", 0.6], [35.85, "boom", 0.5], [37.2, "whoosh_down", 0.3],
+      [38.6, "rumble", 0.35], [40.3, "shimmer", 0.3], [42.4, "bigboom", 0.6], [42.42, "growl", 0.6], [43.8, "longriser", 0.4], [45.25, "rumble", 0.5],
+      [48.1, "boom", 0.5], [48.5, "riser", 0.3]
+    ]
+  }
+}
