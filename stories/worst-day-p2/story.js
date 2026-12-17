@@ -352,5 +352,23 @@ export default function (E) {
     }
     return { flash, fade, extra, env, shk, bloomS, post: post2 };
   }
-  return { CAPS, DURATION, SEGMENTS, frame };
+  // =================== THUMBNAIL (cover) ===================
+  function coverText(lines, tag) { const z = W / 1080; hg.clearRect(0, 0, W, H); hg.drawImage(E.vig, 0, 0);
+    const txt = (s, x, y, size, fill, rot = 0) => { hg.save(); hg.translate(x, y); hg.rotate(rot); hg.font = `bold ${size}px Pop`; hg.textAlign = 'center'; hg.textBaseline = 'middle';
+      hg.lineJoin = 'round'; hg.lineWidth = size * .22; hg.strokeStyle = '#000'; hg.shadowColor = 'rgba(0,0,0,.75)'; hg.shadowBlur = size * .3; hg.shadowOffsetY = size * .08; hg.strokeText(s, 0, 0);
+      hg.shadowColor = 'transparent'; hg.fillStyle = fill; hg.fillText(s, 0, 0); hg.restore(); };
+    lines.forEach(([s, y, size, fill]) => txt(s, W / 2, H * y, size * z, fill, -.03));
+    if (tag) { hg.save(); hg.translate(W / 2, H * .055); hg.rotate(-.03); hg.fillStyle = '#ff3b3b'; hg.strokeStyle = '#000'; hg.lineWidth = 8 * z; hg.beginPath(); hg.roundRect(-150 * z, -44 * z, 300 * z, 88 * z, 22 * z); hg.fill(); hg.stroke();
+      hg.font = `bold ${58 * z}px Pop`; hg.textAlign = 'center'; hg.textBaseline = 'middle'; hg.fillStyle = '#fff'; hg.fillText(tag, 0, 4 * z); hg.restore(); }
+    hg.textAlign = 'left'; }
+  function applyEnv(r) { E.setEnv(r.env ?? 0); (r.post || (() => {}))(); E.bloom.strength = r.bloomS ?? .6; camera.updateMatrixWorld(); }
+
+  function thumb(o = {}) { E.hideAll(); const r = frame(22.5);
+    theoAt(TP.x, TP.z, .15, { expr: 'worried', pitch: .1 }, { tears: true }); theo.userData.armL.rotation.set(-1.0, 0, .45); theo.userData.armR.rotation.set(-1.0, 0, -.45);
+    at(hero, -2.4, .8, .75, { sit: true, expr: 'smile', pitch: -.1 }, { y: -1.05 }); hero.userData.armL.rotation.set(-.9, 0, -.3); hero.userData.armR.rotation.set(-.9, 0, .3);
+    cam(V(o.cx ?? -.6, o.cy ?? 4.2, o.cz ?? 8.2), V(o.lx ?? -.4, o.ly ?? 2.6, 0), o.fov ?? 52);
+    keyFrom(3, 4, 6, 1.3, '#fff0e0'); rim(V(0, 20, -20), V(0, 4, 0), 1.8, '#9a80ff'); E.gold.color.set('#ffc060'); E.gold.position.set(-1.6, 2.6, 2.6); E.gold.intensity = 6;
+    applyEnv(r);
+    coverText([['NOBODY CAME', .13, 130, '#ffffff'], ['TO HIS PARTY...', .205, 124, '#ffd83a']], 'PART 2'); }
+  return { CAPS, DURATION, SEGMENTS, frame, thumb };
 }

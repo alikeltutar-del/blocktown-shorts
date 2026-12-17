@@ -347,5 +347,26 @@ export default function (E) {
     }
     return { flash, fade, extra, env, shk, bloomS, post };
   }
-  return { CAPS, DURATION, SEGMENTS, frame };
+  // =================== THUMBNAIL (cover) ===================
+  function coverText(lines, tag) { const z = W / 1080; hg.clearRect(0, 0, W, H); hg.drawImage(E.vig, 0, 0);
+    const txt = (s, x, y, size, fill, rot = 0) => { hg.save(); hg.translate(x, y); hg.rotate(rot); hg.font = `bold ${size}px Pop`; hg.textAlign = 'center'; hg.textBaseline = 'middle';
+      hg.lineJoin = 'round'; hg.lineWidth = size * .22; hg.strokeStyle = '#000'; hg.shadowColor = 'rgba(0,0,0,.75)'; hg.shadowBlur = size * .3; hg.shadowOffsetY = size * .08; hg.strokeText(s, 0, 0);
+      hg.shadowColor = 'transparent'; hg.fillStyle = fill; hg.fillText(s, 0, 0); hg.restore(); };
+    lines.forEach(([s, y, size, fill]) => txt(s, W / 2, H * y, size * z, fill, -.03));
+    if (tag) { hg.save(); hg.translate(W / 2, H * .055); hg.rotate(-.03); hg.fillStyle = '#ff3b3b'; hg.strokeStyle = '#000'; hg.lineWidth = 8 * z; hg.beginPath(); hg.roundRect(-150 * z, -44 * z, 300 * z, 88 * z, 22 * z); hg.fill(); hg.stroke();
+      hg.font = `bold ${58 * z}px Pop`; hg.textAlign = 'center'; hg.textBaseline = 'middle'; hg.fillStyle = '#fff'; hg.fillText(tag, 0, 4 * z); hg.restore(); }
+    hg.textAlign = 'left'; }
+  function applyEnv(r) { E.setEnv(r.env ?? 0); (r.post || (() => {}))(); E.bloom.strength = r.bloomS ?? .6; camera.updateMatrixWorld(); }
+
+  function thumb(o = {}) { E.hideAll(); const r = frame(41.0);
+    for (let i = 0; i < 10; i++) crowd[i].visible = false;
+    kids(3, 'cry', { n: 6, dz: -9, lx: 0, lz: 20 });
+    at(hero, 0, 0, 0, { expr: 'determined', pitch: -.3, armsOut: .25 });
+    setGloom(3, { c: V(0, o.gy ?? 30, o.gz ?? -78), eyes: 1, squint: .75, look: .15, pupilY: 1, es: o.es ?? 1 });
+    setFog(3, { R: 18, h: 3.5, a: .6, clear: 4.2 });
+    cam(V(0, o.cy ?? 3.0, o.cz ?? 11), V(0, o.ly ?? 11, -6), o.fov ?? 62);
+    keyFrom(0, 3, 6, 1.5, '#e0d0ff'); rim(V(0, 30, -40), V(0, 5, 0), 2.6, '#b070ff'); E.gold.color.set('#ffe0a0'); E.gold.position.set(0, 6, 3); E.gold.intensity = 7;
+    applyEnv(r);
+    coverText([['EVERYONE CRIED...', .125, 100, '#ffffff'], ['EXCEPT ME?!', .2, 150, '#ffd83a']], 'PART 1'); }
+  return { CAPS, DURATION, SEGMENTS, frame, thumb };
 }
