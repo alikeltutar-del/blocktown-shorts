@@ -92,6 +92,26 @@
       "suggested_slot": "2026-12-18T04:00:00+03:00",
       "handed_to_owner": "2026-12-17T16:31+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/statue-steps-p1.mp4"
+    },
+    {
+      "story": "worst-day-p1",
+      "title": "In This Town, You Get a Superpower on Your Worst Day (Part 1)",
+      "series": "worst-day",
+      "part": 1,
+      "suggested_slot": "2026-12-18T13:00:00+03:00",
+      "handed_to_owner": "2026-12-17T18:35+03:00",
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/worst-day-p1.mp4",
+      "note": "made on owner's direct request (both parts the same day); original script inspired only by the premise of a reference video the owner sent (powers from your worst day) - never copy other creators' scripts"
+    },
+    {
+      "story": "worst-day-p2",
+      "title": "In This Town, You Get a Superpower on Your Worst Day (Part 2)",
+      "series": "worst-day",
+      "part": 2,
+      "suggested_slot": "2026-12-19T13:00:00+03:00",
+      "handed_to_owner": "2026-12-17T18:57+03:00",
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/worst-day-p2.mp4",
+      "note": "pre-made; slot reserved, runs must skip this slot"
     }
   ],
   "series": {
@@ -116,7 +136,7 @@
     "countdown-mountain": {
       "parts_total": 2,
       "next_part": 2,
-      "posts_since_last": 2,
+      "posts_since_last": 3,
       "gap": 2,
       "open": true,
       "bible": "Hero: unnamed GIRL narrator (voice af_heart), dark brown skin (#8d5a3b), black bun hair, amber-brown eyes, coral-orange hoodie (#ff7a45, trim #b8461f), teal pants (#24586a), yellow shoes. Rule: everyone has a glowing gold number floating above their head that counts down the days to the day you become a hero; after your hero day it turns into a gold star. Big numbers look dim silver-grey. The baker (big, white chef hat, brown mustache, holds a baguette) has a gold star: he once stopped a flood with a wall of bread. Sidekick/comedy: Honk, a white goose with orange beak and angry brows, number 12, honks at her, laughs at her, sits on things. Mom (blue tee, bun) bubble-wrapped her. Her number was always 9999 (dim) until one morning it jumped to 1 (numbers never jump). Town panicked, school cancelled, she tried to train (pushing a crate, goose on top) and faceplanted. At midnight her number hit 0, the ground shook, the big snow-capped mountain behind town opened two glowing icy-blue eyes, stood up on rock legs (arms of rock), and above ITS head floated a huge gold 0 too. Last line: 'Is it here... for me?' PART 2: why both are 0 — e.g. the mountain giant's hero day is also today; it is scared/lost/needs help (or it came for her because she is the only one who can do something); her bravest act (talking to it, climbing it, helping it) makes both numbers turn into gold stars; Honk should get a funny payoff; must feel complete."
@@ -124,10 +144,19 @@
     "statue-steps": {
       "parts_total": 2,
       "next_part": 2,
-      "posts_since_last": 0,
+      "posts_since_last": 1,
       "gap": 3,
       "open": true,
       "bible": "Hero: unnamed GIRL narrator (voice af_bella), light skin (#f2c9a5), ginger/orange swoop hair (#d9792b) with a pink hair clip, green eyes, teal jacket (#1f9e94, trim #0f5f59, cream inner, yellow star emblem), dark purple pants, coral-red shoes, carries white chalk. Dad: big (scale 1.2), same ginger hair, brown mustache, maroon tee, coffee mug; blue nightcap at night; super calm ('Coincidence.'), snores. Her house: house #7 on the edge of the night plaza (front at z=33 facing the square), cream plaster, dark timber, teal shutters, red roof, flower box under her ground-floor window, wooden door with a gold ring knocker. Rule: the town's three stone statues take one step every night; nobody has ever seen them move; for 100 years the town just draws chalk X marks behind their heels. Statues (stone with cracks and moss, carved closed eyes; awake = eyes glow white-cyan): the KNIGHT (leader, ~12 units tall, helmet crest, cape, shield, sword), the LION (sandstone, blocky mane), the WIZARD (blue-grey, tall pointed hat, long beard, staff). She drew their trails on a map: all three lines meet at her house; one step left. Midnight: THUMP, THUMP, KNOCK KNOCK (knight's stone fist), Dad snoring upstairs. She opened the door: all three statues knelt/bowed, eyes opened, the knight spoke (bm_george, villain fx): 'We found you... Your Majesty.' She: 'My... WHAT?!' A faint glowing gold crown shimmered above her head. PART 2 should explain: she is the heir of the town's forgotten first queen (or the crown chose her); the statues are the old royal guard who walked 100 years to find her because something is coming; she gives her first royal order; Dad finally notices (comedy, still holding his mug); her order is kind/clever and saves the town; payoff must feel complete (e.g. statues return to the square now facing her window, chalk marks become a royal road)."
+    },
+    "worst-day": {
+      "parts_total": 2,
+      "next_part": null,
+      "posts_since_last": 0,
+      "gap": 3,
+      "open": false,
+      "bible": "Original Blocktown story (owner request). Rule: you get a superpower on the worst day of your life and it matches the day. Narrator Lucky (boy, voice am_fenrir): dark skin #7d4e33, black spiky hair, purple hoodie #6c4ad8, blue jeans, white shoes; never had a bad day, no power, powers don't work on him (fireball fizzles). Ruby (pink pigtails, sky-blue jacket, red scarf) lost her kite -> flies. Ben (green cap+tee) lost in a dark cave -> glows cyan. Teacher (grey hair, glasses, mustache, brown jacket) 6 h in traffic -> teleports. Fire kid (red hair, orange tee). The Gloom: giant dark purple cloud with glowing purple-white eyes; everyone it touches relives their worst day. P1 cliffhanger: 'Why aren't YOU crying?' (am_onyx villain). P2: darkness fizzles, it roars, he sneezes; inside it rains on one kid, Theo (blue hair, grey hoodie, pink party hat, voice am_puck): 'Nobody came to my party.' Lucky sits and sings happy birthday badly, Theo laughs, Ruby, Ben and the whole town come, Gloom turns into confetti, candles light. Powers also come on your BEST day: Lucky's hands glow gold, he ends bad days. THE END.",
+      "completed": "both parts made 2026-12-17; slots 2026-12-18 13:00 and 2026-12-19 13:00"
     }
   },
   "used_concepts": [
@@ -139,9 +168,10 @@
     "stone-giant part 2: three Storm Brothers (ice/sand/lightning); tiny Pebble can't grow, stones gone; the whole town gives him one stone each, colossus made of all of us, ONE CLAP; every kid keeps one stone just in case (final part, heart+epic)",
     "glowing number above every head counts down to your hero day; girl narrator's 9999 jumps to 1; goose Honk has 12; baker stopped a flood with bread; mom bubble-wraps her; at 0 the mountain opens its eyes, stands up, and has a 0 above its head too (2-part, comedy+mystery, night/day plaza + giant mountain)",
     "shadow-girl part 2: girl Luna trapped 100 years, her lantern only lights when her shadow comes back; lanterns go out one by one; Keeper's body full of stolen shadows' eyes; giving her shadow back = blazing lantern, all stolen shadows run home; Keeper becomes a tiny top-hat shadow that rides on the hero's head; Luna is 110 and in his class (final part, heart+comedy+epic)",
-    "three stone statues (knight, lion, wizard) take one step every night; town draws chalk marks for 100 years; girl maps their trails, all lines meet at her house; Dad says coincidence; midnight THUMP THUMP KNOCK; they bow, eyes open: 'We found you... Your Majesty' (2-part, mystery+comedy, day+night plaza + her house front)"
+    "three stone statues (knight, lion, wizard) take one step every night; town draws chalk marks for 100 years; girl maps their trails, all lines meet at her house; Dad says coincidence; midnight THUMP THUMP KNOCK; they bow, eyes open: 'We found you... Your Majesty' (2-part, mystery+comedy, day+night plaza + her house front)",
+    "you get a superpower on your worst day (matches the day: lost kite -> fly, dark cave -> glow, traffic -> teleport); powerless narrator immune to powers; the Gloom makes everyone relive their worst day; inside it a lonely birthday kid Theo; singing happy birthday badly, whole town comes, confetti; power from your BEST day: ending bad days (2-part, owner request, superhero+heart+comedy)"
   ],
   "pending": [],
-  "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7).",
+  "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7). Owner sometimes sends other creators' videos as reference: never copy their script; keep at most the general premise and write an original story (owner agreed 2026-12-17).",
   "upload_mode": "owner uploads manually (decided 2026-12-16); runs never call Windsor youtube_upload_video"
 }
