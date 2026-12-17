@@ -1,0 +1,44 @@
+{
+  "id": "statue-steps-p1",
+  "title": "In This Town, the Statues Take One Step Every Night (Part 1)",
+  "description": "In this town, the statues take one step every night. 🗿 For 100 years nobody has seen them move... and nobody ever asked WHERE they were going. So I got a map. All three lines meet at one house. Mine.\n\nPart 2 soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "statues", "mystery story", "story", "shorts", "part 1"],
+  "series": "statue-steps",
+  "part": 1,
+  "parts_total": 2,
+  "duration": 48.3,
+  "vo": {
+    "voice": "af_bella", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, the statues..."], [2.05, "take one step every night."],
+      [3.95, "Nobody has ever seen them move."], [5.65, "We just draw chalk lines."], [7.35, "A hundred years of chalk."],
+      [9.05, "But nobody ever asked where..."], [10.85, "they were going."], [12.45, "So I got a map."],
+      [14.15, "I drew three lines..."], [15.85, "and they all meet..."], [17.45, "at one house."], [19.05, "Mine."],
+      [20.55, "I told my dad."], [22.15, "He said: coincidence."], [24.05, "I counted the steps left."], [25.65, "One."],
+      [27.05, "That night, I didn't sleep."], [28.75, "Midnight."], [30.25, "Thump."], [31.65, "Thump!"],
+      [33.05, "Knock. Knock."], [34.85, "Dad was snoring."], [36.55, "So I opened the door."],
+      [38.25, "Three statues... bowing."], [39.95, "Their eyes opened."], [44.65, "My... what?!"]
+    ],
+    "special": [[41.55, "We found you... Your Majesty.", "bm_george", 0.85, "villain"]]
+  },
+  "music": {
+    "sections": [[0, 3.95, "hook"], [3.95, 7.35, "mystery"], [7.35, 9.05, "pulse"], [9.05, 12.45, "mystery"], [12.45, 17.45, "build"],
+      [17.45, 20.55, "ominous"], [20.55, 25.65, "comic"], [25.65, 28.75, "ominous"], [28.75, 33.05, "storm"], [33.05, 34.85, "silence"],
+      [34.85, 36.55, "comic"], [36.55, 39.95, "build"], [39.95, 44.65, "epic"], [44.65, 48.3, "mystery"]],
+    "sfx": [
+      [0.0, "rumble", 0.5], [0.05, "shimmer", 0.45], [0.95, "bigboom", 0.85], [0.97, "crack", 0.4], [1.0, "longrumble", 0.4],
+      [2.5, "boom", 0.6], [2.95, "boom", 0.6], [3.35, "bigboom", 0.7],
+      [4.3, "tick", 0.15, 0, [3, 1.0]], [4.9, "bonk", 0.5], [5.7, "clack", 0.2, "rand", [6, 1.4]],
+      [7.4, "whoosh", 0.4], [9.1, "shimmer", 0.25], [10.9, "whoosh_down", 0.35], [12.6, "whoosh", 0.35], [12.9, "pop", 0.3],
+      [14.2, "whoosh", 0.3], [14.5, "clack", 0.15, "rand", [10, 2.8]], [17.5, "riser", 0.35], [18.2, "pop", 0.45], [18.4, "boing", 0.35],
+      [19.05, "bigboom", 0.75], [19.07, "whoosh", 0.4], [22.7, "tick", 0.12, 0, [2, 1.0]], [23.2, "wahwah", 0.35],
+      [24.1, "tick", 0.2, 0, [6, 1.4]], [25.65, "boom", 0.6], [25.7, "shimmer", 0.35],
+      [27.1, "whoosh_down", 0.3], [29.25, "bigboom", 0.6], [29.3, "longrumble", 0.4],
+      [30.6, "bigboom", 0.9], [30.62, "crack", 0.4], [31.95, "bigboom", 0.95], [31.97, "rumble", 0.6],
+      [33.3, "bonk", 0.7], [33.9, "bonk", 0.7], [35.0, "boing", 0.25], [35.9, "boing", 0.2],
+      [36.8, "longriser", 0.35], [37.0, "clack", 0.25], [38.3, "rumble", 0.5], [38.6, "boom", 0.5], [39.1, "boom", 0.4],
+      [40.1, "shimmer", 0.6], [40.12, "whoosh", 0.4], [40.6, "shimmer", 0.4], [41.6, "rumble", 0.3],
+      [45.1, "bigboom", 0.6], [45.12, "whoosh", 0.4], [45.7, "shimmer", 0.55], [46.7, "pop", 0.5], [46.75, "riser", 0.3]
+    ]
+  }
+}

@@ -7,7 +7,7 @@ const [,, sid, times, w = '360', h = '640'] = process.argv;
 const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] });
 const p = await b.newPage({ viewport: { width: +w, height: +h } });
 p.on('pageerror', e => console.log('PAGEERR', e.message));
-await p.goto(`http://localhost:8123/index.html?w=${w}&h=${h}&story=${sid}&aa=0`);
+await p.goto(`http://localhost:8123/index.html?w=${w}&h=${h}&story=${sid}&aa=0${process.env.TOPQ||''}`);
 await p.waitForFunction('window.ready === true', null, { timeout: 120000 });
 const D = await p.evaluate(() => window.DURATION);
 const T = times.startsWith('every:') ? Array.from({ length: Math.floor(D / +times.slice(6)) }, (_, i) => +(0.4 + i * +times.slice(6)).toFixed(2)).filter(t => t < D) : times.split(',').map(Number);
