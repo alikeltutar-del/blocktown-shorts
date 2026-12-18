@@ -139,6 +139,15 @@
       "suggested_slot": "2026-12-19T04:00:00+03:00",
       "handed_to_owner": "2026-12-18T10:39+03:00",
       "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/statue-steps-p2.mp4"
+    },
+    {
+      "story": "sea-bath-p1",
+      "title": "In This Town, the Sea Disappears Every Night (Part 1)",
+      "series": "sea-bath",
+      "part": 1,
+      "suggested_slot": "2026-12-19T19:00:00+03:00",
+      "handed_to_owner": "2026-12-18T16:26+03:00",
+      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sea-bath-p1.mp4"
     }
   ],
   "series": {
@@ -186,6 +195,14 @@
       "open": false,
       "bible": "Original Blocktown story (owner request). Rule: you get a superpower on the worst day of your life and it matches the day. Narrator Lucky (boy, voice am_fenrir): dark skin #7d4e33, black spiky hair, purple hoodie #6c4ad8, blue jeans, white shoes; never had a bad day, no power, powers don't work on him (fireball fizzles). Ruby (pink pigtails, sky-blue jacket, red scarf) lost her kite -> flies. Ben (green cap+tee) lost in a dark cave -> glows cyan. Teacher (grey hair, glasses, mustache, brown jacket) 6 h in traffic -> teleports. Fire kid (red hair, orange tee). The Gloom: giant dark purple cloud with glowing purple-white eyes; everyone it touches relives their worst day. P1 cliffhanger: 'Why aren't YOU crying?' (am_onyx villain). P2: darkness fizzles, it roars, he sneezes; inside it rains on one kid, Theo (blue hair, grey hoodie, pink party hat, voice am_puck): 'Nobody came to my party.' Lucky sits and sings happy birthday badly, Theo laughs, Ruby, Ben and the whole town come, Gloom turns into confetti, candles light. Powers also come on your BEST day: Lucky's hands glow gold, he ends bad days. THE END.",
       "completed": "both parts made 2026-12-17; slots 2026-12-18 13:00 and 2026-12-19 13:00"
+    },
+    "sea-bath": {
+      "parts_total": 2,
+      "next_part": 2,
+      "posts_since_last": 0,
+      "gap": 2,
+      "open": true,
+      "bible": "Setting: pastel beach town on a terraced hill, wooden pier, red-white lighthouse; story.js hides the night plaza and builds its own bay + bathroom sets (reuse: copy stories/sea-bath-p1/story.js; modes night/dawn/bath/pipe; setBub/setPaw/setCrab/gpAt/heroAt/bathFoam/seaSet helpers). Hero: unnamed GIRL narrator (voice af_sarah, speed 1.02), tan skin #e3ab7c, dark brown pigtails #2b1a17, red bandana with knot, teal eyes, white shirt with navy stripes, blue pants, yellow boots, carries a lantern. Gerald: red-orange hermit crab with a white-blue teacup as shell, stalk eyes with heavy lids, hates every plan ('NOPE.'), rides on her head. Grandpa: white beard, yellow rain hat and raincoat, always fishing, totally calm, little red boat with a lantern ('Don't ask.'). Rule: every night the sea drains away in a giant whirlpool; every morning it comes back warm and full of bubbles; nobody asks why. Once it brought back a house-sized yellow rubber duck (still floating by the pier). One night the sea took Grandpa; she walked the dry seabed (shipwreck, anchor), found a perfectly round hole with a shiny metal ring, jumped in, slid down a pipe and came out of a giant chrome TAP: the sea is in a BATHTUB and Bub, a giant baby monster (periwinkle fur, cream horns, pink dotted shower cap, two teeth, huge purple eyes), is playing with Grandpa's boat. He looked up: 'Ooh... a new TOY!' (am_puck, villain fx, speed 0.9) and his giant hand came down. Last line: 'Gerald was right.' CLUE planted: a MISSING poster of a rubber duck ('DUCKY') on the bathroom wall. PART 2 (final) ideas: Bub plays with them as bath toys (Gerald in a tiny soap boat, Grandpa still fishing, 'Best night of my life'); Bub won't end his bath, so the sea can't go back and the town wakes up with no sea; she sees the MISSING poster and understands: the giant duck in our bay is HIS; she promises to bring Ducky back; he pulls the plug and the sea (with everybody) swirls home = that's how it comes back every morning; next night the whole town sends the duck down the whirlpool; Bub hugs Ducky. Payoff: now the sea comes back every morning with a gift/thank-you, the town has bath time too, Gerald finally says yes to a plan (or is the one who jumps first). Must feel complete."
     }
   },
   "used_concepts": [
@@ -201,7 +218,8 @@
     "you get a superpower on your worst day (matches the day: lost kite -> fly, dark cave -> glow, traffic -> teleport); powerless narrator immune to powers; the Gloom makes everyone relive their worst day; inside it a lonely birthday kid Theo; singing happy birthday badly, whole town comes, confetti; power from your BEST day: ending bad days (2-part, owner request, superhero+heart+comedy)",
     "countdown-mountain part 2: both numbers hit 0; everyone runs (goose first); giant stone hand lifts the girl to the crying mountain's face ('I waited 10,000 years... but I'm just a rock'); a lake behind it spills toward town - the mountain was the dam all along; 'You ARE a hero! Now SIT DOWN!'; it sits, flood stops at the baker's toes; both numbers become stars; goose still 12 (final part, heart+epic+comedy)",
     "the clock tower's golden beam picks a new mayor every year; it slides past the narrator (boy, auburn spiky hair, blue jacket) onto his golden dog Waffles who eats socks; old mayor faints, his top hat lands on Waffles; rules: belly rubs, no baths, throw every ball; balloon festival: big balloon breaks loose with old mayor inside, Waffles leaps for the rope (thinks it's a toy, never lets go), boy grabs Waffles, whole town grabs boy, tug of war; mayor bows to a dog; one year later the beam picks the cat Mittens (standalone, comedy+heart, night ceremony + day plaza + hot air balloons)",
-    "statue-steps part 2: knight/lion/wizard chose the girl because only she asked where they were going; the fourth statue is a giant whose nightly step lands on the town; statues can't move, they already took their step; 'I'M the queen! TWO STEPS!'; they catch his foot; 'Where are you going?' 'To you. Sorry I'm late'; he was carrying her castle; Dad: 'Still a coincidence' (final part, epic+comedy+heart)"
+    "statue-steps part 2: knight/lion/wizard chose the girl because only she asked where they were going; the fourth statue is a giant whose nightly step lands on the town; statues can't move, they already took their step; 'I'M the queen! TWO STEPS!'; they catch his foot; 'Where are you going?' 'To you. Sorry I'm late'; he was carrying her castle; Dad: 'Still a coincidence' (final part, epic+comedy+heart)",
+    "the sea disappears every night and comes back warm with bubbles; giant rubber duck washes up; sea takes Grandpa; girl + grumpy hermit crab Gerald (teacup shell) walk the dry seabed, jump into a round drain hole, slide down a pipe, come out of a giant tap: our sea is the bath of a giant baby monster who plays with Grandpa as a bath toy (2-part, beach town + giant bathroom, comedy+mystery)"
   ],
   "pending": [],
   "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7). Owner sometimes sends other creators' videos as reference: never copy their script; keep at most the general premise and write an original story (owner agreed 2026-12-17).",
