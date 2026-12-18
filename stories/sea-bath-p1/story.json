@@ -1,0 +1,44 @@
+{
+  "id": "sea-bath-p1",
+  "title": "In This Town, the Sea Disappears Every Night (Part 1)",
+  "description": "In this town, the sea disappears every single night. 🌊 In the morning it comes back... warm, and full of bubbles. Nobody asks why. Then one night the sea took my grandpa, so I followed it. Gerald (my crab) hated this plan. 🦀🛁\n\nPart 2 soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "sea", "giant monster", "funny story", "mystery story", "shorts", "part 1"],
+  "series": "sea-bath",
+  "part": 1,
+  "parts_total": 2,
+  "duration": 48.6,
+  "vo": {
+    "voice": "af_sarah", "speed": 1.02,
+    "lines": [
+      [0.05, "In this town, the sea disappears."], [2.35, "Every single night."], [3.95, "In the morning, it comes back."],
+      [5.7, "Warm."], [6.85, "And full of bubbles."], [8.45, "Nobody asks why."], [10.0, "Once, it brought back... this."],
+      [11.75, "Grandpa said: don't ask."], [13.55, "Then one night..."], [14.95, "the sea took Grandpa."], [16.7, "So I followed it."],
+      [18.25, "This is Gerald."], [19.65, "Gerald hated this plan."], [21.35, "We walked for miles..."], [23.0, "and found a hole."],
+      [24.6, "With a shiny metal ring."], [26.35, "Gerald said no."], [27.65, "I said yes."], [28.95, "Down... down... down..."],
+      [31.15, "Then I saw light."], [32.6, "I looked out..."], [33.95, "and found our sea."], [35.7, "In a bathtub."],
+      [37.4, "And somebody was in it."], [39.35, "He was playing..."], [40.7, "with Grandpa."], [42.45, "Then he looked up."],
+      [46.45, "Gerald was right."]
+    ],
+    "special": [[44.1, "Oooh! A new toy!", "am_puck", 0.9, "villain"]]
+  },
+  "music": {
+    "sections": [[0, 3.95, "hook"], [3.95, 10.0, "warm"], [10.0, 11.75, "mystery"], [11.75, 13.55, "comic"], [13.55, 14.95, "mystery"], [14.95, 16.7, "storm"],
+      [16.7, 18.25, "build"], [18.25, 21.35, "pulse"], [21.35, 24.6, "mystery"], [24.6, 26.35, "ominous"], [26.35, 27.65, "silence"], [27.65, 31.15, "chase"],
+      [31.15, 32.6, "hope"], [32.6, 35.7, "build"], [35.7, 37.4, "epic"], [37.4, 39.35, "ominous"], [39.35, 42.45, "warm"], [42.45, 44.0, "silence"], [44.0, 46.3, "storm"], [46.3, 48.6, "mystery"]],
+    "sfx": [
+      [0.0, "longrumble", 0.5], [0.02, "shimmer", 0.35], [0.1, "whoosh_down", 0.5], [1.1, "whoosh_down", 0.45], [1.9, "whoosh_down", 0.4],
+      [2.85, "boom", 0.6], [2.9, "bonk", 0.5, "rand", [4, 0.5]], [4.0, "whoosh", 0.5], [4.4, "shimmer", 0.35],
+      [5.75, "shimmer", 0.35], [6.3, "boing", 0.2], [6.9, "pop", 0.3, "rand", [8, 1.4]], [8.5, "pop", 0.2, "rand", [4, 1.2]], [9.0, "boing", 0.2],
+      [10.05, "riser", 0.35], [11.0, "bigboom", 0.45], [11.05, "boing", 0.45], [13.6, "shimmer", 0.2], [14.3, "rumble", 0.4],
+      [15.0, "whoosh_down", 0.6], [15.6, "longrumble", 0.5], [15.7, "whoosh_down", 0.5], [16.3, "whoosh_down", 0.45],
+      [17.25, "whoosh", 0.45], [17.82, "boom", 0.6], [18.3, "pop", 0.5], [18.4, "clack", 0.25, "rand", [5, 0.5]], [19.0, "tick", 0.2],
+      [19.7, "clack", 0.2, "rand", [12, 0.8]], [20.5, "whoosh", 0.3], [20.55, "boing", 0.35], [21.5, "boom", 0.16, 0, [4, 1.5]],
+      [23.05, "whoosh_down", 0.4], [23.5, "boom", 0.45], [24.9, "shimmer", 0.5], [26.4, "clack", 0.2, "rand", [8, 0.7]], [26.5, "bonk", 0.45],
+      [28.15, "whoosh", 0.5], [28.7, "riser", 0.3], [28.95, "whoosh_down", 0.6], [29.7, "whoosh", 0.5], [30.4, "whoosh_down", 0.5], [31.2, "riser", 0.45],
+      [32.6, "shimmer", 0.45], [33.0, "tick", 0.2, "rand", [4, 1.0]], [34.0, "shimmer", 0.4], [35.7, "bigboom", 0.6], [36.0, "pop", 0.25, "rand", [6, 1.2]],
+      [37.7, "rumble", 0.6], [37.9, "whoosh", 0.5], [38.55, "boom", 0.5], [38.85, "boing", 0.35], [39.5, "pop", 0.25, "rand", [5, 1.1]], [39.9, "whoosh", 0.25],
+      [40.75, "boing", 0.3], [41.4, "boing", 0.25], [42.8, "whoosh", 0.3], [43.4, "bigboom", 0.55], [43.42, "shimmer", 0.4],
+      [44.4, "longriser", 0.4], [45.6, "boom", 0.5], [46.35, "wahwah", 0.35], [47.0, "pop", 0.5], [47.1, "rumble", 0.4], [47.8, "boom", 0.6]
+    ]
+  }
+}
