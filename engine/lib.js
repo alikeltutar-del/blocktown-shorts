@@ -29,7 +29,7 @@ export function drawFace(kind, expr, opts = {}) {
   if (kind === 'human') {
     const iris = opts.iris || '#7a4a22';
     const E = { neutral: {}, worried: { brow: -0.35 }, shock: { big: 1.18, brow: -0.25 }, happy: { blush: 1 },
-      laugh: { closed: 1, blush: 1 }, determined: { brow: 0.35 }, smile: { blush: .6 } }[expr] || {};
+      laugh: { closed: 1, blush: 1 }, determined: { brow: 0.35 }, shout: { brow: 0.35 }, smile: { blush: .6 } }[expr] || {};
     const ex = [78, 178], ey = 122;
     for (let i = 0; i < 2; i++) {
       const x = ex[i], s = i ? 1 : -1;
@@ -69,6 +69,7 @@ export function drawFace(kind, expr, opts = {}) {
     else if (expr === 'laugh') { g.beginPath(); g.moveTo(100, my - 10); g.lineTo(156, my - 10); g.quadraticCurveTo(156, my + 26, 128, my + 26); g.quadraticCurveTo(100, my + 26, 100, my - 10); g.fill(); g.stroke();
       g.fillStyle = '#e86a6a'; g.beginPath(); g.ellipse(128, my + 15, 14, 7, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillRect(104, my - 8, 48, 7); }
     else if (expr === 'shock') { g.beginPath(); g.ellipse(128, my + 4, 11, 15, 0, 0, 7); g.fill(); g.stroke(); }
+    else if (expr === 'shout') { g.beginPath(); g.ellipse(128, my + 6, 24, 21, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#e86a6a'; g.beginPath(); g.ellipse(128, my + 18, 14, 7, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillRect(112, my - 12, 32, 7); }
     else if (expr === 'worried') { g.beginPath(); g.moveTo(112, my + 4); g.quadraticCurveTo(120, my - 4, 128, my + 2); g.quadraticCurveTo(136, my + 8, 144, my); g.stroke(); }
     else if (expr === 'determined') { g.beginPath(); g.moveTo(110, my); g.lineTo(146, my - 2); g.stroke(); }
     else { g.beginPath(); g.moveTo(114, my); g.quadraticCurveTo(128, my + 5, 142, my); g.stroke(); }
