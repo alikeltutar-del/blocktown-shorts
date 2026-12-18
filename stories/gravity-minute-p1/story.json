@@ -1,0 +1,40 @@
+{
+  "id": "gravity-minute-p1",
+  "title": "In This Town, Gravity Stops for One Minute a Day (Part 1)",
+  "description": "In this town, gravity stops for one minute every day, so everybody wears a rope. Even the cows. 🐄🪢 Then Norman the sheep ate my rope... and the minute didn't end. 🐑☁️\n\nPart 2 soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #shorts",
+  "tags": ["in this town", "roblox story", "roblox shorts", "animation", "gravity", "funny sheep", "funny story", "upside down town", "shorts", "part 1"],
+  "series": "gravity-minute",
+  "part": 1,
+  "parts_total": 2,
+  "duration": 51.4,
+  "vo": {
+    "voice": "am_michael", "speed": 1.08,
+    "lines": [
+      [0.05, "In this town, gravity stops."], [2.05, "For one minute. Every day."], [3.9, "So everybody wears a rope."], [5.8, "Even the cows."],
+      [7.15, "Sixty seconds of flying!"], [8.98, "Pro tip: no soup at noon."], [10.95, "Then... gravity comes back."], [13.05, "Rule one: never lose your rope."],
+      [15.5, "This is Norman."], [16.85, "Norman eats everything."], [18.55, "Norman ate my rope."], [20.55, "So I grabbed something heavy."],
+      [23.1, "It was Norman."], [24.6, "Mom almost caught me."], [26.3, "Almost."], [27.4, "I stayed calm."], [28.42, "One minute, and then we fall."],
+      [30.1, "Wait. Then we FALL?!"], [31.55, "Fifty-eight."], [32.4, "Fifty-nine."], [33.27, "Sixty!"], [34.15, "Nothing happened."],
+      [35.38, "We went through the clouds."], [36.98, "And above the clouds..."], [38.42, "was another town."], [39.88, "Upside down."], [41.18, "Then we started falling..."], [42.62, "Up."],
+      [44.0, "A girl held a giant lever."], [48.55, "Back home, the ropes started to snap."]
+    ],
+    "special": [[46.3, "Sorry. It's our turn now.", "af_nicole", 1.0, null]]
+  },
+  "music": {
+    "sections": [[0, 2.02, "hook"], [2.02, 3.88, "hope"], [3.88, 10.88, "pulse"], [10.88, 12.2, "silence"], [12.2, 12.95, "comic"], [12.95, 15.42, "warm"], [15.42, 18.48, "mystery"], [18.48, 20.22, "silence"],
+      [20.22, 24.52, "chase"], [24.52, 27.32, "sad"], [27.32, 30.02, "warm"], [30.02, 31.52, "silence"], [31.52, 33.87, "build"], [33.87, 35.32, "silence"], [35.32, 36.92, "build"], [36.92, 41.12, "epic"],
+      [41.12, 43.1, "chase"], [43.1, 43.92, "silence"], [43.92, 46.18, "mystery"], [46.18, 48.48, "ominous"], [48.48, 51.4, "storm"]],
+    "sfx": [
+      [0.0, "whoosh", 0.5], [0.05, "shimmer", 0.35], [0.9, "pop", 0.25, "rand", [3, 0.9]], [2.05, "boom", 0.5], [2.05, "shimmer", 0.5], [3.0, "boom", 0.45], [3.0, "shimmer", 0.45],
+      [3.95, "whoosh", 0.4], [4.2, "pop", 0.25, "rand", [5, 1.0]], [5.85, "boing", 0.25], [6.3, "pop", 0.3], [6.7, "boing", 0.2], [7.2, "whoosh", 0.5], [7.9, "whoosh", 0.35], [8.4, "whoosh_down", 0.3],
+      [9.0, "pop", 0.35], [9.3, "boing", 0.2], [9.8, "pop", 0.25, "rand", [4, 0.8]], [11.0, "tick", 0.3], [11.4, "tick", 0.3], [11.65, "boom", 0.35], [11.65, "shimmer", 0.35], [11.88, "whoosh_down", 0.6],
+      [12.22, "bigboom", 0.75], [12.3, "bonk", 0.4, "rand", [3, 0.3]], [12.75, "pop", 0.4], [13.1, "boing", 0.15], [14.2, "pop", 0.2], [15.45, "pop", 0.5], [15.6, "clack", 0.2, "rand", [5, 1.0]],
+      [16.85, "clack", 0.25, "rand", [5, 0.9]], [17.85, "bonk", 0.4], [17.9, "pop", 0.45], [18.6, "whoosh", 0.35], [18.7, "clack", 0.22, "rand", [9, 1.1]], [19.9, "boom", 0.6], [19.9, "shimmer", 0.55],
+      [20.3, "whoosh", 0.45], [21.2, "boing", 0.3], [22.0, "riser", 0.3], [22.5, "pop", 0.4], [23.08, "whoosh", 0.5], [23.12, "boing", 0.35], [24.6, "whoosh", 0.5], [25.28, "crack", 0.35], [25.3, "boing", 0.3],
+      [26.3, "whoosh_down", 0.4], [27.4, "shimmer", 0.25], [30.3, "bonk", 0.4], [30.65, "whoosh_down", 0.7], [30.7, "wahwah", 0.25], [31.55, "tick", 0.5], [31.55, "boom", 0.3], [32.37, "tick", 0.5], [32.37, "boom", 0.35], [33.22, "tick", 0.6], [33.22, "bigboom", 0.4],
+      [34.02, "tick", 0.45], [34.72, "tick", 0.45], [34.3, "clack", 0.15, "rand", [5, 0.9]], [35.35, "riser", 0.45], [35.4, "whoosh", 0.5], [36.1, "whoosh", 0.5], [36.92, "bigboom", 0.6], [36.95, "shimmer", 0.5],
+      [39.85, "boing", 0.35], [40.3, "pop", 0.3, "rand", [3, 0.6]], [41.15, "whoosh_down", 0.6], [41.9, "whoosh", 0.55], [42.6, "whoosh_down", 0.5], [43.12, "boom", 0.6], [43.14, "boing", 0.6],
+      [43.95, "clack", 0.2, "rand", [10, 2.0]], [44.3, "rumble", 0.35], [46.2, "boom", 0.5], [48.5, "whoosh", 0.5], [48.9, "clack", 0.3, "rand", [7, 0.8]], [49.73, "crack", 0.9], [49.75, "boom", 0.6], [49.9, "whoosh_down", 0.6], [50.3, "pop", 0.5], [50.5, "longrumble", 0.4]
+    ]
+  }
+}

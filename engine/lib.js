@@ -29,12 +29,14 @@ export function drawFace(kind, expr, opts = {}) {
   if (kind === 'human') {
     const iris = opts.iris || '#7a4a22';
     const E = { neutral: {}, worried: { brow: -0.35 }, shock: { big: 1.18, brow: -0.25 }, happy: { blush: 1 },
-      laugh: { closed: 1, blush: 1 }, determined: { brow: 0.35 }, shout: { brow: 0.35 }, smile: { blush: .6 } }[expr] || {};
+      laugh: { closed: 1, blush: 1 }, determined: { brow: 0.35 }, shout: { brow: 0.35 }, brace: { squeeze: 1, brow: 0.3 }, smile: { blush: .6 } }[expr] || {};
     const ex = [78, 178], ey = 122;
     for (let i = 0; i < 2; i++) {
       const x = ex[i], s = i ? 1 : -1;
       if (E.closed) {
         g.strokeStyle = ink; g.lineWidth = 9; g.beginPath(); g.moveTo(x - 22, ey + 8); g.quadraticCurveTo(x, ey - 18, x + 22, ey + 8); g.stroke();
+      } else if (E.squeeze) { // eyes squeezed shut: > <
+        g.strokeStyle = ink; g.lineWidth = 9; g.beginPath(); g.moveTo(x + s * 22, ey - 12); g.lineTo(x - s * 18, ey + 4); g.lineTo(x + s * 22, ey + 20); g.stroke();
       } else {
         const k = E.big || 1;
         g.save(); g.translate(x, ey); g.scale(k, k);
@@ -70,6 +72,7 @@ export function drawFace(kind, expr, opts = {}) {
       g.fillStyle = '#e86a6a'; g.beginPath(); g.ellipse(128, my + 15, 14, 7, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillRect(104, my - 8, 48, 7); }
     else if (expr === 'shock') { g.beginPath(); g.ellipse(128, my + 4, 11, 15, 0, 0, 7); g.fill(); g.stroke(); }
     else if (expr === 'shout') { g.beginPath(); g.ellipse(128, my + 6, 24, 21, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#e86a6a'; g.beginPath(); g.ellipse(128, my + 18, 14, 7, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillRect(112, my - 12, 32, 7); }
+    else if (expr === 'brace') { g.fillStyle = '#fff'; g.beginPath(); g.roundRect(98, my - 10, 60, 24, 10); g.fill(); g.stroke(); g.lineWidth = 3.5; for (const q of [113, 128, 143]) { g.beginPath(); g.moveTo(q, my - 9); g.lineTo(q, my + 13); g.stroke(); } g.beginPath(); g.moveTo(99, my + 2); g.lineTo(157, my + 2); g.stroke(); }
     else if (expr === 'worried') { g.beginPath(); g.moveTo(112, my + 4); g.quadraticCurveTo(120, my - 4, 128, my + 2); g.quadraticCurveTo(136, my + 8, 144, my); g.stroke(); }
     else if (expr === 'determined') { g.beginPath(); g.moveTo(110, my); g.lineTo(146, my - 2); g.stroke(); }
     else { g.beginPath(); g.moveTo(114, my); g.quadraticCurveTo(128, my + 5, 142, my); g.stroke(); }
