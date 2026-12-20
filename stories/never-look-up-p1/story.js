@@ -263,5 +263,15 @@ export default function (E) {
   }
   function conf(t, lt, x, z) { sparks.visible = true; sparks.material.opacity = .9; updParticles(sparks, s => [x + (s[0] - .5) * 16, 10 - ((s[1] + lt * .35) % 1) * 10, z - 4 + (s[2] - .5) * 12]); }
   function balloonShade(t, x, z) { shade.visible = true; shadeM.opacity = .5; shade.position.set(x + 1.6, .08, z + 1.5); shade.scale.setScalar(4); }
-  return { CAPS, DURATION, SEGMENTS, frame };
+  // cover: node tools/thumb.mjs never-look-up-p1
+  function thumb(o = {}) {
+    E.hideAll(); for (const q of mine) q.visible = false; const t = 33; mode = 'high'; mk2 = null; pn = 0; A.visible = true; E.bloom.strength = .25; E.setEnv(0);
+    setSky(t, { sun: [112, -18, -170] }); setDeck(t, 0, -10, 58, .35, 130);
+    giant(t, 0, 0, -10, 0, { look: [0, -.95], pitch: .12, mouth: 'o', brow: .3, browY: 1.6, noblink: 1, blush: 1, red: .12, sweat: 1, pup: .85 });
+    stand(hero, o.hx ?? 0, o.hy ?? 133.45, 173, 0, { expr: 'shock', pitch: -.06 }, { arms: [[-2.75, 0, .12], [-2.75, 0, -.12]], noHat: 1, blob: false, s: 1 });
+    cam(V(0, 143, 188), V(0, 143, 0), 47); keyFrom(-5, 5, 7, 1.35, '#fff3dc'); rim(V(40, 190, -90), V(0, 130, 0), 1.6, '#ffffff'); post(); E.bloom.strength = .08; scene.fog.density = .0003; renderer.toneMappingExposure = .86; puffs.count = 0; E.camera.updateMatrixWorld();
+    hg.clearRect(0, 0, W, H); const z = W / 1080; const big = (str, y, size, col, rot) => { hg.save(); hg.translate(W / 2, H * y); hg.scale(z, z); hg.rotate(rot); hg.font = `bold ${size}px Pop`; hg.textAlign = 'center'; hg.textBaseline = 'middle'; hg.lineJoin = 'round'; hg.lineWidth = size * .24; hg.strokeStyle = '#0d1030'; hg.shadowColor = 'rgba(0,0,0,.55)'; hg.shadowBlur = 30; hg.shadowOffsetY = 12; hg.strokeText(str, 0, 0); hg.shadowColor = 'transparent'; hg.fillStyle = col; hg.fillText(str, 0, 0); hg.restore(); };
+    big('NEVER', .075, 186, '#ffffff', -.03); big('LOOK UP!', .168, 196, '#ffd83a', -.03); hg.textAlign = 'left';
+  }
+  return { CAPS, DURATION, SEGMENTS, frame, thumb };
 }
