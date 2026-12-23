@@ -1,405 +1,416 @@
 {
-  "timezone": "Europe/Istanbul",
-  "slots": [
-    "01:00",
-    "04:00",
-    "13:00",
-    "19:00"
-  ],
-  "youtube_account": "206821",
-  "made_for_kids": false,
-  "posts": [
-    {
-      "story": "stone-giant-p1",
-      "title": "In This Town, a Stone Giant Chooses You at 12 (Part 1)",
-      "series": "stone-giant",
-      "part": 1,
-      "suggested_slot": "2026-12-16T13:00:00+03:00",
-      "handed_to_owner": "2026-12-16T07:55+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p1.mp4",
-      "published_by_owner": "scheduled by owner for 13:00 today"
-    },
-    {
-      "story": "snowman-sunrise",
-      "title": "In This Town, Snowmen Come Alive… Until Sunrise",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-16T08:12:00+03:00",
-      "handed_to_owner": "2026-12-16T07:55+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4",
-      "published_by_owner": "2026-12-16 ~08:15 +03:00, public immediately"
-    },
-    {
-      "story": "moon-joke",
-      "title": "In This Town, the Moon Comes Down Once a Year",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-16T19:00:00+03:00",
-      "handed_to_owner": "2026-12-16T10:25+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/moon-joke.mp4"
-    },
-    {
-      "story": "shadow-girl-p1",
-      "title": "In This Town, Your Shadow Wakes Up at 10 (Part 1)",
-      "series": "shadow-girl",
-      "part": 1,
-      "suggested_slot": "2026-12-17T01:00:00+03:00",
-      "handed_to_owner": "2026-12-16T16:45+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/shadow-girl-p1.mp4"
-    },
-    {
-      "story": "dragon-egg-rooster",
-      "title": "In This Town, a Dragon Egg Chooses You at 10",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-17T04:00:00+03:00",
-      "handed_to_owner": "2026-12-16T16:45+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/dragon-egg-rooster.mp4",
-      "note": "made on owner's direct request, 61 s (owner asked for ~1:00-1:05)"
-    },
-    {
-      "story": "stone-giant-p2",
-      "title": "In This Town, a Stone Giant Chooses You at 12 (Part 2)",
-      "series": "stone-giant",
-      "part": 2,
-      "suggested_slot": "2026-12-17T13:00:00+03:00",
-      "handed_to_owner": "2026-12-16T22:29+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p2.mp4"
-    },
-    {
-      "story": "countdown-mountain-p1",
-      "title": "In This Town, the Number Above Your Head Counts Down (Part 1)",
-      "series": "countdown-mountain",
-      "part": 1,
-      "suggested_slot": "2026-12-17T19:00:00+03:00",
-      "handed_to_owner": "2026-12-17T01:45+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/countdown-mountain-p1.mp4"
-    },
-    {
-      "story": "shadow-girl-p2",
-      "title": "In This Town, Your Shadow Wakes Up at 10 (Part 2)",
-      "series": "shadow-girl",
-      "part": 2,
-      "suggested_slot": "2026-12-18T01:00:00+03:00",
-      "handed_to_owner": "2026-12-17T10:22+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/shadow-girl-p2.mp4"
-    },
-    {
-      "story": "statue-steps-p1",
-      "title": "In This Town, the Statues Take One Step Every Night (Part 1)",
-      "series": "statue-steps",
-      "part": 1,
-      "suggested_slot": "2026-12-18T04:00:00+03:00",
-      "handed_to_owner": "2026-12-17T16:31+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/statue-steps-p1.mp4"
-    },
-    {
-      "story": "worst-day-p1",
-      "title": "In This Town, You Get a Superpower on Your Worst Day (Part 1)",
-      "series": "worst-day",
-      "part": 1,
-      "suggested_slot": "2026-12-18T13:00:00+03:00",
-      "handed_to_owner": "2026-12-17T18:35+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/worst-day-p1.mp4",
-      "note": "made on owner's direct request (both parts the same day); original script inspired only by the premise of a reference video the owner sent (powers from your worst day) - never copy other creators' scripts"
-    },
-    {
-      "story": "worst-day-p2",
-      "title": "In This Town, You Get a Superpower on Your Worst Day (Part 2)",
-      "series": "worst-day",
-      "part": 2,
-      "suggested_slot": "2026-12-19T13:00:00+03:00",
-      "handed_to_owner": "2026-12-17T18:57+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/worst-day-p2.mp4",
-      "note": "pre-made; slot reserved, runs must skip this slot"
-    },
-    {
-      "story": "countdown-mountain-p2",
-      "title": "In This Town, the Number Above Your Head Counts Down (Part 2)",
-      "series": "countdown-mountain",
-      "part": 2,
-      "suggested_slot": "2026-12-18T19:00:00+03:00",
-      "handed_to_owner": "2026-12-17T22:55+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/countdown-mountain-p2.mp4"
-    },
-    {
-      "story": "mayor-dog",
-      "title": "In This Town, the Clock Tower Picks the Mayor… It Picked My Dog",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-19T01:00:00+03:00",
-      "handed_to_owner": "2026-12-18T01:30+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/mayor-dog.mp4"
-    },
-    {
-      "story": "statue-steps-p2",
-      "title": "In This Town, the Statues Take One Step Every Night (Part 2)",
-      "series": "statue-steps",
-      "part": 2,
-      "suggested_slot": "2026-12-19T04:00:00+03:00",
-      "handed_to_owner": "2026-12-18T10:39+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/statue-steps-p2.mp4"
-    },
-    {
-      "story": "sea-bath-p1",
-      "title": "In This Town, the Sea Disappears Every Night (Part 1)",
-      "series": "sea-bath",
-      "part": 1,
-      "suggested_slot": "2026-12-19T19:00:00+03:00",
-      "handed_to_owner": "2026-12-18T16:26+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sea-bath-p1.mp4"
-    },
-    {
-      "story": "gravity-minute-p1",
-      "title": "In This Town, Gravity Stops for One Minute a Day (Part 1)",
-      "series": "gravity-minute",
-      "part": 1,
-      "suggested_slot": "2026-12-20T01:00:00+03:00",
-      "handed_to_owner": "2026-12-18T22:35+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/gravity-minute-p1.mp4"
-    },
-    {
-      "story": "excuses-dino",
-      "title": "In This Town, Every Excuse Comes True",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-20T04:00:00+03:00",
-      "handed_to_owner": "2026-12-19T01:25+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/excuses-dino.mp4"
-    },
-    {
-      "story": "sea-bath-p2",
-      "title": "In This Town, the Sea Disappears Every Night (Part 2)",
-      "series": "sea-bath",
-      "part": 2,
-      "suggested_slot": "2026-12-20T13:00:00+03:00",
-      "handed_to_owner": "2026-12-19T10:19+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sea-bath-p2.mp4"
-    },
-    {
-      "story": "floor-lava-p1",
-      "title": "In This Town, the Floor Is Lava Every Night (Part 1)",
-      "series": "floor-lava",
-      "part": 1,
-      "suggested_slot": "2026-12-20T19:00:00+03:00",
-      "handed_to_owner": "2026-12-19T16:37+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/floor-lava-p1.mp4"
-    },
-    {
-      "story": "gravity-minute-p2",
-      "title": "In This Town, Gravity Stops for One Minute a Day (Part 2)",
-      "series": "gravity-minute",
-      "part": 2,
-      "suggested_slot": "2026-12-21T01:00:00+03:00",
-      "handed_to_owner": "2026-12-19T22:20+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/gravity-minute-p2.mp4"
-    },
-    {
-      "story": "house-race",
-      "title": "In This Town, the Houses Have Legs",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-21T04:00:00+03:00",
-      "handed_to_owner": "2026-12-20T01:41+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/house-race.mp4"
-    },
-    {
-      "story": "floor-lava-p2",
-      "title": "In This Town, the Floor Is Lava Every Night (Part 2)",
-      "series": "floor-lava",
-      "part": 2,
-      "suggested_slot": "2026-12-21T13:00:00+03:00",
-      "handed_to_owner": "2026-12-20T10:30+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/floor-lava-p2.mp4"
-    },
-    {
-      "story": "never-look-up-p1",
-      "title": "In This Town, Never Look Up (Part 1)",
-      "series": "never-look-up",
-      "part": 1,
-      "suggested_slot": "2026-12-21T19:00:00+03:00",
-      "handed_to_owner": "2026-12-20T16:26+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/never-look-up-p1.mp4"
-    },
-    {
-      "story": "hamster-lights",
-      "title": "In This Town, Animals Can Talk for One Minute a Year",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-23T13:00:00+03:00",
-      "handed_to_owner": "2026-12-23T10:44+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/hamster-lights.mp4",
-      "note": "no videos were made for the Dec 22 slots and Dec 23 01:00/04:00 (no runs between Dec 20 16:26 and Dec 23 09:50)"
-    },
-    {
-      "story": "sky-islands-p1",
-      "title": "In This Town, Nobody Has Ever Seen the Ground (Part 1)",
-      "series": "sky-islands",
-      "part": 1,
-      "suggested_slot": "2026-12-23T19:00:00+03:00",
-      "handed_to_owner": "2026-12-23T12:20+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sky-islands-p1.mp4",
-      "note": "owner batch (chat)"
-    },
-    {
-      "story": "santa-awake",
-      "title": "In This Town, Santa Won't Land If One Kid Is Awake",
-      "series": null,
-      "part": null,
-      "suggested_slot": "2026-12-24T01:00:00+03:00",
-      "handed_to_owner": "2026-12-23T13:30+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/santa-awake.mp4",
-      "note": "owner batch (chat)"
-    },
-    {
-      "story": "never-look-up-p2",
-      "title": "In This Town, Never Look Up (Part 2)",
-      "series": "never-look-up",
-      "part": 2,
-      "suggested_slot": "2026-12-24T04:00:00+03:00",
-      "handed_to_owner": "2026-12-23T14:20+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/never-look-up-p2.mp4",
-      "note": "owner batch (chat)"
-    },
-    {
-      "story": "house-ghost-p1",
-      "title": "In This Town, Every House Has a Ghost (Part 1)",
-      "series": "house-ghost",
-      "part": 1,
-      "suggested_slot": "2026-12-24T13:00:00+03:00",
-      "handed_to_owner": "2026-12-23T16:23+03:00",
-      "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/house-ghost-p1.mp4",
-      "note": "owner batch (chat)"
-    }
-  ],
-  "series": {
-    "stone-giant": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 2,
-      "open": false,
-      "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve. PART 2 (final, made): the three Storm Brothers (ice brother: blue-grey rock, cyan cracks; sand brother: tan rock, orange cracks; lightning brother: dark indigo rock, yellow cracks; all horned, red eyes, ~100 units tall) rose behind the town. Pebble tried to grow: nothing, his stones were used up. Brothers laughed, the fire/ice giants were still hurt, everyone gave up. Narrator remembered 'one stone at a time' and gave Pebble one stone, Mia gave one, Leo threw one (bonk on Pebble's head), then the whole town (1,000+ stones). Pebble became a colossus 'made of all of us' and beat all three with ONE CLAP (gold shockwave). Dawn: every stone went home; now every kid in town keeps one stone, just in case. THE END.",
-      "completed": "2026-12-17 13:00 slot (part 2 final)"
-    },
-    "shadow-girl": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 3,
-      "open": false,
-      "bible": "Hero: unnamed boy narrator (voice am_puck), light skin, auburn swoop hair (#7a3a1e), green eyes, green hoodie (#3fae6a, trim #23704a), dark pants, red shoes, wore a pink party hat on his 10th birthday. Rule: on your 10th birthday your shadow peels off the ground and becomes your best friend (shadows = flat dark #0b0716 blocky silhouettes, pale-blue glowing eyes, violet aura). His shadow was NOT his: a girl's shadow with pigtails, a skirt, gold glowing eyes and a glowing gold lantern (comedy: he waved, she didn't; he danced, she facepalmed). She pointed at the clock tower (door chained & padlocked for 100 years) and wrote FIND ME in glowing gold letters on the cobbles. At midnight the lock clicked, the door opened onto gold light: inside stood the real girl (pale skin, lavender-silver pigtails, violet eyes, purple tee + purple skirt, holding an UNLIT lantern) with NO shadow. She whispered (voice bf_emma): 'He took yours too.' Last shot: the Shadow Keeper, a giant thin top-hat shadow with white glowing eyes, rose behind the clock tower. Part 2: who the girl is (trapped 100 years since the Keeper took her shadow), the hero has no shadow of his own, they must get both shadows back from the Keeper (lantern light / clock / midnight could be the weapon); must pay off and feel complete. PART 2 (final, made): the girl is Luna (trapped 100 years); her gold-eyed shadow escaped to find help ('Me.' comedy). Lanterns went out one by one, the Keeper rose in front of the clock tower; inside his body glowed the blue eyes of every shadow he stole. He reached for Luna's shadow, the hero jumped in front ('I had no plan', Keeper tilts head). Luna's real lantern had no light because her shadow held it, so the hero gave her shadow back (it melted under her feet); her lantern woke up brighter than the sun, the beam hit the Keeper, every stolen shadow ran home (even the hero's own, swoop-hair shadow, which tackle-hugged him). The Keeper shrank into a tiny top-hat shadow who didn't want to be alone; now he rides on the hero's head. Dawn: Luna is in his class. She's 110. THE END.",
-      "completed": "2026-12-18 01:00 slot (part 2 final)"
-    },
-    "countdown-mountain": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 2,
-      "open": false,
-      "bible": "Hero: unnamed GIRL narrator (voice af_heart), dark brown skin (#8d5a3b), black bun hair, amber-brown eyes, coral-orange hoodie (#ff7a45, trim #b8461f), teal pants (#24586a), yellow shoes. Rule: everyone has a glowing gold number floating above their head that counts down the days to the day you become a hero; after your hero day it turns into a gold star. Big numbers look dim silver-grey. The baker (big, white chef hat, brown mustache, holds a baguette) has a gold star: he once stopped a flood with a wall of bread. Sidekick/comedy: Honk, a white goose with orange beak and angry brows, number 12, honks at her, laughs at her, sits on things. Mom (blue tee, bun) bubble-wrapped her. Her number was always 9999 (dim) until one morning it jumped to 1 (numbers never jump). Town panicked, school cancelled, she tried to train (pushing a crate, goose on top) and faceplanted. At midnight her number hit 0, the ground shook, the big snow-capped mountain behind town opened two glowing icy-blue eyes, stood up on rock legs (arms of rock), and above ITS head floated a huge gold 0 too. Last line: 'Is it here... for me?' PART 2: why both are 0 — e.g. the mountain giant's hero day is also today; it is scared/lost/needs help (or it came for her because she is the only one who can do something); her bravest act (talking to it, climbing it, helping it) makes both numbers turn into gold stars; Honk should get a funny payoff; must feel complete. PART 2 (final, made): mountain (now at MP -170,-280, icy-blue eyes, cyan mouth) cried; giant stone hand lifted her to its face: 'I waited 10,000 years... but I'm just a rock.' Behind it a giant lake spilled toward town through the gap under it: it had always been the dam holding the lake back. She: 'You ARE a hero! Now... SIT DOWN!' It sat, the flood stopped at the baker's toes (baguette ready, disappointed). Both 0s turned into gold stars at dawn; now it waves at her every morning. Honk is still 12 and furious. THE END.",
-      "completed": "2026-12-18 19:00 slot (part 2 final)"
-    },
-    "statue-steps": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 3,
-      "open": false,
-      "bible": "Hero: unnamed GIRL narrator (voice af_bella), light skin (#f2c9a5), ginger/orange swoop hair (#d9792b) with a pink hair clip, green eyes, teal jacket (#1f9e94, trim #0f5f59, cream inner, yellow star emblem), dark purple pants, coral-red shoes, carries white chalk. Dad: big (scale 1.2), same ginger hair, brown mustache, maroon tee, coffee mug; blue nightcap at night; super calm ('Coincidence.'), snores. Her house: house #7 on the edge of the night plaza (front at z=33 facing the square), cream plaster, dark timber, teal shutters, red roof, flower box under her ground-floor window, wooden door with a gold ring knocker. Rule: the town's three stone statues take one step every night; nobody has ever seen them move; for 100 years the town just draws chalk X marks behind their heels. Statues (stone with cracks and moss, carved closed eyes; awake = eyes glow white-cyan): the KNIGHT (leader, ~12 units tall, helmet crest, cape, shield, sword), the LION (sandstone, blocky mane), the WIZARD (blue-grey, tall pointed hat, long beard, staff). She drew their trails on a map: all three lines meet at her house; one step left. Midnight: THUMP, THUMP, KNOCK KNOCK (knight's stone fist), Dad snoring upstairs. She opened the door: all three statues knelt/bowed, eyes opened, the knight spoke (bm_george, villain fx): 'We found you... Your Majesty.' She: 'My... WHAT?!' A faint glowing gold crown shimmered above her head. PART 2 should explain: she is the heir of the town's forgotten first queen (or the crown chose her); the statues are the old royal guard who walked 100 years to find her because something is coming; she gives her first royal order; Dad finally notices (comedy, still holding his mug); her order is kind/clever and saves the town; payoff must feel complete (e.g. statues return to the square now facing her window, chalk marks become a royal road). PART 2 (final, made): the knight says they chose her because in 100 years only she asked where they were going. 'And now... HE is coming': the FOURTH statue, a ~150-unit stone giant (battlement head, green moss beard, tree on his shoulder, gold crown emblem on chest, harness straps, garden fence stuck under his foot) also takes one step a night, and tonight's step lands on the town. 'Stop him!' Nobody moves: 'We already took our step.' 'Who made that rule?!' '...The queen.' 'I'M the queen! Royal order: TWO STEPS!' They catch his foot but he's too heavy. Dad (nightcap, mug) looks up: 'Coincidence.' She asks the giant too: 'Where are you going?' He stops: 'To you. Sorry... I'm late.' He was carrying her castle on his back (white walls, red roofs). Now the statues walk her to school (she rides the lion); Dad on the castle balcony: 'Still a coincidence.' THE END.",
-      "completed": "2026-12-19 04:00 slot (part 2 final)"
-    },
-    "worst-day": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 3,
-      "open": false,
-      "bible": "Original Blocktown story (owner request). Rule: you get a superpower on the worst day of your life and it matches the day. Narrator Lucky (boy, voice am_fenrir): dark skin #7d4e33, black spiky hair, purple hoodie #6c4ad8, blue jeans, white shoes; never had a bad day, no power, powers don't work on him (fireball fizzles). Ruby (pink pigtails, sky-blue jacket, red scarf) lost her kite -> flies. Ben (green cap+tee) lost in a dark cave -> glows cyan. Teacher (grey hair, glasses, mustache, brown jacket) 6 h in traffic -> teleports. Fire kid (red hair, orange tee). The Gloom: giant dark purple cloud with glowing purple-white eyes; everyone it touches relives their worst day. P1 cliffhanger: 'Why aren't YOU crying?' (am_onyx villain). P2: darkness fizzles, it roars, he sneezes; inside it rains on one kid, Theo (blue hair, grey hoodie, pink party hat, voice am_puck): 'Nobody came to my party.' Lucky sits and sings happy birthday badly, Theo laughs, Ruby, Ben and the whole town come, Gloom turns into confetti, candles light. Powers also come on your BEST day: Lucky's hands glow gold, he ends bad days. THE END.",
-      "completed": "both parts made 2026-12-17; slots 2026-12-18 13:00 and 2026-12-19 13:00"
-    },
-    "sea-bath": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 2,
-      "open": false,
-      "bible": "Setting: pastel beach town on a terraced hill, wooden pier, red-white lighthouse; story.js hides the night plaza and builds its own bay + bathroom sets (reuse: copy stories/sea-bath-p1/story.js; modes night/dawn/bath/pipe; setBub/setPaw/setCrab/gpAt/heroAt/bathFoam/seaSet helpers). Hero: unnamed GIRL narrator (voice af_sarah, speed 1.02), tan skin #e3ab7c, dark brown pigtails #2b1a17, red bandana with knot, teal eyes, white shirt with navy stripes, blue pants, yellow boots, carries a lantern. Gerald: red-orange hermit crab with a white-blue teacup as shell, stalk eyes with heavy lids, hates every plan ('NOPE.'), rides on her head. Grandpa: white beard, yellow rain hat and raincoat, always fishing, totally calm, little red boat with a lantern ('Don't ask.'). Rule: every night the sea drains away in a giant whirlpool; every morning it comes back warm and full of bubbles; nobody asks why. Once it brought back a house-sized yellow rubber duck (still floating by the pier). One night the sea took Grandpa; she walked the dry seabed (shipwreck, anchor), found a perfectly round hole with a shiny metal ring, jumped in, slid down a pipe and came out of a giant chrome TAP: the sea is in a BATHTUB and Bub, a giant baby monster (periwinkle fur, cream horns, pink dotted shower cap, two teeth, huge purple eyes), is playing with Grandpa's boat. He looked up: 'Ooh... a new TOY!' (am_puck, villain fx, speed 0.9) and his giant hand came down. Last line: 'Gerald was right.' CLUE planted: a MISSING poster of a rubber duck ('DUCKY') on the bathroom wall. PART 2 (final) ideas: Bub plays with them as bath toys (Gerald in a tiny soap boat, Grandpa still fishing, 'Best night of my life'); Bub won't end his bath, so the sea can't go back and the town wakes up with no sea; she sees the MISSING poster and understands: the giant duck in our bay is HIS; she promises to bring Ducky back; he pulls the plug and the sea (with everybody) swirls home = that's how it comes back every morning; next night the whole town sends the duck down the whirlpool; Bub hugs Ducky. Payoff: now the sea comes back every morning with a gift/thank-you, the town has bath time too, Gerald finally says yes to a plan (or is the one who jumps first). Must feel complete. PART 2 (final, made): Bub holds them in his palm, thinks they are toys: she surfs a giant SOAP bar, Gerald gets a tiny pink shower cap, Grandpa fishes out a giant striped sock. The sun comes up, the town has no sea; 'Please, pull the plug!' 'Not without... DUCKY' (points at the MISSING poster). 'Wait... I KNOW that duck!' (she is in our bay). He wasn't just taking a bath: every night he was looking for her. Finger promise, he pulls the plug. Next night the whole town pushes Ducky to the drain hole, she gets stuck; Gerald finally says YES, one tiny pinch, SQUEAK, she shoots through; the tap goes POP; 'DUCKY!' hug. The sea still disappears every night but everybody knows why (town in shower caps waves); every morning it brings presents (small ducks); Grandpa got the other sock; Gerald 'still hates' the hat. THE END.",
-      "completed": "2026-12-20 13:00 slot (part 2 final)"
-    },
-    "gravity-minute": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 3,
-      "open": false,
-      "bible": "Setting: sunny farm village (town A: bell tower with a clock always at noon, windmill, red/blue roofs strapped down with orange ropes, hay pile, patchwork fields) and, hanging upside down above the clouds, town B (lavender-grass island, white round towers with teal/gold/pink/blue cone roofs, pink cotton trees). Reuse: copy stories/gravity-minute-p1/story.js (helpers: town({y,flip}), townB({y,flip}), rope(), fly(), tether(), stand(), ride() = hero on Norman, sheep(), cowAt(), henAt(), girlLever(), setLever(), timer(), clouds(); modes day/high/B). Hero: unnamed BOY narrator (voice am_michael, speed 1.08), light skin with freckles, curly sandy-blond hair, brass goggles with cyan lenses on his head, red overalls over a cream tee, blue shoes, blue eyes, orange rope harness. Norman: fluffy cream sheep, dark brown face, heavy lids, gold bell, totally deadpan, always chewing, eats everything. Mom: same curly sandy hair with pink band and bun, green dress, cream apron. Also: farmer (straw hat, brown mustache, holds cows like balloons), soup man (bald, mustache, blue shirt), Granny (grey bun, glasses, knits in her rocking chair). Everybody in both towns wears the orange rope harness. Rule: every day at noon the bell rings and gravity stops for exactly one minute, so everybody (even the cows) wears a rope. Rule #1: never lose your rope. Norman ate his rope; he grabbed Norman and both flew away; Mom almost caught them. After 60 seconds nothing happened. Above the clouds: another town, upside down (with a purple upside-down sheep that looks exactly like Norman). They fell UP into it and landed in pink cotton. A girl (purple pigtails, gold eyes, cream hoodie with gold, purple pants, cut rope on her belt; voice af_nicole; suggested name Nova) holds a GIANT LEVER (purple-gold machine, red knob): 'Sorry. It's OUR turn now.' Back home (now hanging above them) the ropes start to SNAP, Mom's rope snaps first. CLUE planted: the lever's arc has THREE notches: gold left, gold right, and a rusty, mossy middle one nobody uses. PART 2 (final) ideas: the two towns share ONE gravity; we have it all day, they only get our one minute - so they float 23 hours 59 minutes a day (a grandpa who never sat down, a baby who never took a step). He could pull the lever back (Mom is falling), but he asks to share; the rusty middle notch is stuck; Norman eats the moss/rust (payoff of 'Norman eats everything'); lever goes to the middle: both towns get HALF gravity, everybody jumps as high as the houses; falling Mom floats down softly into his arms; the towns meet in the middle every day; soup is now always a little dangerous; Norman and the purple sheep chew the same rope from both ends. Must feel complete. PART 2 (final, made): the village hangs upside down above town B, the ropes SNAP and it rains cows. He grabs the lever; the girl (Nova, purple pigtails): 'Please... just one day.' 'One day of what?' 'Walking.' There is only ONE gravity (golden ball of light): we have it 23:59, they get our 1 minute; her Grandpa (white beard, gold glasses) has never sat down (armchair with a NEVER USED sign), her baby brother (big head, purple curl, yellow onesie) has never taken a step, soup is a sport (nets, GOAL!). Pull it back = they float forever; don't = COWS. The rusty mossy middle notch is stuck; he and Nova lift Norman up: CHOMP, CHOMP, CLUNK. Half for them, half for us: cows land like feathers, 'this time, Mom caught me', Grandpa sits (NEVER crossed out), the baby's first step sends him above the roofs. Now the towns meet in the middle every day (upside-down high five), soup is still a sport, Norman and the upside-down purple twin share everything, 'even my rope': SNIP, he drifts away. THE END.",
-      "completed": "2026-12-21 01:00 slot (part 2 final)"
-    },
-    "floor-lava": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 2,
-      "open": false,
-      "bible": "Setting: night town with one long street, colorful timber houses with scorched black bases, big clock tower at the far end always at 8:00, furniture standing in the street (couches, bed, bathtub with foam, fridge, bookshelf, yellow car) that people stand on, a roof terrace with a spaghetti table and light bulbs, a 'BYE BYE BLOCKTOWN' sign just outside town. Reuse: copy stories/floor-lava-p1/story.js (helpers: lavaMat/lava plane + LV level + U.uRip ripple, splash(), bubbles(), ember(), smoke(), stand(), town(), furn(), perch = wardrobe+fridge, setChair(), setCat(), setLk() with faces smile/wide/laugh/talk/sleep and reach: V() = stretchy arm whose fingertip lands on a point, peek eyes, modes night/dry). Hero: unnamed BOY narrator (voice am_puck, speed 0.93), light tan skin, black spiky hair, red headband with knot, teal-cyan jacket with white inner + gold star, navy pants, white knee pads, yellow sneakers, teal eyes. Toast: cream cat with toast-brown crust on top (head, back, ears, paws), butter pat on his forehead, red collar, half-closed green eyes, totally smug, ALWAYS on the highest spot, pushes everything off (mug, lamp, piano, then the narrator). Family: Mom (black bun, yellow tee), Nana (white bun, pink glasses, purple tracksuit). Mailman (blue cap, mustache, brown bag) walks on stilts that burn shorter. Rule: every night at eight the streets fill with lava, so everybody climbs; rule #1 never touch the floor; nobody knows what happens. CLUE planted: two big eyes peek out of the lava at 13 s, watching. Toast pushed him off the wardrobe; he landed on a red swivel chair, rolled through the whole town, the chair melted, he jumped for the sign, missed, his foot touched the lava: it didn't burn, it GIGGLED. The whole street stood up: the LAVA KID (about 46 units tall, child proportions, glowing orange lava body with yellow veins, dark rock plates, dark rock hair with 4 glowing spikes, huge red-brown eyes, two square teeth; voice af_bella speed 0.95 with villain fx). It poked him in the chest: 'TAG! You're IT!' (a glowing gold finger mark stays on his jacket) and ran away giggling with Toast sitting on its head. 'Of course.' PART 2 (final) ideas: the Lava Kid never wanted to burn anybody: it has been IT for 100 YEARS, every night at eight it came out to play tag and everybody climbed away screaming, nobody ever let it tag them. Now HE is it and must tag a 46-unit giant back (it is fast and hides badly, e.g. behind a tiny house); problem/stakes: the sun is coming up and it turns to stone in daylight (or the glowing mark makes everything he touches hot: toast, popcorn, dinner); the whole town has to come DOWN to the floor and play, Nana first; Toast finally pushes something useful (e.g. pushes the Lava Kid's hand / pushes the narrator so he tags it). Payoff: every night at eight the whole town now plays tag, the lava only fills the playground, the mailman has shoes again, Toast gets a throne on its head; last joke: Toast is IT and does not care. Must feel complete. PART 2 MADE (final, series closed): see used_concepts."
-    },
-    "never-look-up": {
-      "parts_total": 2,
-      "next_part": null,
-      "posts_since_last": 0,
-      "gap": 3,
-      "open": false,
-      "bible": "Setting: sunny pastel town, round cobble square + one long street towards +z (empty of houses for |x|<20, use it for wide shots: camera z~236), lamp posts, 12 citizens who always wear giant square-brimmed hats and look at the floor. Reuse: copy stories/never-look-up-p1/story.js (helpers: giant(t,x,y,z,ry,{hide,hideL,hideR,peek,red,blush,look,eye open/closed/happy/squeeze,mouth smile/calm/o/talk/wob/grit,brow,sweat,toe,tremble,noDent}) with 2-bone arm IK between the sky and his face, steam(), setSky({y,rz,rx,small,sun,crack}) = the sky lid made of blue tiles with hanging clouds and a blocky sun, fallTiles(), setDeck() cloud deck (part opens it, back=1 only behind), kevin(t,x,y,z,ry,{bend 1 = nose on the floor,look,pup,lid,open,chew}), hat(), stand() with noHat/hatX/Y/Z/P/R, balloon(), sign, cake; modes day/high/fall). Rule: never look up; no kites, no balloons; nobody knows why. Hero: unnamed BOY narrator (voice am_puck, speed 0.95), tan-brown skin (#c98a5c), dark brown spiky hair, purple hoodie, cream pants, orange shoes, big yellow straw hat with a purple band (the hat fell off when he looked up; hatless since then), just turned 9. Dad: same skin, mustache, brown hat, green jacket ('those are just towers'). Grandma: white bun, round gold glasses, pink jacket, white hat with flowers, hides secret things under her hat (the balloon). Kevin: giraffe with a teal hat, half-closed deadpan eyes, always chewing; walks with his nose on the floor and hits lamp posts; the only one who has seen what is up there (poked his head through the clouds once), doesn't talk about it. THE GIANT (no name yet; suggestion: Tim): about 165 units tall, kid proportions, peach skin, freckles, huge green eyes, mossy green hair with flowers, a little tree and a yellow bird in a nest, orange knitted sweater with a cream/teal zigzag, rolled-up jeans with a red patch, bare feet whose TOES everyone pretends are towers; voice am_michael speed 0.95 with villain fx, soft and shy. He holds the SKY with both hands. What happened: the balloon slipped away, the boy looked up, the balloon booped the giant's nose, he saw the boy: 'Um... are you looking at me?', turned red with steam from the ears. He wasn't scary, he was shy; and when you're shy you hide your face. With both hands. The sky cracks (dark starry space behind it), tiles rain down, everybody runs, Kevin chews. Last line: 'So that's why we never look up.' PART 2 (final) ideas: the sky comes lower and lower (clouds in the bathtub, the sun stuck on a chimney, everybody has to crouch, Kevin holds it up with his head for a moment: at last a tall guy is useful); shouting 'pick it up!' makes him hide even more; nobody ever told him thank you, he heard 'never look up' for 1000 years and thought it was because he is ugly / nobody wanted to see him (heart twist: WE made the rule and he misunderstood it, or he asked for it once when someone laughed); the boy puts Grandma's giant hat / all the town's hats on him, or the whole town does something embarrassing so he is not alone (everyone turns red), or they all close their eyes and the boy says thank you; he lifts the sky with ONE hand because the other one waves. Payoff: new rule 'once a day everybody looks UP and waves', hats fly into the air, kites and balloons are back, birthday balloon tied to his finger; last joke: Kevin finally talks, or Kevin looks up and the giant goes red again and the sky drops one inch: BONK. Must feel complete. PART 2 (final, made): the falling sky landed on the giant's head (BONK), he tried to disappear by sinking into the ground up to his chest (sky resting on his mossy hair), so the sky sank onto the town: the sun got stuck on a chimney, everybody had to crouch under a low tiled ceiling, Kevin held it up with his head ('finally useful'); Dad yelled 'PICK IT UP!', the giant hid even more, the ceiling dropped (Kevin's nose back on the floor). Grandma's secret (an old drawing under her hat): long ago a kite tickled his nose, he sneezed (ACHOO, hats flew), the whole town laughed, and he asked them (one hand on his face, the other still holding the sky): 'Please... never look at me.' The rule was HIS (that's why no kites, no balloons). The boy did the most embarrassing thing he knew, the chicken dance ('BAWK BAWK'), then Dad, then Grandma, then the whole town, Kevin bobbing deadpan: 'when everybody is silly... nobody is.' The giant peeked, laughed ('HEE HEE HEE'), and lifted the sky with ONE hand because the other one was waving. Now everybody looks up once a day (hats in the air, balloons, kites). Even Kevin, who finally talks: '...Hi.' (am_onyx 0.85). The giant turned red again, one sky tile fell: BONK on Kevin's head. Kevin doesn't talk about it. THE END.",
-      "completed": "2026-12-24 04:00 slot (part 2 final)"
-    },
-    "sky-islands": {
-      "parts_total": 3,
-      "next_part": 2,
-      "posts_since_last": 3,
-      "gap": 3,
-      "open": true,
-      "bible": "Setting: sunny day, floating grassy sky islands (flat-shaded green tops, brown dirt band, purple-grey rock cones underneath) above an endless sea of white clouds; pastel cottages with colored prism roofs, rope bridges with wooden planks, balloon clusters tied to roofs, striped hot-air 'balloon buses'; HOME island (center (0,40,0), R 26) has the boy's house (blue walls, red roof, red door), Mr. Baxter's house (yellow, purple roof), a fence along the front edge with a gap and a RULE #1 NEVER GO BELOW THE CLOUDS sign. Below the clouds: a grey rainy underside and, far below, a lush green land (forests, river, lakes, snowy mountains) that nobody has ever seen. Reuse: copy stories/sky-islands-p1/story.js (island(), cottage(), tree(), bridges with bpt/bdir/bside, balloon()/cluster()/decor(), busAt(), cloudSea with CL level + DARK storm tint, UNDER underside + GROUND + rainVol(), puff() with faces/rain/rainbow, crawl()/prone()/fly()/stand(), big Mama eyes() with open/angle and hand() with curl, modes day/dark/cloud/under, speed lines HUD). Rule: nobody has ever seen the ground; rule #1 never go below the clouds; nobody knows what's down there. Hero: unnamed BOY narrator (voice am_fenrir speed 1.05), brown skin #c98a5c, black spiky hair, brown eyes, big red safety helmet with a white stripe and chin straps, mustard-yellow hoodie #f2b632, orange safety harness with a steel ring, navy pants, blue knee pads, red sneakers; scared of heights (crawls across bridges with five safety ropes). Puff: his best friend, a tiny white blocky cloud with big blue anime eyes and pink blush, little puff arms; happy = rainbows, scared = rains on the boy's head. Grandma: white bun, round gold glasses, purple cardigan, always strolls the bridges with a cup of tea. Mr. Baxter: big bald neighbor, brown mustache, grey side hair, light-blue tee with red suspenders; tied 100 balloons to his house to stop the sinking, the house stayed and HE floated away. Part 1 (made): the town started sinking a little lower every day (cloud sea rising up the island rock), the clouds turned dark purple and rumbled, Puff heard somebody calling him and jumped off the edge, the boy jumped anyway, caught him in mid-air, they fell through the clouds and he became the first kid ever to see the ground; then the grey cloud underside opened two giant blue eyes (frowning) and a deep echoing female voice (bf_emma speed .85, villain fx) said 'Give him... back.' A giant cloud hand reached for them. CLIFFHANGER: the hand closes around the screaming boy and Puff. TRUTH / PLAN: the whole sea of clouds is ONE giant living cloud, Puff's mother (Mama Cloud), and she has been holding the floating islands up on her back for 1000 years; Puff is her baby who got blown up into the town in a storm 7 years ago (the boy found him stuck on his chimney). She has been crying ever since (that's the rain under the clouds), and the sadder she gets the heavier she gets: that's why the town is sinking. PART 2 PLAN (slot 2026-12-24 19:00): the giant hand catches them softly (BOING, comedy), she is not a monster but a huge soft cloud face with sad blue eyes; 'He's my baby.' The boy understands: Puff is not his, the sinking is his fault in a way; Puff hides in his hoodie and rains on him; Grandma comes down through the clouds in a balloon chair with her tea, Mr. Baxter floats by. Heart: the boy who is scared of heights has to let go of the only friend who made him brave. He gives Puff back; Mama glows, rises and lifts the whole town back up (everybody cheers, Baxter's house finally floats). But the boy sits alone on the bridge... and Puff, without him, starts raining on the whole town; now BOTH are sad and the town drops a mile in one second. CLIFFHANGER part 2: the islands fall toward the ground, PART 3 SOON. PART 3 PLAN (final, slot 2026-12-25 19:00): you can't choose between two people who love the same friend, you share. The boy faces his fear and jumps on purpose this time, lands on Mama's back, Puff rainbows; Mama catches the falling islands; new rule: every evening Puff visits the town, every morning the boy rides Mama down to the ground; the town discovers the ground is beautiful (forests grew from her tears); last beat: rule #1 sign repainted 'ALWAYS VISIT BELOW THE CLOUDS', Sunday picnic on the ground, the boy no longer wears five ropes (just one, Grandma insists), Mr. Baxter still floating somewhere with his balloons. Must pay off and feel complete."
-    },
-    "house-ghost": {
-      "parts_total": 2,
-      "next_part": 2,
-      "posts_since_last": 0,
-      "gap": 2,
-      "open": true,
-      "bible": "Setting: night, a crooked spooky-cute town at the edge of the Hushwood (built in stories/house-ghost-p1/story.js, night plaza retired): one cobbled street running toward an iron fence with an open gate (z=-18) and a wooden sign 'RULE #1 NEVER GO INTO THE WOODS AT NIGHT!', tall tilted houses in purple/teal/rust/olive with steep dark roofs, warm windows, porches, a couple of turrets, iron street lamps; a LOST KITTEN 'PICKLE' poster on the lamp post near the gate (clue). Beyond: the Hushwood, crooked bare purple-brown trees with a few dark leaf clumps, glowing teal mushrooms, fireflies, low violet fog puffs, big moon; a foggy clearing at (0,-95). Bedroom set at (300,0,0): purple star wallpaper, bed with pastel quilt, window showing the woods, 12 glowing night-lights (stars, moons, ducks, mushrooms, balls). Reuse: mkGhost()/ghost() (blocky sheet ghosts with 7 swaying tendrils, nub arms, canvas faces gface: open/wide/shock/happy/closed/faint/blank/half/wink + mouths smile/grin/o/O/scream/wavy/chatter/flat/smirk/frown, sweat, blush, glasses; arm poses wave/up/boo/point/hold/cover/cling/out/tip; frozen + shake), gshot() ghost face camera, house(), tree()/limb(), puffs(), fireflies(), floating dog(), kitten() Pickle, owls(), giant cat silhouette cat(rise, eyes) with glowing slit eyes + PAW plane, flashlight torch() with SpotLight, hface() human faces with glasses, fshot(). Rule: every house has a ghost; rule one: never go into the woods at night, even ghosts won't. Hero/narrator: unnamed GIRL (voice af_bella speed 1.05), light skin #f0c09a, auburn-brown bun, green eyes, round pink-magenta glasses, yellow raincoat #ffcc2e with hood and orange trim, navy pants, red boots, carries a red-headed flashlight; the scaredest girl in town, sleeps with 12 night-lights. Gus: her family ghost, smaller (scale .62), light-blue tinted sheet, red-and-white striped scarf, yellow star patch, a droopy tip on his head; scared of everything (cats, spiders, socks), sleeps under her bed; no voice yet. Town ghosts: tea ghost (pink bow, teacup), Mrs. Plum's ghost (straw hat with purple band + flower, glasses, walks a floating golden dog with a red leash), the mailman's ghost (blue cap, satchel, letters; goes through doors, the letters don't), prank ghost (black top hat, BOO), bowtie ghost, green beanie ghost, chef-hat ghost, mustard scarf ghost. Townsfolk: Grandpa (red cap) got BOO'd. Part 1 (made): intro gags, Gus and the girl are a good team (fist bump); one night the woods cried and every ghost floated away into the trees with blank glowing eyes, except Gus who clung to the bed leg; the girl and Gus went in with flashlights; the trees had eyes (owls, just owls); in the foggy clearing every ghost floats frozen stiff with fear (the dog too); Gus pointed up; a GIANT black cat silhouette rose out of the fog with glowing yellow slit eyes: 'Meow.' (am_onyx speed .6, villain fx). CLIFFHANGER: 'A cat. A very big cat.' they scream, a giant paw comes down. TRUTH: the giant cat is only the SHADOW of Pickle, a tiny lost orange kitten (Mrs. ...'s missing kitten from the LOST poster), sitting in front of an old lantern someone left in the clearing; the shadow is thrown onto the fog wall; the 'eyes' are two fireflies sitting on the shadow's head; the woods 'crying' was the kitten's tiny mew echoing. Ghosts went to help the crying kitten and froze, because ghosts have no shadows, so shadows terrify them (that is the real reason for rule one). PART 2 PLAN (final, slot 2026-12-25 04:00): the paw comes down... and passes right through them (it's flat, BOING-free, comedy beat). The girl, who sleeps with 12 night-lights and makes hand-shadow puppets every night, notices: 'Wait. I know shadows.' She is shaking, but walks toward the monster (her brave moment: being scared means she knows the dark better than anyone). Gus, terrified, follows anyway and holds her raincoat. Behind a root they find the lantern and tiny Pickle: 'mew.' The girl moves the lantern; the giant cat shrinks to a kitten-sized shadow; the two 'eyes' fly away (fireflies). The ghosts unfreeze one by one; the mailman's letters drop. She makes a hand-shadow bunny on the fog to show shadows are harmless; all ghosts laugh. Gus, scared of cats, gets licked by Pickle and turns pink; then she shines her flashlight through Gus and for the first time ever he has a tiny faint shadow; he is thrilled and does a shadow puppet himself. Heart: the scaredest two were the bravest because they knew the dark. Walk home with lanterns; Pickle returned to Mrs. Plum. New town tradition: shadow-puppet night at the woods' edge, the sign repainted 'RULE #1: BRING A LANTERN'. Final gag: Pickle now lives with them and sleeps on Gus's head; Gus is frozen stiff (meme face) 'still scared of socks' as a sock drops. Must pay off and feel complete."
-    }
+ "timezone": "Europe/Istanbul",
+ "slots": [
+  "01:00",
+  "04:00",
+  "13:00",
+  "19:00"
+ ],
+ "youtube_account": "206821",
+ "made_for_kids": false,
+ "posts": [
+  {
+   "story": "stone-giant-p1",
+   "title": "In This Town, a Stone Giant Chooses You at 12 (Part 1)",
+   "series": "stone-giant",
+   "part": 1,
+   "suggested_slot": "2026-12-16T13:00:00+03:00",
+   "handed_to_owner": "2026-12-16T07:55+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p1.mp4",
+   "published_by_owner": "scheduled by owner for 13:00 today"
   },
-  "used_concepts": [
-    "turning 12, a stone giant chooses you; underdog tiny giant saves stones",
-    "first snow, every snowman alive until sunrise; girl keeps her small snowman Button alive by chasing the clock tower's shadow all day (snow town, standalone, funny+heart)",
-    "once a year the Moon comes down to the town square; this year it can't get back up before midnight; smallest kid (glasses, teal cap, orange hoodie) sees it's scared of heights, climbs on top, tells a joke, it laughs and floats, carries him up and sets him on the clock tower (standalone, funny+heart)",
-    "turning 10, your shadow wakes up and becomes your best friend; boy's shadow is a girl's shadow with a lantern, leads him to the clock tower locked 100 years, girl inside has no shadow, giant top-hat Shadow Keeper (2-part, mystery+comedy, night plaza + tower door)",
-    "turning 10, a dragon egg chooses you; kids get fire/ice dragons, narrator (swoop brown hair, green hoodie) gets a rooster named Nugget; everyone laughs; one morning the sun doesn't rise, dragons' fire fails, town freezes; Nugget climbs the clock tower and crows, the sleepy Sun (with a face) wakes up; dragons bow (standalone, funny+heart, 61 s)",
-    "stone-giant part 2: three Storm Brothers (ice/sand/lightning); tiny Pebble can't grow, stones gone; the whole town gives him one stone each, colossus made of all of us, ONE CLAP; every kid keeps one stone just in case (final part, heart+epic)",
-    "glowing number above every head counts down to your hero day; girl narrator's 9999 jumps to 1; goose Honk has 12; baker stopped a flood with bread; mom bubble-wraps her; at 0 the mountain opens its eyes, stands up, and has a 0 above its head too (2-part, comedy+mystery, night/day plaza + giant mountain)",
-    "shadow-girl part 2: girl Luna trapped 100 years, her lantern only lights when her shadow comes back; lanterns go out one by one; Keeper's body full of stolen shadows' eyes; giving her shadow back = blazing lantern, all stolen shadows run home; Keeper becomes a tiny top-hat shadow that rides on the hero's head; Luna is 110 and in his class (final part, heart+comedy+epic)",
-    "three stone statues (knight, lion, wizard) take one step every night; town draws chalk marks for 100 years; girl maps their trails, all lines meet at her house; Dad says coincidence; midnight THUMP THUMP KNOCK; they bow, eyes open: 'We found you... Your Majesty' (2-part, mystery+comedy, day+night plaza + her house front)",
-    "you get a superpower on your worst day (matches the day: lost kite -> fly, dark cave -> glow, traffic -> teleport); powerless narrator immune to powers; the Gloom makes everyone relive their worst day; inside it a lonely birthday kid Theo; singing happy birthday badly, whole town comes, confetti; power from your BEST day: ending bad days (2-part, owner request, superhero+heart+comedy)",
-    "countdown-mountain part 2: both numbers hit 0; everyone runs (goose first); giant stone hand lifts the girl to the crying mountain's face ('I waited 10,000 years... but I'm just a rock'); a lake behind it spills toward town - the mountain was the dam all along; 'You ARE a hero! Now SIT DOWN!'; it sits, flood stops at the baker's toes; both numbers become stars; goose still 12 (final part, heart+epic+comedy)",
-    "the clock tower's golden beam picks a new mayor every year; it slides past the narrator (boy, auburn spiky hair, blue jacket) onto his golden dog Waffles who eats socks; old mayor faints, his top hat lands on Waffles; rules: belly rubs, no baths, throw every ball; balloon festival: big balloon breaks loose with old mayor inside, Waffles leaps for the rope (thinks it's a toy, never lets go), boy grabs Waffles, whole town grabs boy, tug of war; mayor bows to a dog; one year later the beam picks the cat Mittens (standalone, comedy+heart, night ceremony + day plaza + hot air balloons)",
-    "statue-steps part 2: knight/lion/wizard chose the girl because only she asked where they were going; the fourth statue is a giant whose nightly step lands on the town; statues can't move, they already took their step; 'I'M the queen! TWO STEPS!'; they catch his foot; 'Where are you going?' 'To you. Sorry I'm late'; he was carrying her castle; Dad: 'Still a coincidence' (final part, epic+comedy+heart)",
-    "the sea disappears every night and comes back warm with bubbles; giant rubber duck washes up; sea takes Grandpa; girl + grumpy hermit crab Gerald (teacup shell) walk the dry seabed, jump into a round drain hole, slide down a pipe, come out of a giant tap: our sea is the bath of a giant baby monster who plays with Grandpa as a bath toy (2-part, beach town + giant bathroom, comedy+mystery)",
-    "gravity stops for one minute every day at noon, everybody wears a rope (cow balloons, granny knitting in the air, no soup at noon); Norman the deadpan sheep eats the narrator's rope, boy flies away holding the sheep; the minute doesn't end; an upside-down town hangs above the clouds, they fall UP into it; girl with a giant lever: 'It's OUR turn now'; home ropes snap (2-part, sunny farm village + upside-down lavender town, comedy+mystery)",
-    "every excuse comes true: 'my dog ate my homework' -> twelve dogs, 'the bus flew away' -> winged school bus that won't come down; school rule #1 tell the truth; girl (dark curly puffs, yellow hoodie) forgets homework: 'A... dinosaur took it?'; thumps, eye in the window, T-rex takes homework and the school roof (wears it as a hat); 'he's just hungry' (worst excuse) -> 'he just wants a hug' (squeezes the teacher); the truth makes him fade, he left her homework finished, he got a C; teacher: 'aliens took them' about the test scores -> UFO beam (standalone, comedy+heart, sunny school + classroom; props reusable from stories/excuses-dino: classroom, dino, flying bus, 12 dogs, UFO)",
-    "sea-bath part 2: giant baby monster Bub won't pull the plug without his lost rubber duck; every night he was not just bathing but looking for her; the whole town pushes the giant duck into the drain hole, stuck; Gerald the crab who hates every plan says YES, one pinch, SQUEAK; tap goes POP, hug; small gift ducks, Grandpa's other giant sock, Gerald secretly loves his shower cap (final part, heart+comedy, giant bathroom + dry seabed + pier; reusable: sad/cryjoy Bub faces, soap bar, giant socks, plug on chain, town shower caps)",
-    "the floor is lava every night at eight; everybody climbs on furniture, dinner on the roof, mailman on stilts that get shorter; smug cat Toast pushes mug, lamp, piano and then the narrator; swivel chair ride through the lava town; his foot touches the lava, it giggles; the whole street stands up as a giant lava kid: 'TAG! You're IT!' and runs away with the cat on its head (2-part, night street + furniture town, comedy+mystery)",
-    "gravity-minute part 2: two towns share one single gravity (golden ball), they only get one minute a day; raining cows; girl only wants one day of walking; grandpa never sat down, baby never took a step, soup is a sport; lever's rusty mossy middle notch, Norman the sheep eats the moss; half gravity each, Mom catches him this time, towns meet in the middle, sheep twins eat his rope again (final part, comedy+heart; reusable from stories/gravity-minute-p2: ceil() = village upside down overhead, armchair + sign, grandpa, baby, soup nets, gravity orb + rings, hearts/pill HUD)",
-    "the houses have legs and race once a year; winner gets the sunny hill, loser the swamp; Crumble (old yellow house, red roof, mismatched red/blue boots, bits fall off) came last nine times, even the snail beat him; trained with a headband; grandma's soup inside; he is winning when the bridge breaks and tiny pink house Pip is stuck on a rock, everybody jumps over her; Crumble falls backwards and becomes the bridge (OW, HEE HEE); last again, ten, but smiling; at night every house comes back, carries him to the top, crown; chimney bonks the mansion (standalone, comedy+heart; reusable from stories/house-race: house() walker builder with faces/legs + pose(), canyon with pillar, swamp, sunny hill, start arch, kitchen that rolls, snail, frog; girl hero ginger braids, goggles, teal hoodie)",
-    "floor-lava part 2: the lava kid is fast but terrible at hiding (behind a hut with a 'NOBODY HERE' sign, as a second clock tower with a hand-drawn clock); it only wanted to play, has been IT for 100 years because everybody climbed; sunrise turns lava to stone from the feet up, 'you have to tag me first', 'stone doesn't count', only the head is left; the town stacks couch, bathtub, fridge, mailman with Nana at the bottom; one inch short, 'Toast... do it' (reversal of 'don't you dare'), TAG on the nose; laughs so hard the stone falls off; now at eight everybody runs, Toast the cat is IT and pushes a mug (final part, comedy+heart; reusable from stories/floor-lava-p2: stone level uniform U.uSt on lavaMat body, lava kid sad/pout faces + two reaching hands + sit, stack(), rock chips, big sun setSun, dawn/old flashback modes, oldFrame HUD)",
-    "never look up: everybody wears giant hats, no kites, no balloons, dad says those are just towers but towers don't have toes; deadpan giraffe Kevin has seen it and doesn't talk about it; a secret birthday balloon slips, the boy looks up: a shy moss-haired giant in a knitted sweater holds the tiled SKY with both hands, sees him looking, turns red and hides his face with BOTH hands, the sky falls (2-part, mystery+comedy, sunny pastel town + sky lid; reusable from stories/never-look-up-p1)",
-    "animals can talk for one minute at midnight on Christmas Eve; the dog says 'I love you', the cow wastes it on 'Moo'; Peanut the hamster (orange, Santa hat, never stops running, deep tired British voice) says 'We need to talk. Three years I've been running. Where are we going?! I quit.' and every light in town goes out: his wheel was powering the whole town (spin = ON, stop = OFF); nobody ever said thank you; the girl (red jacket, green beanie+scarf, black pigtails) says it, then the whole town; everybody runs in a ring around the giant tree, lights climb, star ignites; Peanut gets the best seat on the star with cocoa; next year, one word: 'Faster.' (standalone, Christmas, comedy+heart, snowy night plaza; reusable from stories/hamster-lights: blocky Christmas tree with instanced bulbs + garlands + power()/post() blackout, hamster ham() with face states, wheel + gift, dog(), cow(), clock numerals + clock(min))",
-    "nobody has ever seen the ground: floating sky islands above a sea of clouds, rope bridges, balloon buses, rule #1 never go below the clouds; narrator boy (red helmet, five safety ropes) is scared of heights in a sky town; best friend Puff is a tiny cloud (happy = rainbows, scared = rain on him); the town sinks a little lower every day, Mr. Baxter's 100 balloons lift him but not his house; clouds rumble, Puff hears somebody calling and jumps, the boy jumps anyway, catches him, they fall through the clouds, he sees the ground; the clouds open two giant eyes: 'Give him... back.' giant cloud hand (3-part, adventure+comedy+heart; reusable from stories/sky-islands-p1: island(), cottage(), bridges, balloon clusters, hot-air balloon buses, cloud sea with level/storm tint, underside + ground + rain, puff() cloud pet with faces/rain/rainbow, crawl()/prone() poses, giant eyes() and cloud hand())",
-    "Christmas Eve: Santa won't land if even one kid is awake; the clock tower counts AWAKE (always 1); narrator boy (dark skin, sky-blue star pajamas, navy nightcap with yellow pom, eyebags, voice am_michael) has never slept on Christmas Eve, every year the sleigh circles and leaves; Mom's warm milk, Grandpa's boring book (The History of Socks Vol. 9) puts Grandpa to sleep, the whole town sings a lullaby under his window and the counter jumps to 214; Santa falls asleep at the reins and the sleigh falls; the boy waved at the reindeer every year and the little one, Biscuit, waved back: 'BISCUIT! PULL UP!'; they land on his roof; 'You never sleep either, huh?' 'Never.' 'Want a job?'; now he drives and Santa sleeps (counter 0) (standalone, Christmas, comedy+heart; reusable from stories/santa-awake: sleigh + reindeer team() with Santa (am_santa) and reins, makeDeer()/deer() with fly/pull/panic/wave, Biscuit, circling path circ(), moonBehind() big moon sprite, AWAKE counter on the tower, the boy's house with open bedroom window + interior bedroom (bed, nightstand, armchair, drawings), capAdd() nightcaps for anyone, hface() custom human faces (wide/half/closed/wink, beard/stache/glasses, eyebags), fshot() face-relative camera, KC() camera-relative key light, Zzz sprites, notes()/memory() HUD)",
-    "never-look-up part 2: the sky lands on the shy giant's head, he sinks into the ground to disappear and the sky sinks onto the town (sun stuck on a chimney, everybody crouches, giraffe Kevin holds it up with his head); twist: long ago a kite tickled his nose, he sneezed, the town laughed and HE asked 'never look at me' (the rule was his); the boy does the chicken dance, then Dad, Grandma, the whole town ('when everybody is silly, nobody is'); he laughs and lifts the sky with ONE hand because the other waves; now everybody looks up once a day; Kevin finally talks ('...Hi.'), the giant blushes, a tile falls: BONK, Kevin doesn't talk about it (final part, comedy+heart; reusable from stories/never-look-up-p2: giant() with wave/waveS/handY + sinking (y offset) with the sky resting on his head, low() tiled ceiling over the town, squash() for crouching avatars + squashed hats, hut with chimney + small sun, kites with tails, party balloons, Grandma's old drawing scroll, sepia() destination-over flashback HUD + 'old' mode, flap()/dance() chicken dance, endBadge THE END)",
-    "every house has a ghost (tea ghost, Mrs. Plum's ghost walks a floating dog, the mailman's ghost goes through doors but the letters don't); our ghost Gus (small, red striped scarf, star patch) is scared of everything (cats, spiders, socks) and sleeps under the bed of the girl narrator (yellow raincoat, round pink glasses, auburn bun, af_bella) who sleeps with 12 night-lights; rule one: never go into the woods at night, even ghosts won't; the woods cried and every ghost floated away except Gus; owls in the trees; ghosts frozen stiff with fear in a foggy clearing; a giant cat silhouette rises from the fog: 'Meow.' (2-part, spooky-but-funny, crooked town at a haunted forest + bedroom; reusable from stories/house-ghost-p1: mkGhost()/ghost() sheet ghosts with gface canvas faces + accessories, gshot(), crooked house(), spooky tree()/limb() forest with mushrooms, fog puffs(), fireflies(), floating dog, kitten(), owls(), cat() giant shadow cat with glowing eyes + PAW, torch() flashlight SpotLight, hface() with glasses, bedroom with 12 night-lights)"
-  ],
-  "pending": [],
-  "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7). Owner sometimes sends other creators' videos as reference: never copy their script; keep at most the general premise and write an original story (owner agreed 2026-12-17). Owner batch (2026-12-23) stopped after 4 videos at the owner's request; remaining slots are free again for scheduled runs.",
-  "upload_mode": "owner uploads manually (decided 2026-12-16); runs never call Windsor youtube_upload_video"
+  {
+   "story": "snowman-sunrise",
+   "title": "In This Town, Snowmen Come Alive… Until Sunrise",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-16T08:12:00+03:00",
+   "handed_to_owner": "2026-12-16T07:55+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/snowman-sunrise.mp4",
+   "published_by_owner": "2026-12-16 ~08:15 +03:00, public immediately"
+  },
+  {
+   "story": "moon-joke",
+   "title": "In This Town, the Moon Comes Down Once a Year",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-16T19:00:00+03:00",
+   "handed_to_owner": "2026-12-16T10:25+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/moon-joke.mp4"
+  },
+  {
+   "story": "shadow-girl-p1",
+   "title": "In This Town, Your Shadow Wakes Up at 10 (Part 1)",
+   "series": "shadow-girl",
+   "part": 1,
+   "suggested_slot": "2026-12-17T01:00:00+03:00",
+   "handed_to_owner": "2026-12-16T16:45+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/shadow-girl-p1.mp4"
+  },
+  {
+   "story": "dragon-egg-rooster",
+   "title": "In This Town, a Dragon Egg Chooses You at 10",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-17T04:00:00+03:00",
+   "handed_to_owner": "2026-12-16T16:45+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/dragon-egg-rooster.mp4",
+   "note": "made on owner's direct request, 61 s (owner asked for ~1:00-1:05)"
+  },
+  {
+   "story": "stone-giant-p2",
+   "title": "In This Town, a Stone Giant Chooses You at 12 (Part 2)",
+   "series": "stone-giant",
+   "part": 2,
+   "suggested_slot": "2026-12-17T13:00:00+03:00",
+   "handed_to_owner": "2026-12-16T22:29+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/stone-giant-p2.mp4"
+  },
+  {
+   "story": "countdown-mountain-p1",
+   "title": "In This Town, the Number Above Your Head Counts Down (Part 1)",
+   "series": "countdown-mountain",
+   "part": 1,
+   "suggested_slot": "2026-12-17T19:00:00+03:00",
+   "handed_to_owner": "2026-12-17T01:45+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/countdown-mountain-p1.mp4"
+  },
+  {
+   "story": "shadow-girl-p2",
+   "title": "In This Town, Your Shadow Wakes Up at 10 (Part 2)",
+   "series": "shadow-girl",
+   "part": 2,
+   "suggested_slot": "2026-12-18T01:00:00+03:00",
+   "handed_to_owner": "2026-12-17T10:22+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/shadow-girl-p2.mp4"
+  },
+  {
+   "story": "statue-steps-p1",
+   "title": "In This Town, the Statues Take One Step Every Night (Part 1)",
+   "series": "statue-steps",
+   "part": 1,
+   "suggested_slot": "2026-12-18T04:00:00+03:00",
+   "handed_to_owner": "2026-12-17T16:31+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/statue-steps-p1.mp4"
+  },
+  {
+   "story": "worst-day-p1",
+   "title": "In This Town, You Get a Superpower on Your Worst Day (Part 1)",
+   "series": "worst-day",
+   "part": 1,
+   "suggested_slot": "2026-12-18T13:00:00+03:00",
+   "handed_to_owner": "2026-12-17T18:35+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/worst-day-p1.mp4",
+   "note": "made on owner's direct request (both parts the same day); original script inspired only by the premise of a reference video the owner sent (powers from your worst day) - never copy other creators' scripts"
+  },
+  {
+   "story": "worst-day-p2",
+   "title": "In This Town, You Get a Superpower on Your Worst Day (Part 2)",
+   "series": "worst-day",
+   "part": 2,
+   "suggested_slot": "2026-12-19T13:00:00+03:00",
+   "handed_to_owner": "2026-12-17T18:57+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/worst-day-p2.mp4",
+   "note": "pre-made; slot reserved, runs must skip this slot"
+  },
+  {
+   "story": "countdown-mountain-p2",
+   "title": "In This Town, the Number Above Your Head Counts Down (Part 2)",
+   "series": "countdown-mountain",
+   "part": 2,
+   "suggested_slot": "2026-12-18T19:00:00+03:00",
+   "handed_to_owner": "2026-12-17T22:55+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/countdown-mountain-p2.mp4"
+  },
+  {
+   "story": "mayor-dog",
+   "title": "In This Town, the Clock Tower Picks the Mayor… It Picked My Dog",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-19T01:00:00+03:00",
+   "handed_to_owner": "2026-12-18T01:30+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/mayor-dog.mp4"
+  },
+  {
+   "story": "statue-steps-p2",
+   "title": "In This Town, the Statues Take One Step Every Night (Part 2)",
+   "series": "statue-steps",
+   "part": 2,
+   "suggested_slot": "2026-12-19T04:00:00+03:00",
+   "handed_to_owner": "2026-12-18T10:39+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/statue-steps-p2.mp4"
+  },
+  {
+   "story": "sea-bath-p1",
+   "title": "In This Town, the Sea Disappears Every Night (Part 1)",
+   "series": "sea-bath",
+   "part": 1,
+   "suggested_slot": "2026-12-19T19:00:00+03:00",
+   "handed_to_owner": "2026-12-18T16:26+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sea-bath-p1.mp4"
+  },
+  {
+   "story": "gravity-minute-p1",
+   "title": "In This Town, Gravity Stops for One Minute a Day (Part 1)",
+   "series": "gravity-minute",
+   "part": 1,
+   "suggested_slot": "2026-12-20T01:00:00+03:00",
+   "handed_to_owner": "2026-12-18T22:35+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/gravity-minute-p1.mp4"
+  },
+  {
+   "story": "excuses-dino",
+   "title": "In This Town, Every Excuse Comes True",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-20T04:00:00+03:00",
+   "handed_to_owner": "2026-12-19T01:25+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/excuses-dino.mp4"
+  },
+  {
+   "story": "sea-bath-p2",
+   "title": "In This Town, the Sea Disappears Every Night (Part 2)",
+   "series": "sea-bath",
+   "part": 2,
+   "suggested_slot": "2026-12-20T13:00:00+03:00",
+   "handed_to_owner": "2026-12-19T10:19+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sea-bath-p2.mp4"
+  },
+  {
+   "story": "floor-lava-p1",
+   "title": "In This Town, the Floor Is Lava Every Night (Part 1)",
+   "series": "floor-lava",
+   "part": 1,
+   "suggested_slot": "2026-12-20T19:00:00+03:00",
+   "handed_to_owner": "2026-12-19T16:37+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/floor-lava-p1.mp4"
+  },
+  {
+   "story": "gravity-minute-p2",
+   "title": "In This Town, Gravity Stops for One Minute a Day (Part 2)",
+   "series": "gravity-minute",
+   "part": 2,
+   "suggested_slot": "2026-12-21T01:00:00+03:00",
+   "handed_to_owner": "2026-12-19T22:20+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/gravity-minute-p2.mp4"
+  },
+  {
+   "story": "house-race",
+   "title": "In This Town, the Houses Have Legs",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-21T04:00:00+03:00",
+   "handed_to_owner": "2026-12-20T01:41+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/house-race.mp4"
+  },
+  {
+   "story": "floor-lava-p2",
+   "title": "In This Town, the Floor Is Lava Every Night (Part 2)",
+   "series": "floor-lava",
+   "part": 2,
+   "suggested_slot": "2026-12-21T13:00:00+03:00",
+   "handed_to_owner": "2026-12-20T10:30+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/floor-lava-p2.mp4"
+  },
+  {
+   "story": "never-look-up-p1",
+   "title": "In This Town, Never Look Up (Part 1)",
+   "series": "never-look-up",
+   "part": 1,
+   "suggested_slot": "2026-12-21T19:00:00+03:00",
+   "handed_to_owner": "2026-12-20T16:26+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/never-look-up-p1.mp4"
+  },
+  {
+   "story": "hamster-lights",
+   "title": "In This Town, Animals Can Talk for One Minute a Year",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-23T13:00:00+03:00",
+   "handed_to_owner": "2026-12-23T10:44+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/hamster-lights.mp4",
+   "note": "no videos were made for the Dec 22 slots and Dec 23 01:00/04:00 (no runs between Dec 20 16:26 and Dec 23 09:50)"
+  },
+  {
+   "story": "sky-islands-p1",
+   "title": "In This Town, Nobody Has Ever Seen the Ground (Part 1)",
+   "series": "sky-islands",
+   "part": 1,
+   "suggested_slot": "2026-12-23T19:00:00+03:00",
+   "handed_to_owner": "2026-12-23T12:20+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/sky-islands-p1.mp4",
+   "note": "owner batch (chat)"
+  },
+  {
+   "story": "santa-awake",
+   "title": "In This Town, Santa Won't Land If One Kid Is Awake",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-24T01:00:00+03:00",
+   "handed_to_owner": "2026-12-23T13:30+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/santa-awake.mp4",
+   "note": "owner batch (chat)"
+  },
+  {
+   "story": "never-look-up-p2",
+   "title": "In This Town, Never Look Up (Part 2)",
+   "series": "never-look-up",
+   "part": 2,
+   "suggested_slot": "2026-12-24T04:00:00+03:00",
+   "handed_to_owner": "2026-12-23T14:20+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/never-look-up-p2.mp4",
+   "note": "owner batch (chat)"
+  },
+  {
+   "story": "house-ghost-p1",
+   "title": "In This Town, Every House Has a Ghost (Part 1)",
+   "series": "house-ghost",
+   "part": 1,
+   "suggested_slot": "2026-12-24T13:00:00+03:00",
+   "handed_to_owner": "2026-12-23T16:23+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/house-ghost-p1.mp4",
+   "note": "owner batch (chat)"
+  },
+  {
+   "story": "drawings-eraser",
+   "title": "In This Town, Your Drawings Come Alive at Midnight",
+   "series": null,
+   "part": null,
+   "suggested_slot": "2026-12-24T19:00:00+03:00",
+   "handed_to_owner": "2026-12-23T19:55+03:00",
+   "url": "https://raw.githubusercontent.com/alikeltutar-del/blocktown-shorts/media/v/drawings-eraser.mp4",
+   "note": "scheduled run; started while the batch reservation was active (aimed at Dec 26 04:00 as a standalone), re-targeted to the first free slot after the owner released the batch. sky-islands p2 is now overdue: the next run must make it."
+  }
+ ],
+ "series": {
+  "stone-giant": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 2,
+   "open": false,
+   "bible": "Hero: unnamed kid narrator, tan skin, dark spiky hair, mustard-yellow open jacket with white shirt + star, dark pants, white shoes, brown anime eyes. Sidekick: Pebble, tiny cute grey stone creature with big round eyes and faint gold cracks; can absorb saved stones to become a 55-unit colossus with glowing gold eyes. Friends: Mia (red pigtails, red hoodie, fire giant) and Leo (blond swoop hair, blue varsity jacket, ice giant). Villain: the Storm King, huge purple-black horned stone golem with red eyes and purple cracks. Part 1 ended: Pebble beat the Storm King with one punch, town cheered, but the storm whispered 'I have brothers' and three pairs of red eyes opened in distant clouds. Part 2 should start with the three Storm Brothers arriving (e.g. ice storm, sand storm, lightning storm) and Pebble's stones gone/used up — a new problem to solve. PART 2 (final, made): the three Storm Brothers (ice brother: blue-grey rock, cyan cracks; sand brother: tan rock, orange cracks; lightning brother: dark indigo rock, yellow cracks; all horned, red eyes, ~100 units tall) rose behind the town. Pebble tried to grow: nothing, his stones were used up. Brothers laughed, the fire/ice giants were still hurt, everyone gave up. Narrator remembered 'one stone at a time' and gave Pebble one stone, Mia gave one, Leo threw one (bonk on Pebble's head), then the whole town (1,000+ stones). Pebble became a colossus 'made of all of us' and beat all three with ONE CLAP (gold shockwave). Dawn: every stone went home; now every kid in town keeps one stone, just in case. THE END.",
+   "completed": "2026-12-17 13:00 slot (part 2 final)"
+  },
+  "shadow-girl": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 3,
+   "open": false,
+   "bible": "Hero: unnamed boy narrator (voice am_puck), light skin, auburn swoop hair (#7a3a1e), green eyes, green hoodie (#3fae6a, trim #23704a), dark pants, red shoes, wore a pink party hat on his 10th birthday. Rule: on your 10th birthday your shadow peels off the ground and becomes your best friend (shadows = flat dark #0b0716 blocky silhouettes, pale-blue glowing eyes, violet aura). His shadow was NOT his: a girl's shadow with pigtails, a skirt, gold glowing eyes and a glowing gold lantern (comedy: he waved, she didn't; he danced, she facepalmed). She pointed at the clock tower (door chained & padlocked for 100 years) and wrote FIND ME in glowing gold letters on the cobbles. At midnight the lock clicked, the door opened onto gold light: inside stood the real girl (pale skin, lavender-silver pigtails, violet eyes, purple tee + purple skirt, holding an UNLIT lantern) with NO shadow. She whispered (voice bf_emma): 'He took yours too.' Last shot: the Shadow Keeper, a giant thin top-hat shadow with white glowing eyes, rose behind the clock tower. Part 2: who the girl is (trapped 100 years since the Keeper took her shadow), the hero has no shadow of his own, they must get both shadows back from the Keeper (lantern light / clock / midnight could be the weapon); must pay off and feel complete. PART 2 (final, made): the girl is Luna (trapped 100 years); her gold-eyed shadow escaped to find help ('Me.' comedy). Lanterns went out one by one, the Keeper rose in front of the clock tower; inside his body glowed the blue eyes of every shadow he stole. He reached for Luna's shadow, the hero jumped in front ('I had no plan', Keeper tilts head). Luna's real lantern had no light because her shadow held it, so the hero gave her shadow back (it melted under her feet); her lantern woke up brighter than the sun, the beam hit the Keeper, every stolen shadow ran home (even the hero's own, swoop-hair shadow, which tackle-hugged him). The Keeper shrank into a tiny top-hat shadow who didn't want to be alone; now he rides on the hero's head. Dawn: Luna is in his class. She's 110. THE END.",
+   "completed": "2026-12-18 01:00 slot (part 2 final)"
+  },
+  "countdown-mountain": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 2,
+   "open": false,
+   "bible": "Hero: unnamed GIRL narrator (voice af_heart), dark brown skin (#8d5a3b), black bun hair, amber-brown eyes, coral-orange hoodie (#ff7a45, trim #b8461f), teal pants (#24586a), yellow shoes. Rule: everyone has a glowing gold number floating above their head that counts down the days to the day you become a hero; after your hero day it turns into a gold star. Big numbers look dim silver-grey. The baker (big, white chef hat, brown mustache, holds a baguette) has a gold star: he once stopped a flood with a wall of bread. Sidekick/comedy: Honk, a white goose with orange beak and angry brows, number 12, honks at her, laughs at her, sits on things. Mom (blue tee, bun) bubble-wrapped her. Her number was always 9999 (dim) until one morning it jumped to 1 (numbers never jump). Town panicked, school cancelled, she tried to train (pushing a crate, goose on top) and faceplanted. At midnight her number hit 0, the ground shook, the big snow-capped mountain behind town opened two glowing icy-blue eyes, stood up on rock legs (arms of rock), and above ITS head floated a huge gold 0 too. Last line: 'Is it here... for me?' PART 2: why both are 0 — e.g. the mountain giant's hero day is also today; it is scared/lost/needs help (or it came for her because she is the only one who can do something); her bravest act (talking to it, climbing it, helping it) makes both numbers turn into gold stars; Honk should get a funny payoff; must feel complete. PART 2 (final, made): mountain (now at MP -170,-280, icy-blue eyes, cyan mouth) cried; giant stone hand lifted her to its face: 'I waited 10,000 years... but I'm just a rock.' Behind it a giant lake spilled toward town through the gap under it: it had always been the dam holding the lake back. She: 'You ARE a hero! Now... SIT DOWN!' It sat, the flood stopped at the baker's toes (baguette ready, disappointed). Both 0s turned into gold stars at dawn; now it waves at her every morning. Honk is still 12 and furious. THE END.",
+   "completed": "2026-12-18 19:00 slot (part 2 final)"
+  },
+  "statue-steps": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 3,
+   "open": false,
+   "bible": "Hero: unnamed GIRL narrator (voice af_bella), light skin (#f2c9a5), ginger/orange swoop hair (#d9792b) with a pink hair clip, green eyes, teal jacket (#1f9e94, trim #0f5f59, cream inner, yellow star emblem), dark purple pants, coral-red shoes, carries white chalk. Dad: big (scale 1.2), same ginger hair, brown mustache, maroon tee, coffee mug; blue nightcap at night; super calm ('Coincidence.'), snores. Her house: house #7 on the edge of the night plaza (front at z=33 facing the square), cream plaster, dark timber, teal shutters, red roof, flower box under her ground-floor window, wooden door with a gold ring knocker. Rule: the town's three stone statues take one step every night; nobody has ever seen them move; for 100 years the town just draws chalk X marks behind their heels. Statues (stone with cracks and moss, carved closed eyes; awake = eyes glow white-cyan): the KNIGHT (leader, ~12 units tall, helmet crest, cape, shield, sword), the LION (sandstone, blocky mane), the WIZARD (blue-grey, tall pointed hat, long beard, staff). She drew their trails on a map: all three lines meet at her house; one step left. Midnight: THUMP, THUMP, KNOCK KNOCK (knight's stone fist), Dad snoring upstairs. She opened the door: all three statues knelt/bowed, eyes opened, the knight spoke (bm_george, villain fx): 'We found you... Your Majesty.' She: 'My... WHAT?!' A faint glowing gold crown shimmered above her head. PART 2 should explain: she is the heir of the town's forgotten first queen (or the crown chose her); the statues are the old royal guard who walked 100 years to find her because something is coming; she gives her first royal order; Dad finally notices (comedy, still holding his mug); her order is kind/clever and saves the town; payoff must feel complete (e.g. statues return to the square now facing her window, chalk marks become a royal road). PART 2 (final, made): the knight says they chose her because in 100 years only she asked where they were going. 'And now... HE is coming': the FOURTH statue, a ~150-unit stone giant (battlement head, green moss beard, tree on his shoulder, gold crown emblem on chest, harness straps, garden fence stuck under his foot) also takes one step a night, and tonight's step lands on the town. 'Stop him!' Nobody moves: 'We already took our step.' 'Who made that rule?!' '...The queen.' 'I'M the queen! Royal order: TWO STEPS!' They catch his foot but he's too heavy. Dad (nightcap, mug) looks up: 'Coincidence.' She asks the giant too: 'Where are you going?' He stops: 'To you. Sorry... I'm late.' He was carrying her castle on his back (white walls, red roofs). Now the statues walk her to school (she rides the lion); Dad on the castle balcony: 'Still a coincidence.' THE END.",
+   "completed": "2026-12-19 04:00 slot (part 2 final)"
+  },
+  "worst-day": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 3,
+   "open": false,
+   "bible": "Original Blocktown story (owner request). Rule: you get a superpower on the worst day of your life and it matches the day. Narrator Lucky (boy, voice am_fenrir): dark skin #7d4e33, black spiky hair, purple hoodie #6c4ad8, blue jeans, white shoes; never had a bad day, no power, powers don't work on him (fireball fizzles). Ruby (pink pigtails, sky-blue jacket, red scarf) lost her kite -> flies. Ben (green cap+tee) lost in a dark cave -> glows cyan. Teacher (grey hair, glasses, mustache, brown jacket) 6 h in traffic -> teleports. Fire kid (red hair, orange tee). The Gloom: giant dark purple cloud with glowing purple-white eyes; everyone it touches relives their worst day. P1 cliffhanger: 'Why aren't YOU crying?' (am_onyx villain). P2: darkness fizzles, it roars, he sneezes; inside it rains on one kid, Theo (blue hair, grey hoodie, pink party hat, voice am_puck): 'Nobody came to my party.' Lucky sits and sings happy birthday badly, Theo laughs, Ruby, Ben and the whole town come, Gloom turns into confetti, candles light. Powers also come on your BEST day: Lucky's hands glow gold, he ends bad days. THE END.",
+   "completed": "both parts made 2026-12-17; slots 2026-12-18 13:00 and 2026-12-19 13:00"
+  },
+  "sea-bath": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 2,
+   "open": false,
+   "bible": "Setting: pastel beach town on a terraced hill, wooden pier, red-white lighthouse; story.js hides the night plaza and builds its own bay + bathroom sets (reuse: copy stories/sea-bath-p1/story.js; modes night/dawn/bath/pipe; setBub/setPaw/setCrab/gpAt/heroAt/bathFoam/seaSet helpers). Hero: unnamed GIRL narrator (voice af_sarah, speed 1.02), tan skin #e3ab7c, dark brown pigtails #2b1a17, red bandana with knot, teal eyes, white shirt with navy stripes, blue pants, yellow boots, carries a lantern. Gerald: red-orange hermit crab with a white-blue teacup as shell, stalk eyes with heavy lids, hates every plan ('NOPE.'), rides on her head. Grandpa: white beard, yellow rain hat and raincoat, always fishing, totally calm, little red boat with a lantern ('Don't ask.'). Rule: every night the sea drains away in a giant whirlpool; every morning it comes back warm and full of bubbles; nobody asks why. Once it brought back a house-sized yellow rubber duck (still floating by the pier). One night the sea took Grandpa; she walked the dry seabed (shipwreck, anchor), found a perfectly round hole with a shiny metal ring, jumped in, slid down a pipe and came out of a giant chrome TAP: the sea is in a BATHTUB and Bub, a giant baby monster (periwinkle fur, cream horns, pink dotted shower cap, two teeth, huge purple eyes), is playing with Grandpa's boat. He looked up: 'Ooh... a new TOY!' (am_puck, villain fx, speed 0.9) and his giant hand came down. Last line: 'Gerald was right.' CLUE planted: a MISSING poster of a rubber duck ('DUCKY') on the bathroom wall. PART 2 (final) ideas: Bub plays with them as bath toys (Gerald in a tiny soap boat, Grandpa still fishing, 'Best night of my life'); Bub won't end his bath, so the sea can't go back and the town wakes up with no sea; she sees the MISSING poster and understands: the giant duck in our bay is HIS; she promises to bring Ducky back; he pulls the plug and the sea (with everybody) swirls home = that's how it comes back every morning; next night the whole town sends the duck down the whirlpool; Bub hugs Ducky. Payoff: now the sea comes back every morning with a gift/thank-you, the town has bath time too, Gerald finally says yes to a plan (or is the one who jumps first). Must feel complete. PART 2 (final, made): Bub holds them in his palm, thinks they are toys: she surfs a giant SOAP bar, Gerald gets a tiny pink shower cap, Grandpa fishes out a giant striped sock. The sun comes up, the town has no sea; 'Please, pull the plug!' 'Not without... DUCKY' (points at the MISSING poster). 'Wait... I KNOW that duck!' (she is in our bay). He wasn't just taking a bath: every night he was looking for her. Finger promise, he pulls the plug. Next night the whole town pushes Ducky to the drain hole, she gets stuck; Gerald finally says YES, one tiny pinch, SQUEAK, she shoots through; the tap goes POP; 'DUCKY!' hug. The sea still disappears every night but everybody knows why (town in shower caps waves); every morning it brings presents (small ducks); Grandpa got the other sock; Gerald 'still hates' the hat. THE END.",
+   "completed": "2026-12-20 13:00 slot (part 2 final)"
+  },
+  "gravity-minute": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 3,
+   "open": false,
+   "bible": "Setting: sunny farm village (town A: bell tower with a clock always at noon, windmill, red/blue roofs strapped down with orange ropes, hay pile, patchwork fields) and, hanging upside down above the clouds, town B (lavender-grass island, white round towers with teal/gold/pink/blue cone roofs, pink cotton trees). Reuse: copy stories/gravity-minute-p1/story.js (helpers: town({y,flip}), townB({y,flip}), rope(), fly(), tether(), stand(), ride() = hero on Norman, sheep(), cowAt(), henAt(), girlLever(), setLever(), timer(), clouds(); modes day/high/B). Hero: unnamed BOY narrator (voice am_michael, speed 1.08), light skin with freckles, curly sandy-blond hair, brass goggles with cyan lenses on his head, red overalls over a cream tee, blue shoes, blue eyes, orange rope harness. Norman: fluffy cream sheep, dark brown face, heavy lids, gold bell, totally deadpan, always chewing, eats everything. Mom: same curly sandy hair with pink band and bun, green dress, cream apron. Also: farmer (straw hat, brown mustache, holds cows like balloons), soup man (bald, mustache, blue shirt), Granny (grey bun, glasses, knits in her rocking chair). Everybody in both towns wears the orange rope harness. Rule: every day at noon the bell rings and gravity stops for exactly one minute, so everybody (even the cows) wears a rope. Rule #1: never lose your rope. Norman ate his rope; he grabbed Norman and both flew away; Mom almost caught them. After 60 seconds nothing happened. Above the clouds: another town, upside down (with a purple upside-down sheep that looks exactly like Norman). They fell UP into it and landed in pink cotton. A girl (purple pigtails, gold eyes, cream hoodie with gold, purple pants, cut rope on her belt; voice af_nicole; suggested name Nova) holds a GIANT LEVER (purple-gold machine, red knob): 'Sorry. It's OUR turn now.' Back home (now hanging above them) the ropes start to SNAP, Mom's rope snaps first. CLUE planted: the lever's arc has THREE notches: gold left, gold right, and a rusty, mossy middle one nobody uses. PART 2 (final) ideas: the two towns share ONE gravity; we have it all day, they only get our one minute - so they float 23 hours 59 minutes a day (a grandpa who never sat down, a baby who never took a step). He could pull the lever back (Mom is falling), but he asks to share; the rusty middle notch is stuck; Norman eats the moss/rust (payoff of 'Norman eats everything'); lever goes to the middle: both towns get HALF gravity, everybody jumps as high as the houses; falling Mom floats down softly into his arms; the towns meet in the middle every day; soup is now always a little dangerous; Norman and the purple sheep chew the same rope from both ends. Must feel complete. PART 2 (final, made): the village hangs upside down above town B, the ropes SNAP and it rains cows. He grabs the lever; the girl (Nova, purple pigtails): 'Please... just one day.' 'One day of what?' 'Walking.' There is only ONE gravity (golden ball of light): we have it 23:59, they get our 1 minute; her Grandpa (white beard, gold glasses) has never sat down (armchair with a NEVER USED sign), her baby brother (big head, purple curl, yellow onesie) has never taken a step, soup is a sport (nets, GOAL!). Pull it back = they float forever; don't = COWS. The rusty mossy middle notch is stuck; he and Nova lift Norman up: CHOMP, CHOMP, CLUNK. Half for them, half for us: cows land like feathers, 'this time, Mom caught me', Grandpa sits (NEVER crossed out), the baby's first step sends him above the roofs. Now the towns meet in the middle every day (upside-down high five), soup is still a sport, Norman and the upside-down purple twin share everything, 'even my rope': SNIP, he drifts away. THE END.",
+   "completed": "2026-12-21 01:00 slot (part 2 final)"
+  },
+  "floor-lava": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 2,
+   "open": false,
+   "bible": "Setting: night town with one long street, colorful timber houses with scorched black bases, big clock tower at the far end always at 8:00, furniture standing in the street (couches, bed, bathtub with foam, fridge, bookshelf, yellow car) that people stand on, a roof terrace with a spaghetti table and light bulbs, a 'BYE BYE BLOCKTOWN' sign just outside town. Reuse: copy stories/floor-lava-p1/story.js (helpers: lavaMat/lava plane + LV level + U.uRip ripple, splash(), bubbles(), ember(), smoke(), stand(), town(), furn(), perch = wardrobe+fridge, setChair(), setCat(), setLk() with faces smile/wide/laugh/talk/sleep and reach: V() = stretchy arm whose fingertip lands on a point, peek eyes, modes night/dry). Hero: unnamed BOY narrator (voice am_puck, speed 0.93), light tan skin, black spiky hair, red headband with knot, teal-cyan jacket with white inner + gold star, navy pants, white knee pads, yellow sneakers, teal eyes. Toast: cream cat with toast-brown crust on top (head, back, ears, paws), butter pat on his forehead, red collar, half-closed green eyes, totally smug, ALWAYS on the highest spot, pushes everything off (mug, lamp, piano, then the narrator). Family: Mom (black bun, yellow tee), Nana (white bun, pink glasses, purple tracksuit). Mailman (blue cap, mustache, brown bag) walks on stilts that burn shorter. Rule: every night at eight the streets fill with lava, so everybody climbs; rule #1 never touch the floor; nobody knows what happens. CLUE planted: two big eyes peek out of the lava at 13 s, watching. Toast pushed him off the wardrobe; he landed on a red swivel chair, rolled through the whole town, the chair melted, he jumped for the sign, missed, his foot touched the lava: it didn't burn, it GIGGLED. The whole street stood up: the LAVA KID (about 46 units tall, child proportions, glowing orange lava body with yellow veins, dark rock plates, dark rock hair with 4 glowing spikes, huge red-brown eyes, two square teeth; voice af_bella speed 0.95 with villain fx). It poked him in the chest: 'TAG! You're IT!' (a glowing gold finger mark stays on his jacket) and ran away giggling with Toast sitting on its head. 'Of course.' PART 2 (final) ideas: the Lava Kid never wanted to burn anybody: it has been IT for 100 YEARS, every night at eight it came out to play tag and everybody climbed away screaming, nobody ever let it tag them. Now HE is it and must tag a 46-unit giant back (it is fast and hides badly, e.g. behind a tiny house); problem/stakes: the sun is coming up and it turns to stone in daylight (or the glowing mark makes everything he touches hot: toast, popcorn, dinner); the whole town has to come DOWN to the floor and play, Nana first; Toast finally pushes something useful (e.g. pushes the Lava Kid's hand / pushes the narrator so he tags it). Payoff: every night at eight the whole town now plays tag, the lava only fills the playground, the mailman has shoes again, Toast gets a throne on its head; last joke: Toast is IT and does not care. Must feel complete. PART 2 MADE (final, series closed): see used_concepts."
+  },
+  "never-look-up": {
+   "parts_total": 2,
+   "next_part": null,
+   "posts_since_last": 0,
+   "gap": 3,
+   "open": false,
+   "bible": "Setting: sunny pastel town, round cobble square + one long street towards +z (empty of houses for |x|<20, use it for wide shots: camera z~236), lamp posts, 12 citizens who always wear giant square-brimmed hats and look at the floor. Reuse: copy stories/never-look-up-p1/story.js (helpers: giant(t,x,y,z,ry,{hide,hideL,hideR,peek,red,blush,look,eye open/closed/happy/squeeze,mouth smile/calm/o/talk/wob/grit,brow,sweat,toe,tremble,noDent}) with 2-bone arm IK between the sky and his face, steam(), setSky({y,rz,rx,small,sun,crack}) = the sky lid made of blue tiles with hanging clouds and a blocky sun, fallTiles(), setDeck() cloud deck (part opens it, back=1 only behind), kevin(t,x,y,z,ry,{bend 1 = nose on the floor,look,pup,lid,open,chew}), hat(), stand() with noHat/hatX/Y/Z/P/R, balloon(), sign, cake; modes day/high/fall). Rule: never look up; no kites, no balloons; nobody knows why. Hero: unnamed BOY narrator (voice am_puck, speed 0.95), tan-brown skin (#c98a5c), dark brown spiky hair, purple hoodie, cream pants, orange shoes, big yellow straw hat with a purple band (the hat fell off when he looked up; hatless since then), just turned 9. Dad: same skin, mustache, brown hat, green jacket ('those are just towers'). Grandma: white bun, round gold glasses, pink jacket, white hat with flowers, hides secret things under her hat (the balloon). Kevin: giraffe with a teal hat, half-closed deadpan eyes, always chewing; walks with his nose on the floor and hits lamp posts; the only one who has seen what is up there (poked his head through the clouds once), doesn't talk about it. THE GIANT (no name yet; suggestion: Tim): about 165 units tall, kid proportions, peach skin, freckles, huge green eyes, mossy green hair with flowers, a little tree and a yellow bird in a nest, orange knitted sweater with a cream/teal zigzag, rolled-up jeans with a red patch, bare feet whose TOES everyone pretends are towers; voice am_michael speed 0.95 with villain fx, soft and shy. He holds the SKY with both hands. What happened: the balloon slipped away, the boy looked up, the balloon booped the giant's nose, he saw the boy: 'Um... are you looking at me?', turned red with steam from the ears. He wasn't scary, he was shy; and when you're shy you hide your face. With both hands. The sky cracks (dark starry space behind it), tiles rain down, everybody runs, Kevin chews. Last line: 'So that's why we never look up.' PART 2 (final) ideas: the sky comes lower and lower (clouds in the bathtub, the sun stuck on a chimney, everybody has to crouch, Kevin holds it up with his head for a moment: at last a tall guy is useful); shouting 'pick it up!' makes him hide even more; nobody ever told him thank you, he heard 'never look up' for 1000 years and thought it was because he is ugly / nobody wanted to see him (heart twist: WE made the rule and he misunderstood it, or he asked for it once when someone laughed); the boy puts Grandma's giant hat / all the town's hats on him, or the whole town does something embarrassing so he is not alone (everyone turns red), or they all close their eyes and the boy says thank you; he lifts the sky with ONE hand because the other one waves. Payoff: new rule 'once a day everybody looks UP and waves', hats fly into the air, kites and balloons are back, birthday balloon tied to his finger; last joke: Kevin finally talks, or Kevin looks up and the giant goes red again and the sky drops one inch: BONK. Must feel complete. PART 2 (final, made): the falling sky landed on the giant's head (BONK), he tried to disappear by sinking into the ground up to his chest (sky resting on his mossy hair), so the sky sank onto the town: the sun got stuck on a chimney, everybody had to crouch under a low tiled ceiling, Kevin held it up with his head ('finally useful'); Dad yelled 'PICK IT UP!', the giant hid even more, the ceiling dropped (Kevin's nose back on the floor). Grandma's secret (an old drawing under her hat): long ago a kite tickled his nose, he sneezed (ACHOO, hats flew), the whole town laughed, and he asked them (one hand on his face, the other still holding the sky): 'Please... never look at me.' The rule was HIS (that's why no kites, no balloons). The boy did the most embarrassing thing he knew, the chicken dance ('BAWK BAWK'), then Dad, then Grandma, then the whole town, Kevin bobbing deadpan: 'when everybody is silly... nobody is.' The giant peeked, laughed ('HEE HEE HEE'), and lifted the sky with ONE hand because the other one was waving. Now everybody looks up once a day (hats in the air, balloons, kites). Even Kevin, who finally talks: '...Hi.' (am_onyx 0.85). The giant turned red again, one sky tile fell: BONK on Kevin's head. Kevin doesn't talk about it. THE END.",
+   "completed": "2026-12-24 04:00 slot (part 2 final)"
+  },
+  "sky-islands": {
+   "parts_total": 3,
+   "next_part": 2,
+   "posts_since_last": 4,
+   "gap": 3,
+   "open": true,
+   "bible": "Setting: sunny day, floating grassy sky islands (flat-shaded green tops, brown dirt band, purple-grey rock cones underneath) above an endless sea of white clouds; pastel cottages with colored prism roofs, rope bridges with wooden planks, balloon clusters tied to roofs, striped hot-air 'balloon buses'; HOME island (center (0,40,0), R 26) has the boy's house (blue walls, red roof, red door), Mr. Baxter's house (yellow, purple roof), a fence along the front edge with a gap and a RULE #1 NEVER GO BELOW THE CLOUDS sign. Below the clouds: a grey rainy underside and, far below, a lush green land (forests, river, lakes, snowy mountains) that nobody has ever seen. Reuse: copy stories/sky-islands-p1/story.js (island(), cottage(), tree(), bridges with bpt/bdir/bside, balloon()/cluster()/decor(), busAt(), cloudSea with CL level + DARK storm tint, UNDER underside + GROUND + rainVol(), puff() with faces/rain/rainbow, crawl()/prone()/fly()/stand(), big Mama eyes() with open/angle and hand() with curl, modes day/dark/cloud/under, speed lines HUD). Rule: nobody has ever seen the ground; rule #1 never go below the clouds; nobody knows what's down there. Hero: unnamed BOY narrator (voice am_fenrir speed 1.05), brown skin #c98a5c, black spiky hair, brown eyes, big red safety helmet with a white stripe and chin straps, mustard-yellow hoodie #f2b632, orange safety harness with a steel ring, navy pants, blue knee pads, red sneakers; scared of heights (crawls across bridges with five safety ropes). Puff: his best friend, a tiny white blocky cloud with big blue anime eyes and pink blush, little puff arms; happy = rainbows, scared = rains on the boy's head. Grandma: white bun, round gold glasses, purple cardigan, always strolls the bridges with a cup of tea. Mr. Baxter: big bald neighbor, brown mustache, grey side hair, light-blue tee with red suspenders; tied 100 balloons to his house to stop the sinking, the house stayed and HE floated away. Part 1 (made): the town started sinking a little lower every day (cloud sea rising up the island rock), the clouds turned dark purple and rumbled, Puff heard somebody calling him and jumped off the edge, the boy jumped anyway, caught him in mid-air, they fell through the clouds and he became the first kid ever to see the ground; then the grey cloud underside opened two giant blue eyes (frowning) and a deep echoing female voice (bf_emma speed .85, villain fx) said 'Give him... back.' A giant cloud hand reached for them. CLIFFHANGER: the hand closes around the screaming boy and Puff. TRUTH / PLAN: the whole sea of clouds is ONE giant living cloud, Puff's mother (Mama Cloud), and she has been holding the floating islands up on her back for 1000 years; Puff is her baby who got blown up into the town in a storm 7 years ago (the boy found him stuck on his chimney). She has been crying ever since (that's the rain under the clouds), and the sadder she gets the heavier she gets: that's why the town is sinking. PART 2 PLAN (slot 2026-12-24 19:00): the giant hand catches them softly (BOING, comedy), she is not a monster but a huge soft cloud face with sad blue eyes; 'He's my baby.' The boy understands: Puff is not his, the sinking is his fault in a way; Puff hides in his hoodie and rains on him; Grandma comes down through the clouds in a balloon chair with her tea, Mr. Baxter floats by. Heart: the boy who is scared of heights has to let go of the only friend who made him brave. He gives Puff back; Mama glows, rises and lifts the whole town back up (everybody cheers, Baxter's house finally floats). But the boy sits alone on the bridge... and Puff, without him, starts raining on the whole town; now BOTH are sad and the town drops a mile in one second. CLIFFHANGER part 2: the islands fall toward the ground, PART 3 SOON. PART 3 PLAN (final, slot 2026-12-25 19:00): you can't choose between two people who love the same friend, you share. The boy faces his fear and jumps on purpose this time, lands on Mama's back, Puff rainbows; Mama catches the falling islands; new rule: every evening Puff visits the town, every morning the boy rides Mama down to the ground; the town discovers the ground is beautiful (forests grew from her tears); last beat: rule #1 sign repainted 'ALWAYS VISIT BELOW THE CLOUDS', Sunday picnic on the ground, the boy no longer wears five ropes (just one, Grandma insists), Mr. Baxter still floating somewhere with his balloons. Must pay off and feel complete."
+  },
+  "house-ghost": {
+   "parts_total": 2,
+   "next_part": 2,
+   "posts_since_last": 1,
+   "gap": 2,
+   "open": true,
+   "bible": "Setting: night, a crooked spooky-cute town at the edge of the Hushwood (built in stories/house-ghost-p1/story.js, night plaza retired): one cobbled street running toward an iron fence with an open gate (z=-18) and a wooden sign 'RULE #1 NEVER GO INTO THE WOODS AT NIGHT!', tall tilted houses in purple/teal/rust/olive with steep dark roofs, warm windows, porches, a couple of turrets, iron street lamps; a LOST KITTEN 'PICKLE' poster on the lamp post near the gate (clue). Beyond: the Hushwood, crooked bare purple-brown trees with a few dark leaf clumps, glowing teal mushrooms, fireflies, low violet fog puffs, big moon; a foggy clearing at (0,-95). Bedroom set at (300,0,0): purple star wallpaper, bed with pastel quilt, window showing the woods, 12 glowing night-lights (stars, moons, ducks, mushrooms, balls). Reuse: mkGhost()/ghost() (blocky sheet ghosts with 7 swaying tendrils, nub arms, canvas faces gface: open/wide/shock/happy/closed/faint/blank/half/wink + mouths smile/grin/o/O/scream/wavy/chatter/flat/smirk/frown, sweat, blush, glasses; arm poses wave/up/boo/point/hold/cover/cling/out/tip; frozen + shake), gshot() ghost face camera, house(), tree()/limb(), puffs(), fireflies(), floating dog(), kitten() Pickle, owls(), giant cat silhouette cat(rise, eyes) with glowing slit eyes + PAW plane, flashlight torch() with SpotLight, hface() human faces with glasses, fshot(). Rule: every house has a ghost; rule one: never go into the woods at night, even ghosts won't. Hero/narrator: unnamed GIRL (voice af_bella speed 1.05), light skin #f0c09a, auburn-brown bun, green eyes, round pink-magenta glasses, yellow raincoat #ffcc2e with hood and orange trim, navy pants, red boots, carries a red-headed flashlight; the scaredest girl in town, sleeps with 12 night-lights. Gus: her family ghost, smaller (scale .62), light-blue tinted sheet, red-and-white striped scarf, yellow star patch, a droopy tip on his head; scared of everything (cats, spiders, socks), sleeps under her bed; no voice yet. Town ghosts: tea ghost (pink bow, teacup), Mrs. Plum's ghost (straw hat with purple band + flower, glasses, walks a floating golden dog with a red leash), the mailman's ghost (blue cap, satchel, letters; goes through doors, the letters don't), prank ghost (black top hat, BOO), bowtie ghost, green beanie ghost, chef-hat ghost, mustard scarf ghost. Townsfolk: Grandpa (red cap) got BOO'd. Part 1 (made): intro gags, Gus and the girl are a good team (fist bump); one night the woods cried and every ghost floated away into the trees with blank glowing eyes, except Gus who clung to the bed leg; the girl and Gus went in with flashlights; the trees had eyes (owls, just owls); in the foggy clearing every ghost floats frozen stiff with fear (the dog too); Gus pointed up; a GIANT black cat silhouette rose out of the fog with glowing yellow slit eyes: 'Meow.' (am_onyx speed .6, villain fx). CLIFFHANGER: 'A cat. A very big cat.' they scream, a giant paw comes down. TRUTH: the giant cat is only the SHADOW of Pickle, a tiny lost orange kitten (Mrs. ...'s missing kitten from the LOST poster), sitting in front of an old lantern someone left in the clearing; the shadow is thrown onto the fog wall; the 'eyes' are two fireflies sitting on the shadow's head; the woods 'crying' was the kitten's tiny mew echoing. Ghosts went to help the crying kitten and froze, because ghosts have no shadows, so shadows terrify them (that is the real reason for rule one). PART 2 PLAN (final, slot 2026-12-25 04:00): the paw comes down... and passes right through them (it's flat, BOING-free, comedy beat). The girl, who sleeps with 12 night-lights and makes hand-shadow puppets every night, notices: 'Wait. I know shadows.' She is shaking, but walks toward the monster (her brave moment: being scared means she knows the dark better than anyone). Gus, terrified, follows anyway and holds her raincoat. Behind a root they find the lantern and tiny Pickle: 'mew.' The girl moves the lantern; the giant cat shrinks to a kitten-sized shadow; the two 'eyes' fly away (fireflies). The ghosts unfreeze one by one; the mailman's letters drop. She makes a hand-shadow bunny on the fog to show shadows are harmless; all ghosts laugh. Gus, scared of cats, gets licked by Pickle and turns pink; then she shines her flashlight through Gus and for the first time ever he has a tiny faint shadow; he is thrilled and does a shadow puppet himself. Heart: the scaredest two were the bravest because they knew the dark. Walk home with lanterns; Pickle returned to Mrs. Plum. New town tradition: shadow-puppet night at the woods' edge, the sign repainted 'RULE #1: BRING A LANTERN'. Final gag: Pickle now lives with them and sleeps on Gus's head; Gus is frozen stiff (meme face) 'still scared of socks' as a sock drops. Must pay off and feel complete."
+  }
+ },
+ "used_concepts": [
+  "turning 12, a stone giant chooses you; underdog tiny giant saves stones",
+  "first snow, every snowman alive until sunrise; girl keeps her small snowman Button alive by chasing the clock tower's shadow all day (snow town, standalone, funny+heart)",
+  "once a year the Moon comes down to the town square; this year it can't get back up before midnight; smallest kid (glasses, teal cap, orange hoodie) sees it's scared of heights, climbs on top, tells a joke, it laughs and floats, carries him up and sets him on the clock tower (standalone, funny+heart)",
+  "turning 10, your shadow wakes up and becomes your best friend; boy's shadow is a girl's shadow with a lantern, leads him to the clock tower locked 100 years, girl inside has no shadow, giant top-hat Shadow Keeper (2-part, mystery+comedy, night plaza + tower door)",
+  "turning 10, a dragon egg chooses you; kids get fire/ice dragons, narrator (swoop brown hair, green hoodie) gets a rooster named Nugget; everyone laughs; one morning the sun doesn't rise, dragons' fire fails, town freezes; Nugget climbs the clock tower and crows, the sleepy Sun (with a face) wakes up; dragons bow (standalone, funny+heart, 61 s)",
+  "stone-giant part 2: three Storm Brothers (ice/sand/lightning); tiny Pebble can't grow, stones gone; the whole town gives him one stone each, colossus made of all of us, ONE CLAP; every kid keeps one stone just in case (final part, heart+epic)",
+  "glowing number above every head counts down to your hero day; girl narrator's 9999 jumps to 1; goose Honk has 12; baker stopped a flood with bread; mom bubble-wraps her; at 0 the mountain opens its eyes, stands up, and has a 0 above its head too (2-part, comedy+mystery, night/day plaza + giant mountain)",
+  "shadow-girl part 2: girl Luna trapped 100 years, her lantern only lights when her shadow comes back; lanterns go out one by one; Keeper's body full of stolen shadows' eyes; giving her shadow back = blazing lantern, all stolen shadows run home; Keeper becomes a tiny top-hat shadow that rides on the hero's head; Luna is 110 and in his class (final part, heart+comedy+epic)",
+  "three stone statues (knight, lion, wizard) take one step every night; town draws chalk marks for 100 years; girl maps their trails, all lines meet at her house; Dad says coincidence; midnight THUMP THUMP KNOCK; they bow, eyes open: 'We found you... Your Majesty' (2-part, mystery+comedy, day+night plaza + her house front)",
+  "you get a superpower on your worst day (matches the day: lost kite -> fly, dark cave -> glow, traffic -> teleport); powerless narrator immune to powers; the Gloom makes everyone relive their worst day; inside it a lonely birthday kid Theo; singing happy birthday badly, whole town comes, confetti; power from your BEST day: ending bad days (2-part, owner request, superhero+heart+comedy)",
+  "countdown-mountain part 2: both numbers hit 0; everyone runs (goose first); giant stone hand lifts the girl to the crying mountain's face ('I waited 10,000 years... but I'm just a rock'); a lake behind it spills toward town - the mountain was the dam all along; 'You ARE a hero! Now SIT DOWN!'; it sits, flood stops at the baker's toes; both numbers become stars; goose still 12 (final part, heart+epic+comedy)",
+  "the clock tower's golden beam picks a new mayor every year; it slides past the narrator (boy, auburn spiky hair, blue jacket) onto his golden dog Waffles who eats socks; old mayor faints, his top hat lands on Waffles; rules: belly rubs, no baths, throw every ball; balloon festival: big balloon breaks loose with old mayor inside, Waffles leaps for the rope (thinks it's a toy, never lets go), boy grabs Waffles, whole town grabs boy, tug of war; mayor bows to a dog; one year later the beam picks the cat Mittens (standalone, comedy+heart, night ceremony + day plaza + hot air balloons)",
+  "statue-steps part 2: knight/lion/wizard chose the girl because only she asked where they were going; the fourth statue is a giant whose nightly step lands on the town; statues can't move, they already took their step; 'I'M the queen! TWO STEPS!'; they catch his foot; 'Where are you going?' 'To you. Sorry I'm late'; he was carrying her castle; Dad: 'Still a coincidence' (final part, epic+comedy+heart)",
+  "the sea disappears every night and comes back warm with bubbles; giant rubber duck washes up; sea takes Grandpa; girl + grumpy hermit crab Gerald (teacup shell) walk the dry seabed, jump into a round drain hole, slide down a pipe, come out of a giant tap: our sea is the bath of a giant baby monster who plays with Grandpa as a bath toy (2-part, beach town + giant bathroom, comedy+mystery)",
+  "gravity stops for one minute every day at noon, everybody wears a rope (cow balloons, granny knitting in the air, no soup at noon); Norman the deadpan sheep eats the narrator's rope, boy flies away holding the sheep; the minute doesn't end; an upside-down town hangs above the clouds, they fall UP into it; girl with a giant lever: 'It's OUR turn now'; home ropes snap (2-part, sunny farm village + upside-down lavender town, comedy+mystery)",
+  "every excuse comes true: 'my dog ate my homework' -> twelve dogs, 'the bus flew away' -> winged school bus that won't come down; school rule #1 tell the truth; girl (dark curly puffs, yellow hoodie) forgets homework: 'A... dinosaur took it?'; thumps, eye in the window, T-rex takes homework and the school roof (wears it as a hat); 'he's just hungry' (worst excuse) -> 'he just wants a hug' (squeezes the teacher); the truth makes him fade, he left her homework finished, he got a C; teacher: 'aliens took them' about the test scores -> UFO beam (standalone, comedy+heart, sunny school + classroom; props reusable from stories/excuses-dino: classroom, dino, flying bus, 12 dogs, UFO)",
+  "sea-bath part 2: giant baby monster Bub won't pull the plug without his lost rubber duck; every night he was not just bathing but looking for her; the whole town pushes the giant duck into the drain hole, stuck; Gerald the crab who hates every plan says YES, one pinch, SQUEAK; tap goes POP, hug; small gift ducks, Grandpa's other giant sock, Gerald secretly loves his shower cap (final part, heart+comedy, giant bathroom + dry seabed + pier; reusable: sad/cryjoy Bub faces, soap bar, giant socks, plug on chain, town shower caps)",
+  "the floor is lava every night at eight; everybody climbs on furniture, dinner on the roof, mailman on stilts that get shorter; smug cat Toast pushes mug, lamp, piano and then the narrator; swivel chair ride through the lava town; his foot touches the lava, it giggles; the whole street stands up as a giant lava kid: 'TAG! You're IT!' and runs away with the cat on its head (2-part, night street + furniture town, comedy+mystery)",
+  "gravity-minute part 2: two towns share one single gravity (golden ball), they only get one minute a day; raining cows; girl only wants one day of walking; grandpa never sat down, baby never took a step, soup is a sport; lever's rusty mossy middle notch, Norman the sheep eats the moss; half gravity each, Mom catches him this time, towns meet in the middle, sheep twins eat his rope again (final part, comedy+heart; reusable from stories/gravity-minute-p2: ceil() = village upside down overhead, armchair + sign, grandpa, baby, soup nets, gravity orb + rings, hearts/pill HUD)",
+  "the houses have legs and race once a year; winner gets the sunny hill, loser the swamp; Crumble (old yellow house, red roof, mismatched red/blue boots, bits fall off) came last nine times, even the snail beat him; trained with a headband; grandma's soup inside; he is winning when the bridge breaks and tiny pink house Pip is stuck on a rock, everybody jumps over her; Crumble falls backwards and becomes the bridge (OW, HEE HEE); last again, ten, but smiling; at night every house comes back, carries him to the top, crown; chimney bonks the mansion (standalone, comedy+heart; reusable from stories/house-race: house() walker builder with faces/legs + pose(), canyon with pillar, swamp, sunny hill, start arch, kitchen that rolls, snail, frog; girl hero ginger braids, goggles, teal hoodie)",
+  "floor-lava part 2: the lava kid is fast but terrible at hiding (behind a hut with a 'NOBODY HERE' sign, as a second clock tower with a hand-drawn clock); it only wanted to play, has been IT for 100 years because everybody climbed; sunrise turns lava to stone from the feet up, 'you have to tag me first', 'stone doesn't count', only the head is left; the town stacks couch, bathtub, fridge, mailman with Nana at the bottom; one inch short, 'Toast... do it' (reversal of 'don't you dare'), TAG on the nose; laughs so hard the stone falls off; now at eight everybody runs, Toast the cat is IT and pushes a mug (final part, comedy+heart; reusable from stories/floor-lava-p2: stone level uniform U.uSt on lavaMat body, lava kid sad/pout faces + two reaching hands + sit, stack(), rock chips, big sun setSun, dawn/old flashback modes, oldFrame HUD)",
+  "never look up: everybody wears giant hats, no kites, no balloons, dad says those are just towers but towers don't have toes; deadpan giraffe Kevin has seen it and doesn't talk about it; a secret birthday balloon slips, the boy looks up: a shy moss-haired giant in a knitted sweater holds the tiled SKY with both hands, sees him looking, turns red and hides his face with BOTH hands, the sky falls (2-part, mystery+comedy, sunny pastel town + sky lid; reusable from stories/never-look-up-p1)",
+  "animals can talk for one minute at midnight on Christmas Eve; the dog says 'I love you', the cow wastes it on 'Moo'; Peanut the hamster (orange, Santa hat, never stops running, deep tired British voice) says 'We need to talk. Three years I've been running. Where are we going?! I quit.' and every light in town goes out: his wheel was powering the whole town (spin = ON, stop = OFF); nobody ever said thank you; the girl (red jacket, green beanie+scarf, black pigtails) says it, then the whole town; everybody runs in a ring around the giant tree, lights climb, star ignites; Peanut gets the best seat on the star with cocoa; next year, one word: 'Faster.' (standalone, Christmas, comedy+heart, snowy night plaza; reusable from stories/hamster-lights: blocky Christmas tree with instanced bulbs + garlands + power()/post() blackout, hamster ham() with face states, wheel + gift, dog(), cow(), clock numerals + clock(min))",
+  "nobody has ever seen the ground: floating sky islands above a sea of clouds, rope bridges, balloon buses, rule #1 never go below the clouds; narrator boy (red helmet, five safety ropes) is scared of heights in a sky town; best friend Puff is a tiny cloud (happy = rainbows, scared = rain on him); the town sinks a little lower every day, Mr. Baxter's 100 balloons lift him but not his house; clouds rumble, Puff hears somebody calling and jumps, the boy jumps anyway, catches him, they fall through the clouds, he sees the ground; the clouds open two giant eyes: 'Give him... back.' giant cloud hand (3-part, adventure+comedy+heart; reusable from stories/sky-islands-p1: island(), cottage(), bridges, balloon clusters, hot-air balloon buses, cloud sea with level/storm tint, underside + ground + rain, puff() cloud pet with faces/rain/rainbow, crawl()/prone() poses, giant eyes() and cloud hand())",
+  "Christmas Eve: Santa won't land if even one kid is awake; the clock tower counts AWAKE (always 1); narrator boy (dark skin, sky-blue star pajamas, navy nightcap with yellow pom, eyebags, voice am_michael) has never slept on Christmas Eve, every year the sleigh circles and leaves; Mom's warm milk, Grandpa's boring book (The History of Socks Vol. 9) puts Grandpa to sleep, the whole town sings a lullaby under his window and the counter jumps to 214; Santa falls asleep at the reins and the sleigh falls; the boy waved at the reindeer every year and the little one, Biscuit, waved back: 'BISCUIT! PULL UP!'; they land on his roof; 'You never sleep either, huh?' 'Never.' 'Want a job?'; now he drives and Santa sleeps (counter 0) (standalone, Christmas, comedy+heart; reusable from stories/santa-awake: sleigh + reindeer team() with Santa (am_santa) and reins, makeDeer()/deer() with fly/pull/panic/wave, Biscuit, circling path circ(), moonBehind() big moon sprite, AWAKE counter on the tower, the boy's house with open bedroom window + interior bedroom (bed, nightstand, armchair, drawings), capAdd() nightcaps for anyone, hface() custom human faces (wide/half/closed/wink, beard/stache/glasses, eyebags), fshot() face-relative camera, KC() camera-relative key light, Zzz sprites, notes()/memory() HUD)",
+  "never-look-up part 2: the sky lands on the shy giant's head, he sinks into the ground to disappear and the sky sinks onto the town (sun stuck on a chimney, everybody crouches, giraffe Kevin holds it up with his head); twist: long ago a kite tickled his nose, he sneezed, the town laughed and HE asked 'never look at me' (the rule was his); the boy does the chicken dance, then Dad, Grandma, the whole town ('when everybody is silly, nobody is'); he laughs and lifts the sky with ONE hand because the other waves; now everybody looks up once a day; Kevin finally talks ('...Hi.'), the giant blushes, a tile falls: BONK, Kevin doesn't talk about it (final part, comedy+heart; reusable from stories/never-look-up-p2: giant() with wave/waveS/handY + sinking (y offset) with the sky resting on his head, low() tiled ceiling over the town, squash() for crouching avatars + squashed hats, hut with chimney + small sun, kites with tails, party balloons, Grandma's old drawing scroll, sepia() destination-over flashback HUD + 'old' mode, flap()/dance() chicken dance, endBadge THE END)",
+  "every house has a ghost (tea ghost, Mrs. Plum's ghost walks a floating dog, the mailman's ghost goes through doors but the letters don't); our ghost Gus (small, red striped scarf, star patch) is scared of everything (cats, spiders, socks) and sleeps under the bed of the girl narrator (yellow raincoat, round pink glasses, auburn bun, af_bella) who sleeps with 12 night-lights; rule one: never go into the woods at night, even ghosts won't; the woods cried and every ghost floated away except Gus; owls in the trees; ghosts frozen stiff with fear in a foggy clearing; a giant cat silhouette rises from the fog: 'Meow.' (2-part, spooky-but-funny, crooked town at a haunted forest + bedroom; reusable from stories/house-ghost-p1: mkGhost()/ghost() sheet ghosts with gface canvas faces + accessories, gshot(), crooked house(), spooky tree()/limb() forest with mushrooms, fog puffs(), fireflies(), floating dog, kitten(), owls(), cat() giant shadow cat with glowing eyes + PAW, torch() flashlight SpotLight, hface() with glasses, bedroom with 12 night-lights)",
+  "drawings come alive at midnight (until sunrise); Max's dragon, Lily's knight, Mr. Pete drew himself with abs; narrator girl (brown skin, black bun, purple hoodie, yellow crayon behind her ear, voice af_heart) can't draw: her dog Scribbles has five legs and one eye; he takes one step and falls over, everybody laughs; the clock strikes THIRTEEN and a giant pink Eraser (blue star sleeve, angry face, stubby arms) falls from the sky: it erases mistakes (dragon's crooked wing, knight's too-short sword, Mr. Pete's fake abs -> real round belly); 'All... mistakes.' 'He's not a mistake. He's MINE!'; it rubs and rubs, shrinking each time, until it's the size of a pea; Scribbles eats it (BURP, pink crumbs); now everybody draws badly on purpose; Mr. Pete still draws the abs (standalone, comedy+heart, night plaza; reusable from stories/drawings-eraser: crayon doodle DSL drawItems/DEF (dog, dragon, knight, pete, uni, rocket) with line boil + glow + erase mask dTex(), paperTex() + ground/held papers, mkD()/dd() billboard cut-outs with lay/roll/peel, eraser() monster with squash/tilt/rub, instanced pink crumbs burst/spray/pile, kneel() pose, tagAt() projected HUD tags)"
+ ],
+ "pending": [],
+ "notes": "media branch keeps the last ~3 days of videos as backup download links (see PIPELINE.md step 7). Owner sometimes sends other creators' videos as reference: never copy their script; keep at most the general premise and write an original story (owner agreed 2026-12-17). Owner batch (2026-12-23) stopped after 4 videos at the owner's request; remaining slots are free again for scheduled runs.",
+ "upload_mode": "owner uploads manually (decided 2026-12-16); runs never call Windsor youtube_upload_video"
 }
