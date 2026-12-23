@@ -1,0 +1,42 @@
+{
+ "id": "sky-islands-p1",
+ "title": "In This Town, Nobody Has Ever Seen the Ground (Part 1)",
+ "description": "In this town, nobody has ever seen the ground. ☁️ We live on floating islands above a sea of clouds, and rule number one is: never go below the clouds. I'm scared of heights. In a sky town. 😅 My best friend Puff is a tiny cloud... and last week the whole town started sinking. Then Puff heard somebody calling him from below... 👀\n\nWould YOU jump after your best friend? 👇\nPart 2 is coming soon — follow so you don't miss it!\n\n#inthistown #robloxstory #robloxshorts #animation #skyislands #clouds #shorts",
+ "tags": ["in this town", "floating islands", "sky town", "sea of clouds", "cloud pet", "never go below the clouds", "roblox story", "roblox shorts", "animation", "adventure story", "funny story", "kids story", "part 1", "shorts"],
+ "series": "sky-islands", "part": 1, "parts_total": 3,
+ "duration": 52.6,
+ "vo": {
+  "voice": "am_fenrir", "speed": 1.05,
+  "lines": [
+   [0.05, "In this town, nobody has ever seen the ground."], [2.65, "We live on floating islands."], [4.45, "Above a sea of clouds."], [6.2, "Rule one: never go below the clouds."],
+   [8.3, "Nobody knows what's down there."], [10.1, "And I'm scared of heights."], [11.85, "In a sky town."], [13.4, "This is Puff."],
+   [15.1, "My best friend is a cloud."], [16.9, "When he's happy... rainbows."], [18.65, "When he's scared... rain."], [20.4, "Last week, the town started sinking."],
+   [22.35, "A little lower every day."], [24.2, "Mister Baxter tried balloons."], [26.0, "It did not work."], [27.5, "Then the clouds started to rumble."],
+   [29.4, "Puff heard something."], [31.1, "Like somebody was calling him."], [32.85, "Then he jumped."],
+   [35.9, "I'm scared of heights."], [37.6, "I jumped anyway."], [39.2, "I caught him!"], [40.85, "We fell through the clouds..."],
+   [42.5, "And I saw the ground."], [44.45, "The first kid ever."], [46.2, "Then the clouds opened their eyes."]
+  ],
+  "special": [
+   [34.4, "Puff, no!", "am_fenrir", 1.15, null],
+   [48.15, "Give him... back.", "bf_emma", 0.85, "villain"]
+  ]
+ },
+ "music": {
+  "sections": [[0, 2.55, "hook"], [2.6, 6.1, "warm"], [6.15, 10.0, "mystery"], [10.05, 13.3, "comic"], [13.35, 18.55, "warm"], [18.6, 20.3, "comic"], [20.35, 24.1, "mystery"],
+   [24.15, 27.4, "comic"], [27.45, 31.0, "ominous"], [31.05, 32.75, "mystery"], [32.8, 34.3, "chase"], [34.35, 37.5, "build"], [37.55, 42.4, "epic"], [42.45, 46.1, "hope"],
+   [46.15, 50.1, "ominous"], [50.15, 52.6, "storm"]],
+  "sfx": [
+   [0, "whoosh", 0.4], [0.05, "longrumble", 0.15], [1.3, "boing", 0.3], [2.6, "shimmer", 0.5], [2.65, "whoosh", 0.4], [4.4, "whoosh_down", 0.4], [6.15, "clack", 0.3],
+   [8.8, "pop", 0.3], [9.3, "pop", 0.3], [10.05, "clack", 0.2, 0, [6, 0.25]], [11.8, "wahwah", 0.3], [12.2, "pop", 0.2],
+   [13.4, "shimmer", 0.4], [13.6, "boing", 0.3], [15.1, "pop", 0.3, "rand", [4, 1.2]], [17.0, "shimmer", 0.7], [17.1, "riser", 0.2],
+   [18.95, "pop", 0.8], [19.1, "whoosh_down", 0.3], [19.6, "wahwah", 0.3],
+   [20.9, "boom", 0.8], [20.92, "rumble", 0.4], [22.3, "bonk", 0.4], [22.75, "bonk", 0.4], [23.2, "bonk", 0.4], [23.65, "boom", 0.4],
+   [24.2, "pop", 0.25, "rand", [6, 1.2]], [26.0, "whoosh", 0.4], [26.6, "boing", 0.4], [27.5, "longrumble", 0.6], [27.6, "thunder", 0.35], [28.6, "rumble", 0.4],
+   [29.4, "tick", 0.5], [29.7, "shimmer", 0.3], [31.1, "longrumble", 0.35], [31.2, "shimmer", 0.3], [33.05, "boing", 0.5], [33.3, "whoosh_down", 0.6],
+   [34.4, "whoosh", 0.3], [35.9, "riser", 0.3], [37.75, "clack", 0.6], [38.0, "whoosh", 0.7], [38.1, "riser", 0.4],
+   [39.2, "pop", 0.5], [39.25, "whoosh", 0.5], [40.85, "longriser", 0.4], [41.5, "whoosh", 0.8], [42.0, "shimmer", 0.5],
+   [42.5, "shimmer", 0.6], [44.45, "shimmer", 0.3], [46.2, "longrumble", 0.6], [46.6, "growl", 0.4], [47.2, "boom", 0.5],
+   [48.1, "rumble", 0.5], [48.4, "whoosh_down", 0.5], [50.15, "growl", 0.5], [50.2, "bigboom", 0.6], [51.1, "riser", 0.3], [51.6, "whoosh", 0.4]
+  ]
+ }
+}
