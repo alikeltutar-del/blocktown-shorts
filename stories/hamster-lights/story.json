@@ -1,0 +1,43 @@
+{
+ "id": "hamster-lights",
+ "title": "In This Town, Animals Can Talk for One Minute a Year",
+ "description": "In this town, animals can talk… but only for one minute, at midnight on Christmas Eve. 🎄🐹 The dog said \"I love you\". The cow said \"Moo\". And my hamster Peanut, who never stops running, said: \"We need to talk.\" Then every light in town went out… 😳\n\nWhat would YOUR pet say in its one minute? 👇\nNew \"In This Town\" story every day — follow so you don't miss it! Merry Christmas! 🎅\n\n#inthistown #christmas #robloxstory #robloxshorts #animation #hamster #wholesome #shorts",
+ "tags": ["in this town", "christmas story", "christmas eve", "talking animals", "hamster", "christmas lights", "roblox story", "roblox shorts", "animation", "funny story", "wholesome story", "kids story", "shorts"],
+ "series": null, "part": null, "parts_total": null,
+ "duration": 54.0,
+ "vo": {
+  "voice": "af_heart", "speed": 1.0,
+  "lines": [
+   [0.05, "In this town, animals can talk."], [2.45, "But only for one minute."], [4.2, "At midnight, on Christmas Eve."], [6.1, "Everybody brings their pets."],
+   [7.85, "This is my hamster, Peanut."], [9.65, "He never stops running."], [14.45, "Everybody cried."], [17.45, "She wasted it."],
+   [18.95, "Then Peanut stopped."], [27.95, "And every light in town went out."], [29.85, "I spun his wheel..."], [31.45, "On."], [32.5, "Off."],
+   [33.5, "His wheel was powering the whole town."], [35.65, "For three years."], [37.25, "And nobody ever said thank you."], [39.5, "Thank you, Peanut."],
+   [41.25, "Then the whole town said it."], [43.05, "And then we all started running."], [45.0, "The tree has never been brighter."], [47.05, "Peanut got the best seat."], [49.05, "Next year, he only said one word."]
+  ],
+  "special": [
+   [12.75, "I love you!", "am_puck", 1.1, null],
+   [16.45, "Moo.", "am_onyx", 0.8, null],
+   [20.5, "We need to talk.", "bm_george", 0.92, null],
+   [22.25, "Three years I've been running.", "bm_george", 1.0, null],
+   [24.45, "Where are we going?!", "bm_george", 1.0, null],
+   [26.35, "I quit.", "bm_george", 0.9, null],
+   [51.25, "Faster.", "bm_george", 0.85, null]
+  ]
+ },
+ "music": {
+  "sections": [[0, 2.35, "hook"], [2.4, 6.0, "warm"], [6.05, 11.25, "comic"], [11.3, 12.65, "silence"], [12.7, 15.85, "warm"], [15.9, 18.85, "comic"], [18.9, 20.35, "silence"], [20.4, 27.8, "comic"],
+   [27.9, 29.75, "silence"], [29.8, 33.4, "mystery"], [33.45, 37.1, "ominous"], [37.2, 41.1, "sad"], [41.2, 42.95, "hope"], [43.0, 44.9, "build"], [44.95, 49.0, "epic"], [49.0, 51.15, "warm"], [51.2, 54.0, "silence"]],
+  "sfx": [
+   [0, "shimmer", 0.6], [0.05, "pop", 0.35], [1.1, "boing", 0.3], [2.4, "whoosh", 0.4], [2.6, "shimmer", 0.4], [4.15, "whoosh", 0.3], [4.4, "tick", 0.5, 0, [3, 1.4]],
+   [6.05, "pop", 0.25, "rand", [5, 1.5]], [7.8, "shimmer", 0.35], [8.3, "boing", 0.25], [9.6, "clack", 0.25, 0, [10, 1.6]], [10.0, "wahwah", 0.12],
+   [11.35, "boom", 0.9], [11.36, "shimmer", 0.7], [11.38, "longrumble", 0.35], [12.7, "pop", 0.3], [13.0, "shimmer", 0.5], [14.4, "boing", 0.2],
+   [15.9, "whoosh_down", 0.3], [17.4, "wahwah", 0.3], [18.9, "whoosh_down", 0.4], [19.7, "boing", 0.35], [20.1, "tick", 0.4],
+   [20.4, "rumble", 0.15], [24.4, "riser", 0.3], [25.2, "bonk", 0.25], [26.4, "whoosh_down", 0.4], [26.95, "pop", 0.5],
+   [27.95, "bigboom", 0.6], [27.96, "crack", 0.5], [28.0, "clack", 0.4, 0, [4, 0.6]], [28.1, "whoosh_down", 0.6], [28.3, "longrumble", 0.3],
+   [30.75, "whoosh", 0.4], [30.8, "clack", 0.35, 0, [6, 0.6]], [31.4, "shimmer", 0.8], [31.4, "boom", 0.5], [32.45, "tick", 0.8], [32.47, "whoosh_down", 0.5],
+   [33.45, "rumble", 0.2], [35.6, "tick", 0.3, 0, [3, 1.2]], [39.4, "shimmer", 0.4], [40.4, "pop", 0.4], [41.2, "shimmer", 0.5], [41.5, "pop", 0.25, "rand", [6, 1.2]],
+   [43.0, "riser", 0.4], [43.1, "boom", 0.25, 0, [6, 1.8]], [44.95, "bigboom", 0.8], [44.96, "shimmer", 0.9], [45.1, "whoosh", 0.5], [45.4, "pop", 0.3, "rand", [8, 1.4]],
+   [47.0, "shimmer", 0.5], [47.6, "pop", 0.3], [49.0, "whoosh", 0.3], [49.1, "boom", 0.2, 0, [4, 1.8]], [51.2, "tick", 0.5], [51.25, "shimmer", 0.3], [52.4, "whoosh", 0.4], [52.6, "boing", 0.3]
+  ]
+ }
+}
