@@ -1,0 +1,45 @@
+{
+ "id": "drawings-eraser",
+ "title": "In This Town, Your Drawings Come Alive at Midnight",
+ "description": "In this town, every drawing jumps off the paper at midnight. ✏️🐉 Max drew a dragon. Lily drew a knight. Mr. Pete drew himself… with abs. And me? I can't draw. My dog Scribbles has five legs and one eye. Then the clock struck THIRTEEN… and the Eraser fell from the sky. 😳\n\nWhat would YOU draw if it came alive at midnight? 👇\nNew \"In This Town\" story every day — follow so you don't miss the next one!\n\n#inthistown #robloxstory #robloxshorts #animation #drawing #funny #wholesome #shorts",
+ "tags": ["in this town", "drawings come alive", "drawing story", "eraser", "magic drawings", "roblox story", "roblox shorts", "animation", "funny story", "wholesome story", "kids story", "3d animation", "shorts"],
+ "series": null, "part": null, "parts_total": null,
+ "duration": 54.2,
+ "vo": {
+  "voice": "af_heart", "speed": 1.05,
+  "lines": [
+   [0.05, "In this town, your drawings come alive..."], [2.6, "every night at midnight."], [4.45, "So everybody practices a lot."],
+   [6.35, "Max drew a dragon."], [8.15, "Lily drew a knight."], [9.85, "Mister Pete drew himself... with abs."],
+   [11.9, "And me? I can't draw."], [13.75, "My dog has five legs..."], [15.45, "and one eye."], [17.05, "His name is Scribbles."],
+   [19.1, "Midnight."], [20.15, "Every drawing jumped off the paper."], [22.05, "Scribbles took one step..."], [23.75, "and fell over."],
+   [25.25, "Everybody laughed."], [26.95, "Then the clock struck thirteen."], [28.65, "And the Eraser fell from the sky."], [30.55, "It erases mistakes."],
+   [32.25, "The dragon's wing was crooked."], [34.15, "The knight's sword was too short."], [35.95, "Mister Pete's abs were... fake."], [37.75, "Then it saw Scribbles."],
+   [41.15, "He's not a mistake. He's mine!"], [43.15, "It rubbed. And rubbed. And rubbed."], [45.05, "Until it was the size of a pea."],
+   [46.75, "Scribbles ate it."], [48.15, "Now everybody draws badly."], [50.05, "On purpose."], [51.75, "Mister Pete still draws the abs."]
+  ],
+  "special": [
+   [39.35, "All... mistakes.", "am_onyx", 0.8, "villain"]
+  ]
+ },
+ "music": {
+  "sections": [[0, 2.5, "hook"], [2.55, 6.25, "warm"], [6.3, 11.8, "comic"], [11.85, 18.65, "sad"], [18.7, 20.05, "silence"], [20.1, 22.0, "epic"],
+   [22.0, 25.15, "comic"], [25.2, 26.85, "sad"], [26.9, 28.55, "ominous"], [28.6, 32.15, "storm"], [32.2, 37.65, "chase"], [37.7, 41.05, "ominous"],
+   [41.1, 43.05, "hope"], [43.1, 46.65, "build"], [46.7, 48.05, "comic"], [48.1, 51.65, "resolve"], [51.7, 54.2, "comic"]],
+  "sfx": [
+   [0, "shimmer", 0.6], [0.05, "whoosh", 0.45], [0.4, "boom", 0.25], [1.3, "whoosh", 0.35], [2.55, "shimmer", 0.4], [2.7, "pop", 0.25, "rand", [5, 1.4]],
+   [4.4, "tick", 0.3, 0, [4, 1.6]], [6.3, "pop", 0.35], [8.1, "pop", 0.35], [9.8, "pop", 0.35], [10.9, "shimmer", 0.4], [11.85, "whoosh_down", 0.3],
+   [13.85, "pop", 0.3, 0, [5, 0.2]], [15.4, "boing", 0.3], [16.45, "pop", 0.3], [17.0, "shimmer", 0.3],
+   [18.75, "boom", 0.9], [18.76, "shimmer", 0.6], [18.8, "longrumble", 0.3],
+   [20.15, "pop", 0.5], [20.45, "pop", 0.45], [20.65, "pop", 0.45], [20.2, "shimmer", 0.8], [20.3, "whoosh", 0.4],
+   [22.05, "pop", 0.4], [23.0, "boing", 0.35], [24.0, "whoosh_down", 0.3], [24.32, "bonk", 0.7], [25.2, "wahwah", 0.3],
+   [26.95, "tick", 0.4], [27.35, "bigboom", 0.7], [27.36, "crack", 0.4], [27.4, "longrumble", 0.4],
+   [28.65, "longriser", 0.3], [29.15, "bigboom", 1.0], [29.16, "rumble", 0.6], [29.2, "crack", 0.5],
+   [30.6, "growl", 0.4], [32.55, "rumble", 0.25], [32.6, "clack", 0.25, 0, [10, 1.0]], [33.75, "whoosh_down", 0.4],
+   [34.2, "whoosh", 0.4], [34.88, "boom", 0.8], [34.9, "crack", 0.4], [36.25, "whoosh", 0.6], [36.55, "pop", 0.4], [37.1, "wahwah", 0.3],
+   [37.75, "rumble", 0.3], [38.2, "growl", 0.3], [39.3, "boom", 0.4], [41.1, "riser", 0.3], [42.0, "shimmer", 0.3],
+   [43.15, "clack", 0.3, 0, [8, 0.45]], [43.72, "clack", 0.3, 0, [8, 0.45]], [44.3, "clack", 0.35, 0, [8, 0.45]], [43.2, "whoosh", 0.3], [43.77, "whoosh", 0.3], [44.35, "whoosh", 0.35],
+   [45.05, "whoosh_down", 0.4], [45.6, "boing", 0.25], [46.75, "pop", 0.3], [47.2, "pop", 0.7], [47.22, "shimmer", 0.6], [47.7, "boing", 0.5],
+   [48.1, "shimmer", 0.6], [48.2, "pop", 0.3, "rand", [8, 1.6]], [50.05, "boing", 0.3], [51.7, "pop", 0.3], [52.6, "shimmer", 0.4], [53.3, "boing", 0.3]
+  ]
+ }
+}
