@@ -2,37 +2,532 @@
  "id": "house-ghost-p1",
  "title": "In This Town, Every House Has a Ghost (Part 1)",
  "description": "In this town, every house has a ghost. 👻 They're friendly. Mostly. Our ghost is Gus... and Gus is scared of EVERYTHING. Cats. Spiders. Socks. 😅 Rule one: never go into the woods at night. Even ghosts won't go in. Then one night the woods cried... and every ghost floated away. Except Gus. 🌲🔦\n\nWhat do YOU think scares a ghost? 👇\nPart 2 is coming soon — follow so you don't miss it!\n\n#inthistown #ghost #spooky #robloxstory #robloxshorts #animation #funny #shorts",
- "tags": ["in this town", "ghost story", "friendly ghost", "haunted forest", "spooky but funny", "scaredy ghost", "giant cat", "roblox story", "roblox shorts", "animation", "funny story", "kids story", "part 1", "shorts"],
- "series": "house-ghost", "part": 1, "parts_total": 2,
+ "tags": [
+  "in this town",
+  "ghost story",
+  "friendly ghost",
+  "haunted forest",
+  "spooky but funny",
+  "scaredy ghost",
+  "giant cat",
+  "roblox story",
+  "roblox shorts",
+  "animation",
+  "funny story",
+  "kids story",
+  "part 1",
+  "shorts"
+ ],
+ "series": "house-ghost",
+ "part": 1,
+ "parts_total": 2,
  "duration": 54.0,
  "vo": {
-  "voice": "af_bella", "speed": 1.05,
+  "voice": "af_bella",
+  "speed": 1.05,
   "lines": [
-   [0.05, "In this town, every house has a ghost."], [2.45, "They're friendly."], [3.85, "Mostly."], [5.05, "Mrs. Plum's ghost walks the dog."],
-   [7.05, "The mailman's ghost goes through doors."], [9.25, "The letters don't."], [10.65, "Our ghost is Gus."], [12.25, "Gus is scared of everything."],
-   [14.05, "Cats. Spiders. Socks."], [15.95, "He sleeps under my bed."], [17.65, "I sleep with twelve night-lights."], [19.65, "We're a good team."],
-   [21.15, "All ghosts come from the woods."], [23.05, "Rule one: never go in at night."], [24.95, "Even ghosts won't go in."], [26.55, "Then one night, the woods cried."],
-   [28.45, "And every ghost floated away."], [30.35, "Every ghost... except Gus."], [32.05, "Somebody had to get them back."], [33.85, "The scaredest girl in town..."],
-   [35.55, "and the scaredest ghost."], [37.15, "The trees had eyes."], [38.85, "Owls. Just owls."], [40.25, "Then we found the ghosts."],
-   [42.15, "Frozen. Stiff with fear."], [43.95, "What scares a ghost?"], [45.65, "Then Gus pointed up."], [49.35, "A cat. A very... big... cat."]
+   [
+    0.05,
+    "In this town, every house has a ghost."
+   ],
+   [
+    2.45,
+    "They're friendly."
+   ],
+   [
+    3.85,
+    "Mostly."
+   ],
+   [
+    5.05,
+    "Mrs. Plum's ghost walks the dog."
+   ],
+   [
+    7.05,
+    "The mailman's ghost goes through doors."
+   ],
+   [
+    9.25,
+    "The letters don't."
+   ],
+   [
+    10.65,
+    "Our ghost is Gus."
+   ],
+   [
+    12.25,
+    "Gus is scared of everything."
+   ],
+   [
+    14.05,
+    "Cats. Spiders. Socks."
+   ],
+   [
+    15.95,
+    "He sleeps under my bed."
+   ],
+   [
+    17.65,
+    "I sleep with twelve night-lights."
+   ],
+   [
+    19.65,
+    "We're a good team."
+   ],
+   [
+    21.15,
+    "All ghosts come from the woods."
+   ],
+   [
+    23.05,
+    "Rule one: never go in at night."
+   ],
+   [
+    24.95,
+    "Even ghosts won't go in."
+   ],
+   [
+    26.55,
+    "Then one night, the woods cried."
+   ],
+   [
+    28.45,
+    "And every ghost floated away."
+   ],
+   [
+    30.35,
+    "Every ghost... except Gus."
+   ],
+   [
+    32.05,
+    "Somebody had to get them back."
+   ],
+   [
+    33.85,
+    "The scaredest girl in town..."
+   ],
+   [
+    35.55,
+    "and the scaredest ghost."
+   ],
+   [
+    37.15,
+    "The trees had eyes."
+   ],
+   [
+    38.85,
+    "Owls. Just owls."
+   ],
+   [
+    40.25,
+    "Then we found the ghosts."
+   ],
+   [
+    42.15,
+    "Frozen. Stiff with fear."
+   ],
+   [
+    43.95,
+    "What scares a ghost?"
+   ],
+   [
+    45.65,
+    "Then Gus pointed up."
+   ],
+   [
+    49.35,
+    "A cat. A very... big... cat."
+   ]
   ],
   "special": [
-   [47.5, "Meow.", "am_onyx", 0.6, "villain"]
+   [
+    47.5,
+    "Meow.",
+    "am_onyx",
+    0.6,
+    "villain"
+   ]
   ]
  },
  "music": {
-  "sections": [[0, 2.35, "hook"], [2.4, 3.75, "warm"], [3.8, 4.95, "comic"], [5.0, 10.55, "comic"], [10.6, 15.85, "warm"], [15.9, 21.05, "warm"],
-   [21.1, 26.45, "mystery"], [26.5, 30.25, "ominous"], [30.3, 31.95, "comic"], [32.0, 37.05, "build"], [37.1, 38.75, "ominous"], [38.8, 40.15, "comic"],
-   [40.2, 47.25, "mystery"], [47.3, 49.25, "silence"], [49.3, 51.45, "ominous"], [51.5, 54.0, "storm"]],
+  "sections": [
+   [
+    0,
+    1.15,
+    "hook"
+   ],
+   [
+    1.2,
+    2.35,
+    "ominous"
+   ],
+   [
+    2.4,
+    3.75,
+    "warm"
+   ],
+   [
+    3.8,
+    4.95,
+    "comic"
+   ],
+   [
+    5.0,
+    10.55,
+    "comic"
+   ],
+   [
+    10.6,
+    15.85,
+    "warm"
+   ],
+   [
+    15.9,
+    21.05,
+    "warm"
+   ],
+   [
+    21.1,
+    26.45,
+    "mystery"
+   ],
+   [
+    26.5,
+    30.25,
+    "ominous"
+   ],
+   [
+    30.3,
+    31.95,
+    "comic"
+   ],
+   [
+    32.0,
+    37.05,
+    "build"
+   ],
+   [
+    37.1,
+    38.75,
+    "ominous"
+   ],
+   [
+    38.8,
+    40.15,
+    "comic"
+   ],
+   [
+    40.2,
+    47.25,
+    "mystery"
+   ],
+   [
+    47.3,
+    49.25,
+    "silence"
+   ],
+   [
+    49.3,
+    51.45,
+    "ominous"
+   ],
+   [
+    51.5,
+    54.0,
+    "storm"
+   ]
+  ],
   "sfx": [
-   [0, "shimmer", 0.5], [0.1, "whoosh", 0.3], [2.4, "pop", 0.3, "rand", [4, 1.2]], [4.1, "boing", 0.4], [4.12, "whoosh", 0.5],
-   [5.0, "boing", 0.2, 0, [4, 0.45]], [7.6, "whoosh", 0.3], [8.6, "whoosh_down", 0.3], [9.22, "bonk", 0.6], [9.5, "clack", 0.3, 0, [5, 0.4]], [9.9, "wahwah", 0.25],
-   [10.6, "shimmer", 0.4], [12.95, "pop", 0.4], [13.0, "whoosh", 0.4], [14.0, "pop", 0.35], [14.6, "pop", 0.35], [15.2, "pop", 0.35],
-   [15.9, "shimmer", 0.3], [17.6, "shimmer", 0.5], [20.2, "pop", 0.5], [21.1, "longrumble", 0.2], [23.0, "clack", 0.3], [24.9, "clack", 0.2, 0, [6, 0.25]],
-   [26.5, "whoosh_down", 0.4], [27.0, "riser", 0.25], [27.3, "crack", 0.3], [28.4, "whoosh", 0.5], [28.6, "shimmer", 0.5], [30.8, "boing", 0.3], [31.2, "pop", 0.3],
-   [32.0, "rumble", 0.2], [34.5, "tick", 0.5], [35.6, "clack", 0.3, 0, [8, 0.18]], [37.1, "shimmer", 0.3], [37.3, "rumble", 0.25], [39.1, "pop", 0.3], [39.3, "boing", 0.25],
-   [40.2, "whoosh", 0.3], [42.4, "clack", 0.2, 0, [6, 0.2]], [45.6, "tick", 0.4], [46.3, "riser", 0.4], [47.3, "longrumble", 0.5], [48.2, "bigboom", 0.6],
-   [49.3, "rumble", 0.3], [51.5, "whoosh", 0.6], [51.6, "boom", 0.6], [52.3, "longrumble", 0.4], [52.6, "growl", 0.4]
+   [
+    2.4,
+    "pop",
+    0.3,
+    "rand",
+    [
+     4,
+     1.2
+    ]
+   ],
+   [
+    4.1,
+    "boing",
+    0.4
+   ],
+   [
+    4.12,
+    "whoosh",
+    0.5
+   ],
+   [
+    5.0,
+    "boing",
+    0.2,
+    0,
+    [
+     4,
+     0.45
+    ]
+   ],
+   [
+    7.6,
+    "whoosh",
+    0.3
+   ],
+   [
+    8.6,
+    "whoosh_down",
+    0.3
+   ],
+   [
+    9.22,
+    "bonk",
+    0.6
+   ],
+   [
+    9.5,
+    "clack",
+    0.3,
+    0,
+    [
+     5,
+     0.4
+    ]
+   ],
+   [
+    9.9,
+    "wahwah",
+    0.25
+   ],
+   [
+    10.6,
+    "shimmer",
+    0.4
+   ],
+   [
+    12.95,
+    "pop",
+    0.4
+   ],
+   [
+    13.0,
+    "whoosh",
+    0.4
+   ],
+   [
+    14.0,
+    "pop",
+    0.35
+   ],
+   [
+    14.6,
+    "pop",
+    0.35
+   ],
+   [
+    15.2,
+    "pop",
+    0.35
+   ],
+   [
+    15.9,
+    "shimmer",
+    0.3
+   ],
+   [
+    17.6,
+    "shimmer",
+    0.5
+   ],
+   [
+    20.2,
+    "pop",
+    0.5
+   ],
+   [
+    21.1,
+    "longrumble",
+    0.2
+   ],
+   [
+    23.0,
+    "clack",
+    0.3
+   ],
+   [
+    24.9,
+    "clack",
+    0.2,
+    0,
+    [
+     6,
+     0.25
+    ]
+   ],
+   [
+    26.5,
+    "whoosh_down",
+    0.4
+   ],
+   [
+    27.0,
+    "riser",
+    0.25
+   ],
+   [
+    27.3,
+    "crack",
+    0.3
+   ],
+   [
+    28.4,
+    "whoosh",
+    0.5
+   ],
+   [
+    28.6,
+    "shimmer",
+    0.5
+   ],
+   [
+    30.8,
+    "boing",
+    0.3
+   ],
+   [
+    31.2,
+    "pop",
+    0.3
+   ],
+   [
+    32.0,
+    "rumble",
+    0.2
+   ],
+   [
+    34.5,
+    "tick",
+    0.5
+   ],
+   [
+    35.6,
+    "clack",
+    0.3,
+    0,
+    [
+     8,
+     0.18
+    ]
+   ],
+   [
+    37.1,
+    "shimmer",
+    0.3
+   ],
+   [
+    37.3,
+    "rumble",
+    0.25
+   ],
+   [
+    39.1,
+    "pop",
+    0.3
+   ],
+   [
+    39.3,
+    "boing",
+    0.25
+   ],
+   [
+    40.2,
+    "whoosh",
+    0.3
+   ],
+   [
+    42.4,
+    "clack",
+    0.2,
+    0,
+    [
+     6,
+     0.2
+    ]
+   ],
+   [
+    45.6,
+    "tick",
+    0.4
+   ],
+   [
+    46.3,
+    "riser",
+    0.4
+   ],
+   [
+    47.3,
+    "longrumble",
+    0.5
+   ],
+   [
+    48.2,
+    "bigboom",
+    0.6
+   ],
+   [
+    49.3,
+    "rumble",
+    0.3
+   ],
+   [
+    51.5,
+    "whoosh",
+    0.6
+   ],
+   [
+    51.6,
+    "boom",
+    0.6
+   ],
+   [
+    52.3,
+    "longrumble",
+    0.4
+   ],
+   [
+    52.6,
+    "growl",
+    0.4
+   ],
+   [
+    0,
+    "boom",
+    0.6
+   ],
+   [
+    0.0,
+    "crack",
+    0.5
+   ],
+   [
+    0.02,
+    "whoosh",
+    0.5
+   ],
+   [
+    1.2,
+    "bigboom",
+    0.5
+   ],
+   [
+    1.22,
+    "shimmer",
+    0.5
+   ],
+   [
+    1.3,
+    "longrumble",
+    0.35
+   ]
   ]
  }
 }

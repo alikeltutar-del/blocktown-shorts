@@ -389,7 +389,7 @@ export default function (E) {
     [42.1, 43.8, '*FROZEN*. STIFF WITH FEAR.'], [43.9, 45.5, 'WHAT SCARES A *GHOST*?'], [45.6, 47.2, 'THEN GUS *POINTED UP*.'], [47.3, 49.2, '"*MEOW.*"'], [49.3, 51.4, 'A CAT. A *VERY BIG* CAT.'],
   ];
   const DURATION = 54.0;
-  const SEGMENTS = [0, 2.4, 3.8, 5.0, 7.0, 9.2, 10.6, 12.2, 14.0, 15.9, 17.6, 19.6, 21.1, 23.0, 24.9, 26.5, 28.4, 30.3, 32.0, 33.8, 35.5, 37.1, 38.8, 40.2, 42.1, 43.9, 45.6, 47.3, 49.3, 51.5, 54.0];
+  const SEGMENTS = [0, 1.2, 2.4, 3.8, 5.0, 7.0, 9.2, 10.6, 12.2, 14.0, 15.9, 17.6, 19.6, 21.1, 23.0, 24.9, 26.5, 28.4, 30.3, 32.0, 33.8, 35.5, 37.1, 38.8, 40.2, 42.1, 43.9, 45.6, 47.3, 49.3, 51.5, 54.0];
 
   const KC = (i = 1.4, c = '#ffe2c8', up = 3, side = -2.5) => { const p = camera.position, l = E._look; const b = p.clone().sub(l).normalize(); const sd = V(0, 1, 0).cross(b).normalize(); const o = b.multiplyScalar(6).add(V(0, up, 0)).addScaledVector(sd, side); keyFrom(o.x, o.y, o.z, i, c); };
   const RIMT = (i = 2.0) => rim(V(0, 30, 70), V(0, 4, 0), i, '#ffc890');
@@ -409,11 +409,19 @@ export default function (E) {
     let flash = 0, fade = 0, extra = null, shk = 0, bloomS = .6;
     const room = () => { MODE = 'room'; WORLD.visible = HOUSES.visible = FOREST.visible = false; ROOM.visible = true; roomL.intensity = 26; HEMI = .55; FOGD = .002; NL.forEach((m, i) => m.emissiveIntensity = 1.1 + Math.sin(t * 2 + i) * .1); };
     const forest = (d = .02) => { MODE = 'forest'; FOGD = d; HEMI = .62; EXP = 1.15; HOUSES.visible = true; };
-    if (t < 2.4) { // A1 frame 0: the tea ghost floats up the street, waving, moon behind
-      const lt = t; ghost(GT, t, -1.2, 1.3, 14, .22, { arms: lt > .3 ? 'wave' : 'hold', show: ['cup'], face: { eye: 'happy', mouth: 'grin', blush: .7 } });
-      ghost(GX[1], t, 3.5, 2.0, 2, -.2, { face: { eye: 'open', mouth: 'smile' } }); ghost(GX[0], t, -4.5, 1.5, -6, .3, { face: { eye: 'happy', mouth: 'smile' } });
-      const [c, l] = gshot(GT, { dist: 9.5 - lt * .8, dy: -1.6, look: -1.9, fov: 46, yaw: .1 }); moonBehind(c, gFace(GT), 700, 170, .14, .22);
-      KC(.8, '#ffe6d0'); RIMT(2.2); fireflies(t, V(0, 2, 6), 10, 6, .7); puffs(t, .12, c); bloomS = .65;
+    if (t < 1.2) { // A1a frame 0: the prank ghost BURSTS out through a front door straight at the camera, BOO!
+      const lt = t; const k = eOut(lin(-.25, .9, lt)); MOONW(); LAN = 80;
+      ghost(GB, t, mix(-11.9, -9.0, k), mix(.2, 1.2, k) + Math.sin(lt * 9) * .15, 23.2, PI / 2 + .12, { arms: 'boo', show: ['hat'], lean: -.15, face: { eye: 'open', mouth: 'O', brow: 1 } });
+      LET.forEach((e, i) => { e.visible = true; const q = lt + .25; e.position.set(-11.0 + q * (4 + i), 2.2 + i * .7 + q * (2 - i * .6) - q * q * 3, 22.0 + i * .7 + q * (i - 2) * 1.2); e.rotation.set(q * (3 + i), q * 4, q * 2 + i); });
+      cam(V(-1.4, 3.6, 24.5), V(-9.4, 4.8, 23.2), mix(54, 44, eOut(lin(0, 1.0, lt)))); KC(1.8, '#ffe6d0'); RIMT(2.4); shk = .14 * (1 - lt / 1.2) + .03;
+      extra = tag('BOO!', lin(-.2, .05, lt), .16, '#ffffff', 170, .5, -.08); bloomS = .65;
+    } else if (t < 2.4) { // A1b flash-forward tease: two giant eyes open in the fog behind us
+      const lt = t - 1.2; forest(.022); frozen(t); cat(1, sm(.1, .45, lt));
+      stand(girl, .9, 0, -84, .25, { pitch: -.1 }, { face: GIRLF({ eye: 'shock', mouth: 'o', look: [.3, -.4], sweat: 1 }), torch: true, arms: [[-.15, 0, -.1], [-.4, 0, .1]] });
+      ghost(GUS, t, 5.2, 3.2, -84.4, -.35, { arms: 'cover', shake: .06, face: { eye: 'shock', mouth: 'chatter', sweat: 1 } }); gusL.intensity = 1.2; gusL.position.copy(gFace(GUS));
+      cam(V(3.0, 1.3, -77.4 - lt * .6), V(3.0, 15.0, -100), 64); KC(1.3, '#ffe2c8'); rim(V(0, 40, -150), V(2, 4, -86), 2.6, '#ffe07a'); puffs(t, .2, camera.position);
+      E.gold.intensity = 40; E.gold.position.set(0, 40, -128); flash = .5 * Math.exp(-lt * 9); shk = .03; bloomS = .7;
+      extra = tag('TONIGHT...', lin(.15, .3, lt), .1, '#ffe14a', 80, .5, -.03);
     } else if (t < 3.8) { // A2 wide: the crooked street, ghosts everywhere
       const lt = t - 2.4; MOONW(); ghost(GT, t, -1.2, 1.3, 14, .3, { arms: 'hold', show: ['cup'], face: { eye: 'happy', mouth: 'smile' } }); ghost(GP, t, 3.0, 1.2, 22, PI * .9, { arms: 'hold', face: { eye: 'happy', mouth: 'smile' } }); dog(t, 3.6, 2.4, 18.5, PI, { paddle: 1, face: { eye: 'happy' } });
       ghost(GM, t, -5.2, 1.4, 30, .4, { arms: 'tip', show: ['letters'], face: { eye: 'happy', mouth: 'grin' } }); ghost(GB, t, 6.5, 7.5, 12, -.5, { face: { eye: 'wink', mouth: 'smirk' } }); ghost(GX[0], t, -9, 4.5, 6, .9, { arms: 'wave', face: { eye: 'happy', mouth: 'smile' } }); ghost(GX[2], t, -6, 8.5, 20, .4, { face: { eye: 'open', mouth: 'smile' } }); ghost(GX[3], t, -3, 1.0, -8, 0, { face: { eye: 'happy', mouth: 'smile' } });
