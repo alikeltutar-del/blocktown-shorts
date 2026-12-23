@@ -57,6 +57,14 @@ who uploads it himself and schedules it for that slot (no automatic upload).
 - Emissive glow > 3 or big additive sprites near the camera = white frame. Bloom threshold is 1.0; bloomS ~0.7.
 - Put faces in the upper half; captions sit at 64% of the height.
 - Giants: 55–60 units tall read best from distance 45–60 with a low camera; scale golems with `h`.
+- Three.js gotcha: `group.add(mesh)` returns the GROUP, so `g.add(m).position.set(...)` moves the parent. Create, position, then add.
+- Glow sprites and strongly emissive meshes (stars, lamps) within ~10 units of the camera bloom into a white frame: fade them for close shots.
+- Particle snow/dust around the camera turns into big white blobs: centre the particle volume behind the subject, not on the camera.
+- Faces: aim the camera BELOW the face so eyes and mouth sit at 25–55% of the height (captions cover ~58–70%). Make sure no prop/body box sits in front of a face plane.
+- Avoid metalness on props (white glare); roughness .6+ reads better.
+- `render.mjs` loads story.js once: after editing during a render, re-render the touched segments (`node tools/render.mjs <id> 7,14`).
+- Sync talking-mouth windows to the VO lengths printed by `vo.py`. Timing: check.mjs ~1 min, full render ≈ 1 s/frame (~27 min for 54 s).
+- Good template for a self-contained story with its own creatures/faces/power states: `stories/hamster-lights/story.js`.
 
 ## Run procedure (one scheduled run = one video)
 1. Setup: attach repo (`add_repo alikeltutar-del/blocktown-shorts`, access push), clone to /home/claude/blocktown-shorts,
