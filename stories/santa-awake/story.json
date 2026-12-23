@@ -1,0 +1,41 @@
+{
+ "id": "santa-awake",
+ "title": "In This Town, Santa Won't Land If One Kid Is Awake",
+ "description": "In this town, Santa won't land… if even ONE kid is awake on Christmas Eve. 🎅🦌 The clock tower counts. And every year it says: 1. That's me. I have never slept on Christmas Eve. Not once. This year the whole town tried to make me sleep… and then I looked up. 😳\n\nCould YOU fall asleep on Christmas Eve? 👇\nNew \"In This Town\" story every day — follow so you don't miss one! Merry Christmas! 🎄\n\n#inthistown #christmas #christmaseve #santa #robloxstory #robloxshorts #animation #wholesome #shorts",
+ "tags": ["in this town", "christmas story", "christmas eve", "santa", "santa claus", "reindeer", "sleigh", "roblox story", "roblox shorts", "animation", "funny story", "wholesome story", "kids story", "shorts"],
+ "series": null, "part": null, "parts_total": null,
+ "duration": 54.0,
+ "vo": {
+  "voice": "am_michael", "speed": 1.06,
+  "lines": [
+   [0.05, "In this town, Santa won't land..."], [2.45, "if one kid is awake."], [4.25, "So by ten, everybody sleeps."], [6.15, "Everybody... except me."],
+   [7.85, "I've never slept on Christmas Eve."], [9.85, "So every year, the sleigh circles..."], [12.05, "and leaves."], [13.45, "Every kid in town knows it's me."],
+   [15.55, "This year, Mom tried warm milk."], [17.35, "Grandpa tried a boring story."], [19.15, "Grandpa fell asleep."], [20.65, "Then the whole town came..."],
+   [22.55, "to sing me a lullaby."], [24.45, "Now everybody was awake."], [26.35, "Then I looked up."], [27.95, "Santa... was asleep."],
+   [29.65, "And the sleigh was falling."], [31.55, "But I know those reindeer."], [33.35, "Every year, I waved at them."], [35.25, "And the little one always waved back."],
+   [39.05, "She heard me."], [40.65, "We landed on my roof."], [47.55, "Now every Christmas Eve, I drive."], [49.75, "And Santa finally gets some sleep."]
+  ],
+  "special": [
+   [37.35, "Biscuit! Pull up!", "am_michael", 1.12, null],
+   [42.55, "You never sleep either, huh?", "am_santa", 0.95, null],
+   [44.65, "Never.", "am_michael", 1.0, null],
+   [45.85, "Want a job?", "am_santa", 0.92, null]
+  ]
+ },
+ "music": {
+  "sections": [[0, 2.35, "hook"], [2.4, 6.05, "mystery"], [6.1, 9.75, "warm"], [9.8, 11.95, "mystery"], [12.0, 13.35, "comic"], [13.4, 15.45, "silence"],
+   [15.5, 20.55, "comic"], [20.6, 24.35, "warm"], [24.4, 26.25, "comic"], [26.3, 27.85, "silence"], [27.9, 29.55, "ominous"], [29.6, 31.45, "chase"],
+   [31.5, 33.25, "build"], [33.3, 37.25, "sad"], [37.3, 40.55, "build"], [40.6, 42.45, "epic"], [42.5, 47.45, "warm"], [47.5, 52.3, "epic"], [52.35, 54.0, "resolve"]],
+  "sfx": [
+   [0, "shimmer", 0.6], [0.05, "whoosh", 0.4], [1.2, "tick", 0.3, 0, [6, 1.1]], [2.4, "whoosh", 0.35], [2.9, "pop", 0.4], [4.2, "whoosh_down", 0.3], [4.6, "pop", 0.2, "rand", [6, 1.3]],
+   [6.1, "tick", 0.45, 0, [4, 1.6]], [7.8, "whoosh", 0.3], [8.8, "boing", 0.3], [9.8, "whoosh", 0.4], [10.4, "tick", 0.55, 0, [6, 1.4]], [12.0, "whoosh_down", 0.5], [12.4, "wahwah", 0.25],
+   [13.4, "bonk", 0.3], [13.9, "boing", 0.25], [15.5, "pop", 0.3], [16.2, "pop", 0.4, 0, [3, 0.45]], [17.3, "whoosh", 0.25], [17.8, "tick", 0.3, 0, [3, 1.2]], [19.1, "whoosh_down", 0.35], [19.5, "boing", 0.25],
+   [20.6, "shimmer", 0.4], [22.5, "shimmer", 0.5], [23.3, "shimmer", 0.3], [24.4, "tick", 0.4, 0, [10, 1.1]], [25.6, "pop", 0.5], [25.75, "wahwah", 0.35],
+   [26.3, "riser", 0.35], [27.0, "boom", 0.5], [27.9, "shimmer", 0.3], [28.2, "boing", 0.2, 0, [2, 1.0]], [29.6, "whoosh_down", 0.7], [29.7, "longrumble", 0.35], [30.1, "pop", 0.35, "rand", [5, 1.2]],
+   [31.5, "whoosh", 0.4], [33.3, "shimmer", 0.5], [33.95, "pop", 0.25], [34.6, "pop", 0.25], [35.2, "shimmer", 0.45], [35.6, "boing", 0.3],
+   [37.3, "riser", 0.4], [37.35, "whoosh", 0.5], [39.0, "shimmer", 0.5], [39.3, "boom", 0.4], [39.5, "whoosh", 0.6], [40.6, "whoosh_down", 0.5], [41.3, "bigboom", 0.7], [41.32, "bonk", 0.5], [41.5, "rumble", 0.3],
+   [42.5, "shimmer", 0.3], [44.6, "pop", 0.3], [45.1, "boing", 0.25], [45.8, "shimmer", 0.5], [46.7, "pop", 0.4], [47.5, "bigboom", 0.5], [47.55, "whoosh", 0.6], [48.65, "whoosh", 0.5], [48.8, "pop", 0.3, "rand", [5, 0.9]],
+   [49.7, "shimmer", 0.4], [50.4, "boing", 0.2, 0, [2, 1.4]], [52.4, "shimmer", 0.5], [52.9, "pop", 0.35], [53.2, "boing", 0.25]
+  ]
+ }
+}
