@@ -23,6 +23,9 @@ who uploads it himself and schedules it for that slot (no automatic upload).
 
 ## Story writing rules (what made the first one work)
 - Format: first line is always "In this town, <strange rule>…" spoken + shown in the first 0–3.8 s.
+- **The first 2 seconds must stop the scroll (owner's rule, 2026-12-23):** frame 0 is already mid-action (something bursting at the camera,
+  a giant eye opening, a creature mid-scream), with camera shake/punch-in and a big HUD tag; around 1.2 s hard-cut (white flash) to a
+  flash-forward tease of the most intriguing moment of the video (the reveal/cliffhanger). Never open on a calm or static shot.
 - **Frame 0 must already be striking** (glowing eyes, a giant, something impossible). Never a dark/empty/blown-out first frame.
 - Narrator = the kid hero, first person ("Then it was my turn."). Underdog / unexpected twist / payoff / hook to the next part.
 - 22–30 caption beats, each 1.2–2.5 s, 2–6 words, highlighted key word in yellow via `*WORD*`. Narration lines match captions.
