@@ -349,7 +349,7 @@ export default function (E) {
     } else if (t < 31.05) { // C6 Puff heard something
       const lt = t - 29.35; mk = ['dark', 1]; mode = 'day'; CL = 23; DARK = .85; world(t); const bp = V(-2.5, 40, 19.5); stand(boy, bp.x, 40, bp.z, .1, { expr: 'worried', pitch: -.2 }); const pp = helmTop(boy).add(V(.1, .6, 0));
       puff(t, pp, { face: { eye: 'shock', mouth: 'o', look: [.3, .9] }, pitch: .25 * sm(.2, .6, lt), yaw: .15 });
-      cam(V(pp.x + .8, pp.y - .1, pp.z + 4.3), V(pp.x, pp.y - .4, pp.z), 44); keyFrom(-3, 3, 5, 1.1, '#f0e8ff'); rim(V(0, 30, 100), pp, 1.8, '#c8b8ff'); extra = tag('!', lin(.3, .45, lt), .2, '#ffe14a', 160, .66, .1); shk = .03;
+      const hp = boy.userData.head.localToWorld(V(0, .75, 0)); cam(V(hp.x + 2.0, hp.y - .3, hp.z + 8.4 - lt * .4), V(hp.x + .2, hp.y - .25, hp.z), 46); keyFrom(-3, 2, 5, 1.2, '#f0e8ff'); rim(V(0, 30, 100), pp, 1.8, '#c8b8ff'); extra = tag('!', lin(.3, .45, lt), .1, '#ffe14a', 160, .68, .1); shk = .03;
     } else if (t < 32.8) { // C7 like somebody was calling him: Puff drifts to the edge, dreamy
       const lt = t - 31.05; mk = ['dark', 1]; CL = 23; DARK = .85; world(t); const k = eIO(lin(0, 1.7, lt)); const pp = V(mix(-1.5, 0, k), mix(46.2, 43.5, k), mix(19.8, 25.6, k)); puff(t, pp, { s: 1.1, face: { eye: 'dream', mouth: 'o', look: [0, .6] }, pitch: .3 });
       stand(boy, -2.5, 40, 18.5, .1, { expr: 'worried', pitch: -.1 }, { arms: [null, [-1.6, 0, -.2]] });
@@ -361,9 +361,9 @@ export default function (E) {
       const lt = t - 34.35; mk = ['dark', 1]; CL = 23; DARK = .85; world(t); prone(boy, 0, 40, 21.6, 0, { expr: 'shout', pitch: -.6 }, { arms: [[-2.0, 0, .3], [-1.45 + Math.sin(t * 20) * .1, 0, -.1]] });
       cam(V(.6, 35.4, 33.4), V(0, 40.4, 26.5), 48); keyFrom(0, -3, 6, 1.3, '#f0e8ff'); rim(V(0, 80, -40), V(0, 40, 24), 1.6, '#c8b8ff'); shk = .05;
     } else if (t < 37.55) { // D3 I'm scared of heights (close, terrified, still clipped to a post)
-      const lt = t - 35.85; mk = ['dark', 1]; CL = 23; DARK = .85; world(t); prone(boy, 0, 40, 21.6, 0, { expr: lt > .9 ? 'brace' : 'worried', pitch: -.7, roll: Math.sin(t * 28) * .03 }, { arms: [[-2.5, 0, .4], [-2.5, 0, -.4]] });
+      const lt = t - 35.85; mk = ['dark', 1]; CL = 23; DARK = .85; world(t); stand(boy, 0, 40, J.z - 1.0, 0, { expr: lt > .9 ? 'brace' : 'worried', pitch: .32, roll: Math.sin(t * 28) * .03, bob: Math.sin(t * 30) * .02 }, { arms: [[-.35, 0, -.35 + Math.sin(t * 25) * .04], [-.35, 0, .35]], legs: [[.08, 0, -.05], [-.08, 0, .05]] });
       const hr = boy.localToWorld(V(0, 2.3, -.6)); SAFE.line(hr, V(4.2, 41.4, 18.8), { n: 6, sag: .4, r: .08 });
-      const hp = boy.userData.head.localToWorld(V(0, .75, 0)); cam(V(hp.x + .7, hp.y - 3.0, hp.z + 6.2), V(hp.x, hp.y + .1, hp.z), 46); keyFrom(0, -3, 4, 1.3, '#f0e8ff'); rim(V(0, 80, -40), hp, 1.6, '#c8b8ff'); shk = .03;
+      const hp = boy.userData.head.localToWorld(V(0, .75, 0)); cam(V(hp.x + .7, hp.y - .7, hp.z + 6.6 - lt * .5), V(hp.x, hp.y - .55, hp.z), 46); keyFrom(-2, 1, 5, 1.3, '#f0e8ff'); rim(V(0, 80, -40), hp, 1.6, '#c8b8ff'); shk = .03;
     } else if (t < 39.15) { // D4 I jumped anyway (unclip, leap: low hero angle)
       const lt = t - 37.55; mk = ['dark', 1]; CL = 23; DARK = .85; world(t); const k = lin(.35, 1.55, lt), ks = k * .55 + eIn(k) * .45;
       if (lt < .35) stand(boy, 0, 40, J.z - 1.2, 0, { expr: 'determined', pitch: .2 }, { arms: [[-.6, 0, -.3], [-.6, 0, .3]], legs: [[-.5, 0, 0], [.3, 0, 0]] });
@@ -385,9 +385,9 @@ export default function (E) {
       if (t < 44.4) { const lt = t - 42.45, y = -14 - lt * 1.5, c = V(0, y, 46); fly(boy, c, [1.45, PI, Math.sin(t * 1.5) * .1], { expr: 'shock', pitch: .4 }, { arms: [[-1.3, 0, .6], [-1.3, 0, -.6]], legs: [[.5, 0, .2], [-.1, 0, -.2]] });
         const pp = boy.localToWorld(V(0, 3.0, 1.55)); puff(t, pp, { face: { eye: 'open', mouth: 'o', look: [0, 1] }, arms: 'hug', pitch: 1.2 }); rainVol(t, V(0, y - 140, -40), 120, 160, 220, 90);
         cam(V(2.4, y + 5.6 - lt * .3, 56 + lt * .5), V(0, GY + 60, -1100), 60); keyFrom(-3, 6, 4, 1.2, '#f4f0e0'); rim(V(0, -400, -300), c, 1.2, '#b8e8a8'); extra = speed(lt, .6); }
-      else { const lt = t - 44.4, y = -17 - lt * 1.5, c = V(0, y, 46); fly(boy, c, [1.2, PI, Math.sin(t * 1.5) * .08], { expr: lt > .8 ? 'happy' : 'shock', pitch: .3 }, { arms: [[-1.3, 0, .6], [-1.3, 0, -.6]], legs: [[.5, 0, .2], [-.1, 0, -.2]] });
-        const pp = boy.localToWorld(V(0, 3.0, 1.55)); puff(t, pp, { face: { eye: lt > .8 ? 'happy' : 'open', mouth: lt > .8 ? 'w' : 'o', look: [0, 1] }, arms: 'hug', pitch: 1.0 }); const hp = boy.userData.head.localToWorld(V(0, .75, .2));
-        cam(V(hp.x + 1.0, hp.y - 4.8, hp.z - 2.2), V(hp.x, hp.y + .2, hp.z), 48); keyFrom(0, -6, -2, 1.5, '#e8f4d8'); rim(V(0, 60, 200), hp, 1.2, '#ffffff'); rainVol(t, V(hp.x, hp.y - 40, hp.z - 30), 40, 60, 160, 60); extra = speed(lt, .5); }
+      else { const lt = t - 44.4, y = -17 - lt * 1.5, c = V(0, y, 46); fly(boy, c, [.22, 0, Math.sin(t * 1.5) * .08], { expr: lt > .8 ? 'happy' : 'shock', pitch: .08 }, { arms: [[-1.3, 0, .6], [-1.3, 0, -.6]], legs: [[.5, 0, .2], [-.1, 0, -.2]] });
+        const pp = boy.localToWorld(V(0, 2.4, 1.5)); puff(t, pp, { face: { eye: lt > .8 ? 'happy' : 'open', mouth: lt > .8 ? 'w' : 'o', look: [0, 1] }, arms: 'hug', pitch: .5 }); const hp = boy.userData.head.localToWorld(V(0, .75, .2));
+        cam(V(hp.x + 1.0, hp.y - 1.5, hp.z + 6.6 - lt * .4), V(hp.x, hp.y - .75, hp.z), 48); keyFrom(0, -6, -2, 1.5, '#e8f4d8'); rim(V(0, 60, 200), hp, 1.2, '#ffffff'); rainVol(t, V(hp.x, hp.y - 40, hp.z - 30), 40, 60, 160, 60); extra = speed(lt, .5); }
     } else { // E3-E5: the clouds open their eyes; "Give him... back."; the giant cloud hand
       mode = 'under'; UNDER.visible = true; GROUND.visible = true; SHAFTS.visible = true; CL = 23; UNDER.position.y = CL; const UY = CL - 6; const ec = V(0, UY - 21, -12), eyeLook = V(0, -40, 90);
       if (t < 48.05) { const lt = t - 46.15, y = -24 - lt * 1.2, c = V(0, y, 46); fly(boy, c, [-1.0, PI, .1], { expr: 'shock', pitch: -.6 }, { arms: [[-1.3, 0, .6], [-1.3, 0, -.6]] }); const pp = boy.localToWorld(V(0, 3.0, 1.55)); puff(t, pp, { face: { eye: 'shock', mouth: 'o', look: [0, -1] }, arms: 'hug', pitch: .8 });
