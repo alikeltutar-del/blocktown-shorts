@@ -22,6 +22,10 @@ for i, (a, txt, voice, speed, fx) in enumerate(items):
         sf.write('/tmp/_v.wav', s, sr)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/_v.wav', '-af', f'asetrate={sr}*0.82,aresample={sr},atempo=1.08,aecho=0.8:0.7:60|120:0.35|0.2,volume=1.3', '/tmp/_v2.wav'], check=True)
         s, sr = sf.read('/tmp/_v2.wav')
+    if fx == 'tiny':  # small high creature voice (pitch up)
+        sf.write('/tmp/_v.wav', s, sr)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/_v.wav', '-af', f'asetrate={sr}*1.28,aresample={sr},atempo=0.9', '/tmp/_v2.wav'], check=True)
+        s, sr = sf.read('/tmp/_v2.wav')
     s = resample_poly(s, SR, sr); slot = starts[i + 1] - a; ln = len(s) / SR
     if ln > slot and ln < slot * 1.06: s = resample_poly(s, 100, int(100 * ln / slot) + 1); ln = len(s) / SR
     print(f'{a:6.2f} slot {slot:4.2f} len {ln:4.2f} {"OVER" if ln > slot + .02 else ""} {txt}')
