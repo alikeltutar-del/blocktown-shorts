@@ -1,0 +1,45 @@
+{
+ "id": "big-brother-wish",
+ "title": "In This Town, Birthday Wishes Come True… Word for Word",
+ "description": "In this town, birthday wishes come true… EXACTLY the way you say them. 🎂✨ Dad wished for more hair. He got ONE. Max wished to fly… one inch, forever. On my 10th birthday I wished for a BIG brother. I should have said \"older.\" 😳 Meet Tiny.\n\nWhat would YOU wish for — and how would it go wrong? 👇\nNew \"In This Town\" story every day — follow so you don't miss the next one!\n\n#inthistown #robloxstory #robloxshorts #animation #birthday #bigbrother #funny #wholesome #shorts",
+ "tags": ["in this town", "birthday wish", "big brother", "giant brother", "wishes come true", "be careful what you wish for", "roblox story", "roblox shorts", "animation", "funny story", "wholesome story", "kids story", "3d animation", "shorts"],
+ "series": null, "part": null, "parts_total": null,
+ "duration": 53.0,
+ "vo": {
+  "voice": "af_bella", "speed": 1.06,
+  "lines": [
+   [0.05, "In this town, birthday wishes come true..."], [2.65, "exactly the way you say them."], [4.65, "Dad wished for more hair."], [6.65, "He got one."],
+   [8.05, "Max wished to fly."], [9.55, "One inch. Forever."], [11.35, "On my tenth birthday, I closed my eyes..."], [13.65, "and wished for a big brother."],
+   [15.65, "I should have said, older."], [18.95, "I named him Tiny."], [20.55, "He ate my cake. And the table."],
+   [22.65, "He was great at hide and seek."], [24.45, "His hugs were... a lot."], [26.25, "The town wanted him gone."], [28.05, "Next birthday, wish him away."],
+   [30.05, "He heard."], [31.65, "Then the Ferris wheel broke loose."], [33.65, "With kids still inside!"], [35.35, "Everybody ran."],
+   [36.85, "Tiny didn't."], [38.35, "He caught it."], [39.95, "One inch from my nose."],
+   [42.85, "Now the whole town loves him."], [44.95, "He gives the best rides."], [47.05, "This year, I wished for a little sister."],
+   [50.45, "...Oops."]
+  ],
+  "special": [
+   [17.65, "Hi, sis!", "am_puck", 0.95, "giant"],
+   [41.65, "Again!", "af_sky", 1.0, "tiny"],
+   [49.25, "Hi, sis!", "af_sky", 1.05, "tiny"]
+  ]
+ },
+ "music": {
+  "sections": [[0, 2.55, "hook"], [2.6, 8.0, "comic"], [8.0, 11.25, "comic"], [11.3, 15.55, "warm"], [15.6, 17.55, "epic"], [17.6, 26.15, "comic"],
+   [26.2, 29.95, "sad"], [30.0, 31.55, "silence"], [31.6, 35.25, "chase"], [35.3, 38.25, "build"], [38.3, 41.55, "epic"], [41.6, 42.75, "comic"],
+   [42.8, 46.95, "resolve"], [47.0, 49.15, "warm"], [49.2, 53.0, "comic"]],
+  "sfx": [
+   [0, "bigboom", 0.7], [0.02, "rumble", 0.5], [0.1, "whoosh", 0.4], [1.2, "whoosh", 0.5], [1.25, "boom", 0.6], [1.3, "crack", 0.3],
+   [2.6, "shimmer", 0.4], [2.7, "pop", 0.25, "rand", [5, 1.4]], [5.6, "shimmer", 0.5], [6.65, "boing", 0.6], [7.2, "pop", 0.25],
+   [8.2, "whoosh", 0.5], [9.6, "wahwah", 0.3], [11.3, "shimmer", 0.3], [14.15, "whoosh", 0.4], [14.2, "shimmer", 0.7], [14.5, "riser", 0.3],
+   [15.6, "bigboom", 0.9], [15.62, "longrumble", 0.5], [16.4, "boom", 0.5], [17.6, "boom", 0.35],
+   [19.6, "boing", 0.3], [21.25, "clack", 0.4, 0, [6, 0.25]], [21.75, "crack", 0.4], [22.3, "pop", 0.3],
+   [22.7, "rumble", 0.2], [23.3, "tick", 0.3, 0, [3, 0.4]], [24.45, "boing", 0.4], [24.9, "pop", 0.3, 0, [3, 0.4]],
+   [26.2, "wahwah", 0.25], [28.0, "whoosh_down", 0.3], [30.3, "shimmer", 0.25],
+   [32.2, "crack", 0.7], [32.25, "bigboom", 0.6], [32.3, "longrumble", 0.5], [33.6, "rumble", 0.4], [35.3, "rumble", 0.4], [35.4, "whoosh", 0.3],
+   [37.25, "bigboom", 0.9], [37.3, "rumble", 0.4], [38.3, "boom", 0.8], [38.35, "longrumble", 0.4], [38.4, "whoosh_down", 0.4],
+   [40.9, "pop", 0.4], [41.6, "pop", 0.4, "rand", [6, 1.0]], [41.65, "shimmer", 0.5],
+   [42.8, "shimmer", 0.6], [42.9, "pop", 0.3, "rand", [10, 1.8]], [44.9, "boom", 0.25], [45.6, "boom", 0.25],
+   [47.0, "shimmer", 0.3], [47.95, "whoosh", 0.4], [49.2, "pop", 0.6], [49.22, "shimmer", 0.6], [50.4, "wahwah", 0.35], [51.8, "boing", 0.3]
+  ]
+ }
+}
