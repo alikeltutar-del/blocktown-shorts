@@ -1,0 +1,43 @@
+{
+ "id": "sky-islands-p3",
+ "title": "In This Town, Nobody Has Ever Seen the Ground (Part 3)",
+ "description": "In this town, nobody has ever seen the ground. ☁️ Our whole town was FALLING, Grandma was still sipping her tea, and Mama Cloud was too sad to catch us. 😱 I was the kid with five safety ropes... so I unclipped all five and jumped. On purpose. 💙 The finale of the sky islands story!\n\nWho would you share YOUR best friend with? 👇\nMissed parts 1 and 2? They're on the channel!\n\n#inthistown #robloxstory #robloxshorts #animation #skyislands #clouds #shorts",
+ "tags": ["in this town", "floating islands", "sky town", "sea of clouds", "cloud pet", "mama cloud", "never go below the clouds", "scared of heights", "roblox story", "roblox shorts", "animation", "emotional story", "funny story", "kids story", "part 3", "finale", "shorts"],
+ "series": "sky-islands", "part": 3, "parts_total": 3,
+ "duration": 51.6,
+ "vo": {
+  "voice": "am_fenrir", "speed": 1.05,
+  "lines": [
+   [0.05, "In this town, nobody has ever seen the ground."], [2.65, "And we were falling right at it."], [4.4, "Grandma kept sipping her tea."], [6.1, "Below us, Mama was crying."],
+   [7.8, "Too sad to catch us."], [9.3, "And Puff couldn't stop raining."], [11.0, "I was scared of heights."], [12.5, "Like, five safety ropes scared."],
+   [14.4, "But this time..."], [15.7, "I unclipped all five."], [17.3, "And I jumped."], [18.7, "On purpose."],
+   [20.0, "Mama caught me!"], [21.4, "Puff saw me, and... rainbow!"], [23.2, "I yelled: let's share him!"], [24.8, "Mama smiled."],
+   [27.5, "And caught the whole town!"], [29.1, "Everybody cheered. Even me."], [31.1, "Now Puff visits us every evening."],
+   [33.2, "And every morning, I ride Mama down."], [35.5, "The ground? It's beautiful."], [37.1, "Forests grew from her tears."], [38.8, "We repainted rule number one."],
+   [40.6, "Sunday picnics on the ground."], [42.4, "I only wear one rope now."], [44.1, "Grandma insists."], [45.5, "And Mr. Baxter? Still floating."],
+   [47.6, "Turns out, the best view... was down."]
+  ],
+  "special": [
+   [26.15, "Deal.", "bf_emma", 0.85, "giant"]
+  ]
+ },
+ "music": {
+  "sections": [[0, 2.55, "hook"], [2.6, 4.3, "chase"], [4.35, 6.0, "comic"], [6.05, 10.9, "sad"], [10.95, 14.3, "comic"], [14.35, 17.2, "build"],
+   [17.25, 19.9, "epic"], [19.95, 21.3, "comic"], [21.35, 24.7, "hope"], [24.75, 27.4, "warm"], [27.45, 31.0, "epic"], [31.05, 40.5, "warm"],
+   [40.55, 47.5, "comic"], [47.55, 51.6, "resolve"]],
+  "sfx": [
+   [0, "whoosh", 0.5], [0.05, "longrumble", 0.5], [0.3, "thunder", 0.3], [1.2, "whoosh", 0.6], [1.25, "shimmer", 0.4],
+   [2.6, "bigboom", 0.5], [2.7, "whoosh_down", 0.6], [3.4, "rumble", 0.4], [4.8, "tick", 0.35], [5.2, "pop", 0.2],
+   [6.1, "longrumble", 0.4], [7.8, "riser", 0.2], [8.6, "bonk", 0.4], [8.7, "wahwah", 0.3], [9.3, "tick", 0.2, 0, [3, 0.5]],
+   [10.95, "shimmer", 0.4], [11.5, "boing", 0.2], [12.5, "pop", 0.3], [13.3, "tick", 0.35],
+   [14.4, "longriser", 0.4], [15.8, "clack", 0.6], [16.05, "clack", 0.6], [16.27, "clack", 0.6], [16.47, "clack", 0.6], [16.67, "clack", 0.7],
+   [17.55, "whoosh", 0.8], [17.6, "riser", 0.4], [18.65, "whoosh", 0.6], [18.7, "shimmer", 0.3],
+   [20.15, "boing", 0.8], [20.6, "boing", 0.45], [21.0, "boing", 0.25], [21.4, "whoosh", 0.4], [22.1, "shimmer", 0.8], [22.15, "pop", 0.3],
+   [23.2, "pop", 0.3], [24.8, "shimmer", 0.5], [25.2, "riser", 0.2], [26.15, "shimmer", 0.3],
+   [27.5, "longriser", 0.3], [27.9, "boing", 0.9], [27.95, "bigboom", 0.4], [28.4, "boing", 0.4], [29.1, "pop", 0.3, "rand", [8, 1.6]],
+   [31.1, "shimmer", 0.3], [33.2, "whoosh_down", 0.4], [35.5, "shimmer", 0.5], [37.4, "pop", 0.4], [37.6, "pop", 0.35], [37.8, "pop", 0.35], [38.0, "pop", 0.35], [38.2, "pop", 0.35],
+   [38.8, "pop", 0.3], [40.6, "shimmer", 0.25], [42.8, "boing", 0.25], [44.4, "tick", 0.3], [44.9, "wahwah", 0.25],
+   [45.9, "pop", 0.3], [46.3, "shimmer", 0.3], [47.6, "riser", 0.3], [49.8, "shimmer", 0.6], [49.85, "pop", 0.3]
+  ]
+ }
+}

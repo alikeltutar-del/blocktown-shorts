@@ -22,6 +22,10 @@ for i, (a, txt, voice, speed, fx) in enumerate(items):
         sf.write('/tmp/_v.wav', s, sr)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/_v.wav', '-af', f'asetrate={sr}*0.82,aresample={sr},atempo=1.08,aecho=0.8:0.7:60|120:0.35|0.2,volume=1.3', '/tmp/_v2.wav'], check=True)
         s, sr = sf.read('/tmp/_v2.wav')
+    if fx == 'giant':  # big gentle voice (Mama Cloud): lower pitch, soft echo
+        sf.write('/tmp/_v.wav', s, sr)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/_v.wav', '-af', f'asetrate={sr}*0.86,aresample={sr},atempo=1.04,aecho=0.8:0.6:70:0.25,volume=1.2', '/tmp/_v2.wav'], check=True)
+        s, sr = sf.read('/tmp/_v2.wav')
     if fx == 'tiny':  # small high creature voice (pitch up)
         sf.write('/tmp/_v.wav', s, sr)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/_v.wav', '-af', f'asetrate={sr}*1.28,aresample={sr},atempo=0.9', '/tmp/_v2.wav'], check=True)
